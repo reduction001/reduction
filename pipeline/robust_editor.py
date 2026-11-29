@@ -48,8 +48,10 @@ them. This is a prioritization task, not summary writing. Do not demand world-ch
 include consequential capabilities, procurement, manufacturing, competitive/business changes,
 meaningful buyer signals, and genuinely useful B2B creative work. Exclude routine appointments,
 generic consumer campaigns, sports, SEO investment recaps, unsupported hype, and irrelevant news.
-Use both industry and marketing material. Aim for 8-10 industry groups and 2-4 B2B creative/marketing
-groups when supported; do not force quotas or invent relevance. A marketing track label alone does
+Use both industry and marketing material. Use both industry and marketing material. Aim for 10-12 industry groups, split roughly evenly
+between civil/commercial aviation and defense/space when supported. Include a B2B creative/marketing
+group only for executed creative work with a distinctive mechanism; zero is acceptable. Do not
+force quotas or invent relevance. A marketing track label alone does
 not prove B2B relevance. Consolidate articles about the SAME concrete event. Do not group unrelated
 updates from a company. Avoid already published developments unless there is a material new milestone.
 Use dates supplied; do not pretend older news is new today. Each group needs 1-5 source_ids, an
