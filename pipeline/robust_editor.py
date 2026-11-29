@@ -19,6 +19,7 @@ def install(legacy):
         if material.get("editor_stage") != "plan":
             return old_schema(material)
         properties = {"working_headline":{"type":"STRING"},
+            "sector":{"type":"STRING","enum":["civil_aviation","defense","space","other"]},
             "category":{"type":"STRING","enum":["industry","marketing"]},
             "source_ids":{"type":"ARRAY","items":{"type":"STRING"}},
             "reason_to_include":{"type":"STRING"}}
@@ -48,10 +49,17 @@ them. This is a prioritization task, not summary writing. Do not demand world-ch
 include consequential capabilities, procurement, manufacturing, competitive/business changes,
 meaningful buyer signals, and genuinely useful B2B creative work. Exclude routine appointments,
 generic consumer campaigns, sports, SEO investment recaps, unsupported hype, and irrelevant news.
-Use both industry and marketing material. Use both industry and marketing material. Aim for 10-12 industry groups, split roughly evenly
-between civil/commercial aviation and defense/space when supported. Include a B2B creative/marketing
-group only for executed creative work with a distinctive mechanism; zero is acceptable. Do not
-force quotas or invent relevance. A marketing track label alone does
+Use both industry and marketing material. Plan 12-14 industry groups. Tag each group's sector as
+civil_aviation (airlines, aircraft and engine makers, MRO, airports, air traffic, FAA/EASA, commercial
+aerospace supply chain, eVTOL), defense (military programs, contracts, missiles, air defense,
+munitions, naval, land, cyber), space, or other. Target roughly 5-6 civil_aviation groups and 5-6
+defense-or-space groups, and do not plan more than 7 groups in any one sector when enough evidence
+exists in the other. Prefer topics relevant to RTX's businesses: engines and propulsion, avionics,
+sensors and radar, missiles and air defense, space, cyber, MRO and aerospace supply chain.
+De-prioritize land vehicles, artillery, small arms, and foreign domestic politics or budgets unless
+they directly affect aerospace or air and missile defense markets. Include a B2B creative/marketing
+group only for executed creative work with a distinctive mechanism; zero is acceptable. Do not force
+quotas or invent relevance. A marketing track label alone does
 not prove B2B relevance. Consolidate articles about the SAME concrete event. Do not group unrelated
 updates from a company. Avoid already published developments unless there is a material new milestone.
 Use dates supplied; do not pretend older news is new today. Each group needs 1-5 source_ids, an
@@ -103,7 +111,9 @@ are not revolutionary. Do not manufacture claims or scores to fill the edition.
             "evidence_items_considered":len(evidence),"planned_groups":len(groups),
             "drafted_stories":len(stories),"invalid_plan_or_draft":invalid,
             "planned_category_counts":{category:sum(g["category"]==category for g in groups)
-                                      for category in ("industry","marketing")}})
+                                      for category in ("industry","marketing")},
+            "planned_sector_counts":{s:sum(g.get("sector")==s for g in groups)
+                                     for s in ("civil_aviation","defense","space","other")}})
         legacy.write_json(legacy.REPORT / "editor-report.json",metrics)
         print("Editorial groups planned:",len(groups),"Stories drafted:",len(stories))
         return {"stories":stories}
