@@ -38,11 +38,16 @@ def make_generator(legacy):
         key = os.environ.get("GEMINI_API_KEY", "").strip()
         if not key: raise ValueError("Missing GEMINI_API_KEY")
         expected, schema = schema_for(material)
+        model = os.environ.get("GEMINI_MODEL", "gemini-3.5-flash-lite")
+        # maxOutputTokens includes hidden thinking tokens, so leave generous headroom.
+        config = {"responseMimeType": "application/json", "responseSchema": schema,
+                  "maxOutputTokens": min(32768, max(16384, max_tokens * 3))}
+        # Lower thinking effort on larger Gemini 3.x models to cut latency and truncation.
+        if "lite" not in model.lower():
+            config["thinkingConfig"] = {"thinkingLevel": "low"}
         payload = {"systemInstruction": {"parts": [{"text": system}]},
             "contents": [{"parts": [{"text": json.dumps(material, ensure_ascii=False)}]}],
-            "generationConfig": {"responseMimeType": "application/json", "responseSchema": schema,
-                                 "maxOutputTokens": max_tokens}}
-        model = os.environ.get("GEMINI_MODEL", "gemini-3.5-flash-lite")
+            "generationConfig": config}
         url = "https://generativelanguage.googleapis.com/v1beta/models/" + urllib.parse.quote(model, safe="") + ":generateContent"
         for attempt in range(2):
             try:
@@ -55,7 +60,11 @@ def make_generator(legacy):
                     raise ValueError("Gemini returned no candidate; check safety or quota response")
                 candidate = candidates[0]
                 if candidate.get("finishReason") != "STOP":
-                    raise ValueError("Gemini response incomplete: " + str(candidate.get("finishReason")))
+                    usage = envelope.get("usageMetadata", {})
+                    raise ValueError("Gemini response incomplete: " + str(candidate.get("finishReason"))
+                        + " (thoughts=" + str(usage.get("thoughtsTokenCount")) + ", output="
+                        + str(usage.get("candidatesTokenCount")) + ", limit="
+                        + str(config["maxOutputTokens"]) + ")")
                 text = "".join(part.get("text", "") for part in candidate.get("content", {}).get("parts", [])
                                if isinstance(part, dict) and not part.get("thought", False))
                 result = parse_output(text, expected)
@@ -67,5 +76,9 @@ def make_generator(legacy):
                 if error.code in (500,502,503,504) and attempt == 0:
                     time.sleep(12); continue
                 raise ValueError("Gemini HTTP " + str(error.code) + ": " + detail) from None
+            except TimeoutError:
+                if attempt == 0:
+                    time.sleep(5); continue
+                raise
         raise ValueError("Gemini request failed")
     return generate
