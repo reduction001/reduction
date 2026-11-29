@@ -305,8 +305,8 @@ def main():
     for round_index in range(12):
         for bucket in buckets.values():
             if round_index < len(bucket): selected.append(bucket[round_index])
-            if len(selected) >= 72: break
-        if len(selected) >= 72: break
+            if len(selected) >= 100: break
+        if len(selected) >= 100: break
     recent = state.get("recent_headlines", [])[-100:]
     response = gemini(SYSTEM, {"window_start": cutoff.isoformat(), "window_end": NOW.isoformat(),
         "recent_headlines": recent, "evidence": selected})
