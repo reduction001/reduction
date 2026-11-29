@@ -125,11 +125,13 @@ are not revolutionary. Do not manufacture claims or scores to fill the edition.
                 check["claim"] = normalize(check.get("claim",""))
                 clean_checks.append(check)
             story["evidence_checks"] = clean_checks
-        return original_checked(response,candidates)
+        accepted, rejected = original_checked(response,candidates)
+        metrics["format_or_quote_rejections"] = rejected
+        return accepted, rejected
 
     def verify(accepted,evidence):
         stories,rejected = original_verify(accepted,evidence)
-        metrics.update({"validated_stories":len(stories),
+        metrics.update({"verifier_rejections":rejected,"validated_stories":len(stories),
             "validated_category_counts":{c:sum(s["category"]==c for s in stories) for c in ("industry","marketing")},
             "below_minimum":len(stories)<MINIMUM})
         legacy.write_json(legacy.REPORT / "editor-report.json",metrics)
