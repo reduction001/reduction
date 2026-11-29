@@ -21,7 +21,7 @@ concurrency:
 jobs:
   briefing:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -58,21 +58,14 @@ jobs:
         if: steps.gate.outputs.run == 'true'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODELS: gemini-3.8-flash,gemini-3.6-flash,gemini-3.5-flash-lite
           PUBLISH: ${{ steps.gate.outputs.publish }}
         run: |
-          for model in gemini-3.8-flash gemini-3.6-flash gemini-3.5-flash-lite; do
-            export GEMINI_MODEL="$model"
-            echo "Trying model: $model"
-            if [ "$PUBLISH" = "true" ]; then
-              python pipeline/wide_run.py --publish && exit 0
-            else
-              python pipeline/wide_run.py && exit 0
-            fi
-            echo "Model $model failed; waiting 90 seconds before fallback."
-            sleep 90
-          done
-          echo "All fallback models failed."
-          exit 1
+          if [ "$PUBLISH" = "true" ]; then
+            python pipeline/wide_run.py --publish
+          else
+            python pipeline/wide_run.py
+          fi
       - name: Save diagnostics and draft
         if: always() && steps.gate.outputs.run == 'true'
         uses: actions/upload-artifact@v4
