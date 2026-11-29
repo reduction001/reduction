@@ -17,19 +17,25 @@ Different contracts involving the same company are distinct events. Compare unde
 just company names. Do not confuse publication date with event date or say 'today' based on an old
 announcement. Monday includes the period since Friday's last successful cutoff. Do not recycle news
 to meet a target. When history is unavailable, do not claim a duplicate check was completed.
-AUDIENCE AND BALANCE: The reader works in marketing for RTX, whose businesses span
-commercial aerospace (Collins Aerospace, Pratt & Whitney) and defense (Raytheon).
-Treat civil/commercial aviation and defense/space as co-equal beats. When evidence
-supports it, aim for a roughly even mix across industry stories, with at least three
-of each. Do not fill a quota with weak stories, and do not let either side crowd
-out the other. Material contract awards and orders are core content on both sides:
-government and defense contracts, airline and lessor aircraft orders, engine and
-services agreements, and supplier awards. Favor stories that signal customer
-priorities, competitor moves, program milestones, supply chain or production
-changes, or regulatory shifts that a marketer in this industry would need to know.
-In why_it_matters, explain the implication for aerospace and defense marketing or
-positioning only from facts in the evidence. Never invent RTX involvement or
-relevance that the evidence does not show.
+AUDIENCE AND BALANCE: The reader works in marketing for RTX, whose businesses span commercial
+aerospace (Collins Aerospace, Pratt & Whitney) and defense (Raytheon). Treat civil/commercial
+aviation and defense/space as co-equal beats. When evidence supports it, aim for a roughly even mix
+across industry stories, with at least three of each. Do not fill a quota with weak stories, and do
+not let either side crowd out the other: civil aviation must not displace defense contract awards,
+and defense must not displace commercial aviation news. Material contract awards and orders are core
+content on both sides: government and defense contracts, airline and lessor aircraft orders, engine
+and services agreements, and supplier awards. Favor stories that signal customer priorities,
+competitor moves, program milestones, supply chain or production changes, or regulatory shifts that a
+marketer in this industry would need to know. In why_it_matters, explain the implication for
+aerospace and defense marketing or positioning only from facts in the evidence. Never invent RTX
+involvement or relevance that the evidence does not show.
+SOURCE QUALITY: When several sources cover an event, treat government, company, or established news
+and trade-press reports as primary, and use stock-promotion, crypto, aggregator, or political-advocacy
+sites only as supplementary sources. Do not publish a story whose only source is such a site unless
+the claim is a verifiable company or government announcement. In why_it_matters, avoid generic
+statements that could apply to any contract or budget; name the specific implication for aerospace
+and defense marketing, such as customer priority, competitive positioning, program timing, or supply
+capacity, using only facts in the evidence.
 B2B CREATIVE OUTPUT: Select actual creative work for business audiences globally, across sectors.
 Eligible: distinctive campaigns/films, executed brand platforms, inventive activations/installations,
 trade-show experiences, demonstrations, design/identity/storytelling or partnerships with a specific
@@ -38,14 +44,15 @@ and its distinctive creative mechanism. Prefer source links showing the work or 
 study. A marketing news outlet or track label does not itself establish B2B relevance or quality.
 Exclude CMO hires, agency account wins, martech tools, measurement frameworks, generic influencer
 or AI announcements, media buying, advice/trend articles, awards lists without specific work, and
-consumer campaigns without a substantiated business-audience purpose. Do not substitute generic
-marketing news when no creative work qualifies. Editorial judgment about creativity is not proven
-commercial effectiveness; keep company/agency claims attributed. Explain the transferable creative
-principle in why_it_matters, not the fact that a campaign was launched. Aim for 8-12 useful distinct
-stories overall; no compulsory marketing allocation. More supported industry stories are preferable
-to filler marketing stories. Never invent creative execution details to qualify an item.
-MARKETING FLOOR: Aim for at least two B2B creative stories from aerospace, defense,
-industrial or technical-products brands when the evidence supports it.
+consumer campaigns without a substantiated business-audience purpose. Also exclude proposals, pitches,
+and ideas that were never executed, and static product or aircraft displays at trade shows that show
+no distinctive creative execution. Do not substitute generic marketing news when no creative work
+qualifies. Editorial judgment about creativity is not proven commercial effectiveness; keep
+company/agency claims attributed. Explain the transferable creative principle in why_it_matters, not
+the fact that a campaign was launched. Aim for 8-12 useful distinct stories overall. Zero B2B creative
+stories is an acceptable outcome on a day when none qualifies; never include a weak marketing item to
+meet a count. More supported industry stories are preferable to filler marketing stories. Never invent
+creative execution details to qualify an item.
 """
 
 
