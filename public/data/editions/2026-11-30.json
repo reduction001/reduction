@@ -1,0 +1,261 @@
+{
+  "date": "2026-11-30",
+  "published_at": "2026-11-30T15:49:59.319656+00:00",
+  "stories": [
+    {
+      "headline": "Pratt & Whitney Secures $2.53 Billion U.S. Navy Contract for F135 Engine Support",
+      "summary": "Pratt & Whitney won a Pentagon contract worth about $2.5 billion to support the F-35 Lightning II's F135 engine. The Navy announced the award in late November 2026, covering global fleet maintenance, overhaul, and depot-level repairs through November 2027.",
+      "why_it_matters": "This multi-billion-dollar sustainment award provides long-term revenue visibility and secures maintenance demand across global F-35 fleets for RTX's military engines business.",
+      "category": "industry",
+      "companies": [
+        "RTX",
+        "Pratt & Whitney",
+        "Northrop Grumman",
+        "Lockheed Martin"
+      ],
+      "topics": [
+        "Military Procurement",
+        "Engine Sustainment",
+        "Defense Contracts"
+      ],
+      "sources": [
+        {
+          "publisher": "Overt Defense -",
+          "url": "https://www.overtdefense.com/2026/11/30/pratt-whitney-secure-2-5-billion-for-us-f135-engine-support/",
+          "access": "free",
+          "published_at": "2026-11-30T15:00:58+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "Blockonomi",
+          "url": "https://blockonomi.com/rtx-corporation-rtx-stock-climbs-as-pratt-whitney-secures-2-53b-navy-contract/",
+          "access": "free",
+          "published_at": "2026-11-27T21:42:29+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "The Defense Post",
+          "url": "https://thedefensepost.com/2026/11/27/pratt-whitney-f35-engine-sustainment/amp/",
+          "access": "free",
+          "published_at": "2026-11-27T09:26:23+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 95
+    },
+    {
+      "headline": "Lockheed Martin Wins $1.2 Billion U.S. Army Contract for PrSM Increment 2 with Maritime Strike Capability",
+      "summary": "Lockheed Martin received a U.S. Army contract valued at $1.2 billion for the early operational capability phase of Precision Strike Missile Increment 2. The multi-year award covers the integration of a multimode seeker to expand the weapon system's mission profile into maritime strike operations.",
+      "why_it_matters": "Broadening precision-strike weapon portfolios into multi-domain maritime operations strengthens key defense prime positioning in long-range missile defense programs.",
+      "category": "industry",
+      "companies": [
+        "Lockheed Martin"
+      ],
+      "topics": [
+        "Defense Contracts",
+        "Missile Systems",
+        "Military Procurement"
+      ],
+      "sources": [
+        {
+          "publisher": "ad-hoc-news.de",
+          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/lockheed-martin-stock-wins-1-2-billion-army-missile-contract/70569187",
+          "access": "free",
+          "published_at": "2026-11-30T12:38:12+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 90
+    },
+    {
+      "headline": "US Space Force Prepares SPIDER Contract to Sustain GPS Constellation Ground Systems",
+      "summary": "The U.S. Space Force has officially marked mid-2028 as the projected timeframe to award a comprehensive, five-year next-generation sustainment contract for the GPS constellation, as it assesses industry capabilities through a newly issued survey. The new contract, named Sustaining Position, Navigation and Timing and Integrating with Development to Enhance Readiness (SPIDER), is designed to succeed the existing GPS Control Segment Sustainment II (GCS II) contract, originally awarded to Lockheed Martin in 2019.",
+      "why_it_matters": "This upcoming procurement highlights the military's strategic pivot toward unified software and hardware sustainment models to support next-generation space architectures and counter electronic warfare threats.",
+      "category": "industry",
+      "companies": [
+        "Lockheed Martin"
+      ],
+      "topics": [
+        "Space Systems",
+        "GPS Sustainment",
+        "Defense Procurement"
+      ],
+      "sources": [
+        {
+          "publisher": "Israel Defense",
+          "url": "https://www.israeldefense.co.il/en/node/73323",
+          "access": "free",
+          "published_at": "2026-11-29T07:05:05+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 88
+    },
+    {
+      "headline": "Northrop Grumman and Rheinmetall Deliver First German-Built F-35 Center Fuselage",
+      "summary": "Northrop Grumman and Rheinmetall rolled out the first F-35 center fuselage manufactured in Germany at the Integrated Assembly Line facility in Weeze. The milestone is the result of a multi-year partnership designed to expand allied production capacity and supply-chain resilience.",
+      "why_it_matters": "Expanding F-35 structural manufacturing into Europe strengthens transatlantic industrial cooperation and provides critical surge capacity for allied defense programs.",
+      "category": "industry",
+      "companies": [
+        "Northrop Grumman",
+        "Rheinmetall",
+        "Lockheed Martin"
+      ],
+      "topics": [
+        "Aerospace Manufacturing",
+        "Defense Supply Chain",
+        "International Partnerships"
+      ],
+      "sources": [
+        {
+          "publisher": "Northrop Grumman",
+          "url": "https://news.northropgrumman.com/partnerships/northrop-grumman-scales-f-35-production-with-first-rheinmetall-fuselage",
+          "access": "free",
+          "published_at": "2026-11-30T11:57:08+00:00",
+          "kind": "company announcement"
+        }
+      ],
+      "score": 85
+    },
+    {
+      "headline": "By Light Professional IT Services Rebrands as Vincir to Focus on Defense Technology and Autonomous Systems",
+      "summary": "By Light Professional IT Services has rebranded as Vincir, reflecting its expansion beyond IT services over the past decade. The company, owned by Sagewind Capital, now claims expertise in autonomy, cyber, simulation and training, and onshored manufacturing of defense technology.",
+      "why_it_matters": "This corporate rebrand exemplifies how traditional IT and defense services contractors are actively shifting their brand positioning and corporate nomenclature to capture high-growth market demand in autonomy and domestic manufacturing.",
+      "category": "marketing",
+      "companies": [
+        "Vincir",
+        "Sagewind Capital",
+        "Cole Engineering Services",
+        "Veraxx Engineering",
+        "Dignitas Technologies"
+      ],
+      "topics": [
+        "Corporate Rebranding",
+        "Defense Technology",
+        "Autonomous Systems"
+      ],
+      "sources": [
+        {
+          "publisher": "Wisevoter",
+          "url": "https://wisevoter.com/world/us/fl/port-orange/2026/11/30/by-light-rebrands-as-vincir-defense-technology",
+          "access": "free",
+          "published_at": "2026-11-30T13:55:27+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "Washington Technology",
+          "url": "https://www.washingtontechnology.com/companies/2026/11/light-rebrands-vincir-put-focus-defense-tech/417433/?oref=wt-homepage-river",
+          "access": "free",
+          "published_at": "2026-11-30T13:00:00+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 85
+    },
+    {
+      "headline": "Malaysia Aviation Group Selects GE Aerospace GEnx-1B Engines for Boeing 787 Fleet",
+      "summary": "Malaysia Aviation Group selected GE Aerospace GEnx-1B engines to power up to 16 new Boeing 787 Dreamliners in its first-ever selection of GEnx powerplants. The announcement was celebrated at a ceremony in Kuala Lumpur attended by the Prime Minister of Malaysia.",
+      "why_it_matters": "Securing long-haul widebody engine commitments reinforces OEM propulsion positioning and highlights ongoing fleet renewal demand across Asia-Pacific airline networks.",
+      "category": "industry",
+      "companies": [
+        "GE Aerospace",
+        "Boeing"
+      ],
+      "topics": [
+        "Commercial Aviation",
+        "Aircraft Orders",
+        "Propulsion"
+      ],
+      "sources": [
+        {
+          "publisher": "Aerospace Manufacturing and Design",
+          "url": "https://www.aerospacemanufacturinganddesign.com/news/ge-aerospace-engines-power-malaysia-aviation-group-787-dreamliners/",
+          "access": "free",
+          "published_at": "2026-11-30T07:00:00+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 82
+    },
+    {
+      "headline": "Ukrainian Engineers Adapt Japanese Semi-Solid-State Battery Technology for Freezing-Condition Drones",
+      "summary": "Ukrainian engineers are working with researchers at the V.I. Vernadsky Institute of General and Inorganic Chemistry to adapt Japanese semi-solid-state battery technology for military drones. The technology is aiming to prevent the loss of power that can make UAV operations unreliable during freezing winter conditions.",
+      "why_it_matters": "Overcoming cold-weather operational degradation in military UAVs addresses a critical engineering barrier for unmanned aerial systems operating in severe winter environments.",
+      "category": "industry",
+      "companies": [
+        "PAWELL Battery"
+      ],
+      "topics": [
+        "Unmanned Aerial Systems",
+        "Battery Technology",
+        "Defense R&D"
+      ],
+      "sources": [
+        {
+          "publisher": "UNITED24 Media",
+          "url": "https://united24media.com/defense-tech/ukraines-battery-breakthrough-could-revive-dead-batteries-and-keep-drones-flying-in-freezing-cold-24830",
+          "access": "free",
+          "published_at": "2026-11-30T15:06:58+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 82
+    },
+    {
+      "headline": "N3 Engine Overhaul Services Achieves World-First Trent XWB-84 EP Maintenance Approval",
+      "summary": "N3 Engine Overhaul Services became the first MRO facility to receive regulatory approval for initial maintenance services on the Rolls-Royce Trent XWB-84 EP. Granted by the German Federal Aviation Office, the approval authorizes N3 to conduct module-change shop visits at its Arnstadt facility.",
+      "why_it_matters": "Securing early maintenance approval for enhanced widebody engine variants allows MRO providers to capture high-value aftermarket demand as operators scale new aircraft configurations.",
+      "category": "industry",
+      "companies": [
+        "Rolls-Royce"
+      ],
+      "topics": [
+        "Commercial Aviation",
+        "MRO",
+        "Engine Maintenance"
+      ],
+      "sources": [
+        {
+          "publisher": "Aviation Business News",
+          "url": "https://www.aviationbusinessnews.com/mro/latest-news-mro/n3-secures-world-first-trent-xwb-84-ep-maintenance-approval",
+          "access": "free",
+          "published_at": "2026-11-30T07:35:00+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 80
+    },
+    {
+      "headline": "EirTrade Aviation Launches 14-Aircraft Acquisition and Teardown Drive Starting with Boeing 737-800",
+      "summary": "EirTrade Aviation completed the first of 14 planned aircraft acquisitions as part of a strategy to expand its inventory of next-generation aviation parts. The initial aircraft, a former TUI Boeing 737-800, is currently undergoing teardown at the company's facility in Knock, Ireland.",
+      "why_it_matters": "Constrained original equipment manufacturer production and strong secondary-market asset liquidity are driving robust aftermarket demand for serviceable narrowbody components.",
+      "category": "industry",
+      "companies": [],
+      "topics": [
+        "Commercial Aviation",
+        "Aftermarket Parts",
+        "Asset Teardown"
+      ],
+      "sources": [
+        {
+          "publisher": "AviTrader Aviation News",
+          "url": "https://avitrader.com/2026/11/30/eirtrade-launches-14-aircraft-acquisition-drive-with-first-737-800/",
+          "access": "free",
+          "published_at": "2026-11-30T13:55:48+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "AeroTime",
+          "url": "https://www.aerotime.aero/articles/former-tui-boeing-737-aircraft-teardown-eirtrade/amp",
+          "access": "free",
+          "published_at": "2026-11-29T15:16:57+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 78
+    }
+  ],
+  "coverage_start": "2026-11-26T13:36:56.941648+00:00",
+  "coverage_end": "2026-11-30T15:49:59.319656+00:00",
+  "today_in_a_sentence": "Defense and aerospace contractors secured major production and sustainment awards, led by a $2.53 billion Navy contract for Pratt & Whitney and a $1.2 billion Army agreement for Lockheed Martin. Meanwhile, international industrial milestones advanced with the rollout of the first German-built F-35 center fuselage by Northrop Grumman and Rheinmetall. Commercial aviation developments also progressed as Malaysia Aviation Group selected GE Aerospace engines for its Boeing 787 fleet."
+}
