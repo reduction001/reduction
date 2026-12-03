@@ -1,0 +1,329 @@
+{
+  "date": "2026-12-03",
+  "published_at": "2026-12-03T22:20:41.302849+00:00",
+  "stories": [
+    {
+      "headline": "Lockheed Martin Unveils JASSM ACE Ground-Launched Missile for Affordable European Strike Capacity",
+      "summary": "Lockheed Martin on Thursday unveiled a new long-range missile that it called its answer to Europe's need for more affordable, versatile combat capability, as the war in Ukraine rages on and governments ramp up defense spending. The Joint Air-to-Surface Standoff Missile ACE Ground Launched is the defense giant's latest offensive strike option and will be available at up to half the cost of existing technology.",
+      "why_it_matters": "Introducing ground-launched variants scaled for cost and regional manufacturing offers defense primes a direct avenue to address allied stockpile constraints and shifting European procurement budgets.",
+      "category": "industry",
+      "companies": [
+        "Lockheed Martin"
+      ],
+      "topics": [
+        "Missiles",
+        "Procurement",
+        "Manufacturing"
+      ],
+      "sources": [
+        {
+          "publisher": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/03/lockheed-martin-missile-patriots-defense.html",
+          "access": "free",
+          "published_at": "2026-12-03T11:36:48+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "PR Newswire",
+          "url": "https://www.prnewswire.com/news-releases/lockheed-martin-introduces-jassm-ace-gl--a-more-affordable-adaptable-high-performance-cruise-missile-302955982.html",
+          "access": "free",
+          "published_at": "2026-12-03T06:00:00+00:00",
+          "kind": "distributed press release"
+        }
+      ],
+      "score": 90
+    },
+    {
+      "headline": "Archer Aviation Completes Acquisition of Boeing's Wisk, Insitu, and SkyGrid",
+      "summary": "Archer Aviation has completed its acquisition of Wisk Aero, Insitu and SkyGrid from Boeing, significantly expanding its autonomous aviation, unmanned aircraft and digital airspace management capabilities while establishing Boeing as its largest shareholder. Announced on December 2, 2026, the transaction officially closed on December 1, according to Archer's Form 8-K filing with the Securities and Exchange Commission.",
+      "why_it_matters": "This consolidation reshapes the autonomous aviation sector by folding established military drone platforms and software operations into an eVTOL developer while securing Boeing as a primary strategic shareholder.",
+      "category": "industry",
+      "companies": [
+        "Archer Aviation",
+        "Boeing",
+        "Wisk Aero",
+        "Insitu",
+        "SkyGrid"
+      ],
+      "topics": [
+        "Aviation",
+        "Drones",
+        "Autonomy",
+        "M&A"
+      ],
+      "sources": [
+        {
+          "publisher": "UASweekly.com",
+          "url": "https://uasweekly.com/2026/12/03/archer-expands-autonomous-aviation-portfolio-with-acquisition-of-boeings-wisk-insitu-and-skygrid/",
+          "access": "free",
+          "published_at": "2026-12-03T11:02:11+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "AeroTime",
+          "url": "https://www.aerotime.aero/articles/boeing-archer-aviation-largest-shareholder-wisk-insitu-skygrid-evtol-air-taxi",
+          "access": "free",
+          "published_at": "2026-12-02T15:19:43+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "Aviation International News (related reading)",
+          "url": "https://www.ainonline.com/aviation-news/futureflight/2026-12-03/archer-closes-wisk-deal-making-boeing-top-shareholder",
+          "access": "paywalled",
+          "kind": "supplemental reading; full text not accessed",
+          "published_at": "2026-12-03T18:14:49+00:00",
+          "used_as_evidence": false
+        },
+        {
+          "publisher": "Aviation Week (related reading)",
+          "url": "https://aviationweek.com/aerospace/advanced-air-mobility/archer-closes-acquisition-boeings-wisk-insitu-skygrid",
+          "access": "paywalled",
+          "kind": "supplemental reading; full text not accessed",
+          "published_at": "2026-12-02T15:34:41+00:00",
+          "used_as_evidence": false
+        }
+      ],
+      "score": 88
+    },
+    {
+      "headline": "US Navy Receives 500th LRASM Anti-Ship Missile from Lockheed Martin",
+      "summary": "The US Navy's Long Range Anti-Ship Missile program has delivered its 500th missile, a production milestone for the stealthy Lockheed Martin weapon built to hunt warships. PAE Munitions, the navy office that develops, buys, and delivers naval munitions, announced the 500th complete round on social media and congratulated Lockheed Martin as its industry partner.",
+      "why_it_matters": "Reaching this production milestone demonstrates scaled manufacturing capability for critical anti-ship munitions supporting Indo-Pacific naval deterrence.",
+      "category": "industry",
+      "companies": [
+        "Lockheed Martin",
+        "BAE Systems"
+      ],
+      "topics": [
+        "Missiles",
+        "Naval",
+        "Manufacturing"
+      ],
+      "sources": [
+        {
+          "publisher": "The Defense Post",
+          "url": "https://thedefensepost.com/2026/12/03/us-navy-500th-lrasm/",
+          "access": "free",
+          "published_at": "2026-12-03T12:48:48+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "Naval News",
+          "url": "https://www.navalnews.com/naval-news/2026/12/u-s-stealthy-anti-ship-missile-program-delivers-500th-lrasm/",
+          "access": "free",
+          "published_at": "2026-12-03T19:59:44+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 85
+    },
+    {
+      "headline": "Airbus and Paras Defence Form Exclusive Teaming Agreement to Manufacture Five Drone Types in India",
+      "summary": "Airbus has partnered with India's Paras Defence and Space Technologies to manufacture and integrate five types of uncrewed aircraft in India, including the recently unveiled U145 uncrewed helicopter. Under a teaming agreement disclosed on December 3, 2026, Paras will become Airbus's exclusive partner for military and paramilitary drone tenders issued by India's Ministry of Defense and Ministry of Home Affairs.",
+      "why_it_matters": "Establishing local manufacturing and exclusive teaming in South Asia creates direct pathways into Ministry of Defense and Ministry of Home Affairs tenders, shaping regional industrial positioning for uncrewed platforms.",
+      "category": "industry",
+      "companies": [
+        "Airbus",
+        "Paras Defence and Space Technologies"
+      ],
+      "topics": [
+        "Drones",
+        "Manufacturing",
+        "Procurement",
+        "Supply Chain"
+      ],
+      "sources": [
+        {
+          "publisher": "AeroTime",
+          "url": "https://www.aerotime.aero/articles/airbus-paras-defence-drone-manufacturing-india",
+          "access": "free",
+          "published_at": "2026-12-03T16:00:36+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 85
+    },
+    {
+      "headline": "Israel Completes First Flight Test of Advanced Arrow 4 Missile Interceptor",
+      "summary": "Israel has completed the first flight test of its Arrow 4 interceptor, the next addition to the top layer of the country's missile defenses, the Israeli defense ministry and Israel Aerospace Industries said. The ministry called the test a success but did not say when or where it took place, or what the interceptor was fired against.",
+      "why_it_matters": "Successful initial flight tests signal tangible progress in upgrading upper-tier layered missile defense systems against future ballistic threats.",
+      "category": "industry",
+      "companies": [
+        "Israel Aerospace Industries",
+        "Elbit Systems",
+        "Rafael Advanced Defense Systems"
+      ],
+      "topics": [
+        "Missiles",
+        "Defense",
+        "Space"
+      ],
+      "sources": [
+        {
+          "publisher": "Defensehere",
+          "url": "https://defensehere.com/en/israel-conducts-first-flight-test-of-arrow-4-missile/",
+          "access": "free",
+          "published_at": "2026-12-03T17:56:38+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "The Defense Post",
+          "url": "https://thedefensepost.com/2026/12/02/israel-flight-test-arrow-4/",
+          "access": "free",
+          "published_at": "2026-12-02T14:10:19+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 83
+    },
+    {
+      "headline": "First Air Force B-52 Arrives at Boeing for Commercial Engine Replacement Program Retrofit",
+      "summary": "A B-52H Stratofortress has arrived at Boeing's San Antonio, Texas, facility, to receive eight new engines and a new radar. Once those upgrades are complete, the bomber will become a key test asset for the B-52's sweeping modernization program.",
+      "why_it_matters": "Initiating the engineering and manufacturing development phase advances major bomber modernization efforts aimed at extending operational lifespans through the 2050s.",
+      "category": "industry",
+      "companies": [
+        "Boeing",
+        "Rolls-Royce"
+      ],
+      "topics": [
+        "Aviation",
+        "Manufacturing",
+        "Procurement"
+      ],
+      "sources": [
+        {
+          "publisher": "Defence Industry Europe",
+          "url": "https://defence-industry.eu/u-s-air-force-says-first-b-52-has-arrived-at-boeing-for-engine-swap-to-keep-bomber-flying-through-2050s/",
+          "access": "free",
+          "published_at": "2026-12-02T23:09:34+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "Air & Space Forces Magazine",
+          "url": "https://www.airandspaceforces.com/first-b-52-arrives-boeing-facility-new-engines/",
+          "access": "free",
+          "published_at": "2026-12-02T21:58:21+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "AeroTime",
+          "url": "https://www.aerotime.aero/articles/b-52-boeing-b-52j-engine-upgrade",
+          "access": "free",
+          "published_at": "2026-12-03T13:41:47+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "Aviation Week (related reading)",
+          "url": "https://aviationweek.com/defense/aircraft-propulsion/boeing-start-first-b-52-reengining-modification",
+          "access": "paywalled",
+          "kind": "supplemental reading; full text not accessed",
+          "published_at": "2026-12-03T10:51:19+00:00",
+          "used_as_evidence": false
+        }
+      ],
+      "score": 82
+    },
+    {
+      "headline": "Northrop Grumman Expands Apopka Advanced Packaging Facility to Boost U.S. Microelectronics Capacity",
+      "summary": "Northrop Grumman has expanded its Microelectronics Center's Advanced Packaging mu-Line in Apopka, Florida, strengthening U.S. capacity for critical microelectronics. The company has now invested more than $70 million in the site, adding 15,000 square feet of manufacturing and cleanroom space with state-of-the-art equipment.",
+      "why_it_matters": "Expanding onshore, open-access microelectronics manufacturing capacity addresses critical domestic semiconductor packaging dependencies for defense and commercial customers.",
+      "category": "industry",
+      "companies": [
+        "Northrop Grumman"
+      ],
+      "topics": [
+        "Manufacturing",
+        "Supply Chain",
+        "Procurement"
+      ],
+      "sources": [
+        {
+          "publisher": "Northrop Grumman",
+          "url": "https://news.northropgrumman.com/microelectronics/northrop-grumman-continues-to-lead-us-microelectronics-production-for-defense-and-commercial-use-with-expanded-advanced-packaging-facility-in-florida",
+          "access": "free",
+          "published_at": "2026-12-02T15:41:56+00:00",
+          "kind": "company announcement"
+        }
+      ],
+      "score": 82
+    },
+    {
+      "headline": "Anduril Selects Ursa Major as Second Solid Rocket Motor Source for Future Missile Systems",
+      "summary": "Anduril has tapped Ursa Major as a second source to build solid rocket motors for future missile systems that Anduril has not yet revealed, the companies announced today, marking the first such deal between the two defense tech startups. Under a multimillion dollar contract, Ursa will design and develop a new mid-size solid rocket motor from scratch.",
+      "why_it_matters": "Diversifying motor suppliers underscores deliberate supply chain mitigation strategies among emerging defense contractors scaling next-generation munition programs.",
+      "category": "industry",
+      "companies": [
+        "Anduril",
+        "Ursa Major"
+      ],
+      "topics": [
+        "Missiles",
+        "Supply Chains",
+        "Manufacturing"
+      ],
+      "sources": [
+        {
+          "publisher": "Breaking Defense",
+          "url": "https://breakingdefense.com/2026/12/anduril-picks-ursa-major-as-second-solid-rocket-motor-source-for-mystery-missile/",
+          "access": "free",
+          "published_at": "2026-12-03T14:03:00+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 80
+    },
+    {
+      "headline": "Bombardier Completes Acquisition of MHI Canada Aerospace to Bring All Business Jet Wing Production In-House",
+      "summary": "Bombardier is now building the wings for every business jet in its lineup after completing its purchase of MHI Canada Aerospace's manufacturing operations in Mississauga, Ontario. The Canadian aircraft manufacturer announced the closing on December 1, 2026, three months after it agreed to buy the assets from Mitsubishi Heavy Industries.",
+      "why_it_matters": "Consolidating aerostructures and wing manufacturing operations under an in-house structure deepens supply chain vertical integration across major business jet programs.",
+      "category": "industry",
+      "companies": [
+        "Bombardier",
+        "Mitsubishi Heavy Industries"
+      ],
+      "topics": [
+        "Aviation",
+        "Manufacturing",
+        "Supply Chain",
+        "M&A"
+      ],
+      "sources": [
+        {
+          "publisher": "AeroTime",
+          "url": "https://www.aerotime.aero/articles/bombardier-business-jet-wing-production-mississauga",
+          "access": "free",
+          "published_at": "2026-12-03T20:46:53+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 80
+    },
+    {
+      "headline": "U.S. Navy Awards Lockheed Martin $827 Million eCASS Contract for Aviation Maintenance",
+      "summary": "The U.S. Navy's Common Aviation Support Equipment program office awarded Lockheed Martin a six-year indefinite-delivery, indefinite-quantity contract valued at $827.2 million for the third full rate production of the electronic Consolidated Automated Support System. The production contract delivers eCASS automatic test stations globally ashore and afloat.",
+      "why_it_matters": "Securing multi-year sustainment awards stabilizes long-term avionics testing support and fleet maintenance pipelines across naval aviation assets.",
+      "category": "industry",
+      "companies": [
+        "Lockheed Martin"
+      ],
+      "topics": [
+        "Aviation",
+        "Procurement",
+        "Naval"
+      ],
+      "sources": [
+        {
+          "publisher": "DVIDS",
+          "url": "https://www.dvidshub.net/news/580657/navy-awards-electronic-consolidated-automated-support-system-full-rate-production-contract-boosting-aviation-maintenance-readiness",
+          "access": "free",
+          "published_at": "2026-12-03T19:48:00+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 78
+    }
+  ],
+  "coverage_start": "2026-11-30T09:49:59.319656+00:00",
+  "coverage_end": "2026-12-03T22:20:41.302849+00:00",
+  "today_in_a_sentence": "The aerospace and defense sector saw major corporate and manufacturing milestones, featuring Archer Aviation's acquisition of Wisk, Insitu, and SkyGrid, and Bombardier bringing all business jet wing production in-house. Meanwhile, defense manufacturers advanced military capabilities, with the U.S. Navy receiving its 500th LRASM missile, Lockheed Martin unveiling a ground-launched JASSM variant, and Israel completing the first flight test of the Arrow 4 interceptor."
+}
