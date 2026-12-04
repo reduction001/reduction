@@ -1,329 +1,367 @@
 {
-  "date": "2026-12-03",
-  "published_at": "2026-12-03T22:20:41.302849+00:00",
+  "date": "2026-12-04",
+  "published_at": "2026-12-04T19:03:26.205652+00:00",
   "stories": [
     {
-      "headline": "Lockheed Martin Unveils JASSM ACE Ground-Launched Missile for Affordable European Strike Capacity",
-      "summary": "Lockheed Martin on Thursday unveiled a new long-range missile that it called its answer to Europe's need for more affordable, versatile combat capability, as the war in Ukraine rages on and governments ramp up defense spending. The Joint Air-to-Surface Standoff Missile ACE Ground Launched is the defense giant's latest offensive strike option and will be available at up to half the cost of existing technology.",
-      "why_it_matters": "Introducing ground-launched variants scaled for cost and regional manufacturing offers defense primes a direct avenue to address allied stockpile constraints and shifting European procurement budgets.",
+      "headline": "Lockheed Martin Triples PAC-3 MSE Capacity and Targets 2027 ACE Flight",
+      "summary": "Lockheed Martin is tripling its PAC-3 MSE production capacity to address surging global air and missile defense requirements across 17 partner nations. The company is also completing warhead testing for its lower-cost PAC-3 Adapted Capability Effector ahead of its planned initial flight in 2027.",
+      "why_it_matters": "Lockheed's high-rate manufacturing investments and tiered effector platform strategy demonstrate how prime contractors are responding to international demand for affordable inventory depth.",
       "category": "industry",
       "companies": [
         "Lockheed Martin"
       ],
       "topics": [
-        "Missiles",
-        "Procurement",
-        "Manufacturing"
+        "missile defense",
+        "production capacity",
+        "pac-3",
+        "defense procurement"
       ],
       "sources": [
         {
-          "publisher": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/03/lockheed-martin-missile-patriots-defense.html",
+          "publisher": "Defence Industry Europe",
+          "url": "https://defence-industry.eu/lockheed-martin-says-it-is-tripling-pac-3-mse-production-capacity-and-plans-first-pac-3-ace-flight-in-2027/",
           "access": "free",
-          "published_at": "2026-12-03T11:36:48+00:00",
+          "published_at": "2026-12-04T00:58:28+00:00",
           "kind": "reporting"
         },
         {
-          "publisher": "PR Newswire",
-          "url": "https://www.prnewswire.com/news-releases/lockheed-martin-introduces-jassm-ace-gl--a-more-affordable-adaptable-high-performance-cruise-missile-302955982.html",
+          "publisher": "Lockheed Martin",
+          "url": "https://www.lockheedmartin.com/en-us/news/features/2026/the-pac-3-family-of-systems-a-shared-mission-to-protect-and-defend.html",
           "access": "free",
-          "published_at": "2026-12-03T06:00:00+00:00",
-          "kind": "distributed press release"
-        }
-      ],
-      "score": 90
-    },
-    {
-      "headline": "Archer Aviation Completes Acquisition of Boeing's Wisk, Insitu, and SkyGrid",
-      "summary": "Archer Aviation has completed its acquisition of Wisk Aero, Insitu and SkyGrid from Boeing, significantly expanding its autonomous aviation, unmanned aircraft and digital airspace management capabilities while establishing Boeing as its largest shareholder. Announced on December 2, 2026, the transaction officially closed on December 1, according to Archer's Form 8-K filing with the Securities and Exchange Commission.",
-      "why_it_matters": "This consolidation reshapes the autonomous aviation sector by folding established military drone platforms and software operations into an eVTOL developer while securing Boeing as a primary strategic shareholder.",
-      "category": "industry",
-      "companies": [
-        "Archer Aviation",
-        "Boeing",
-        "Wisk Aero",
-        "Insitu",
-        "SkyGrid"
-      ],
-      "topics": [
-        "Aviation",
-        "Drones",
-        "Autonomy",
-        "M&A"
-      ],
-      "sources": [
-        {
-          "publisher": "UASweekly.com",
-          "url": "https://uasweekly.com/2026/12/03/archer-expands-autonomous-aviation-portfolio-with-acquisition-of-boeings-wisk-insitu-and-skygrid/",
-          "access": "free",
-          "published_at": "2026-12-03T11:02:11+00:00",
-          "kind": "reporting"
-        },
-        {
-          "publisher": "AeroTime",
-          "url": "https://www.aerotime.aero/articles/boeing-archer-aviation-largest-shareholder-wisk-insitu-skygrid-evtol-air-taxi",
-          "access": "free",
-          "published_at": "2026-12-02T15:19:43+00:00",
-          "kind": "reporting"
-        },
-        {
-          "publisher": "Aviation International News (related reading)",
-          "url": "https://www.ainonline.com/aviation-news/futureflight/2026-12-03/archer-closes-wisk-deal-making-boeing-top-shareholder",
-          "access": "paywalled",
-          "kind": "supplemental reading; full text not accessed",
-          "published_at": "2026-12-03T18:14:49+00:00",
-          "used_as_evidence": false
-        },
-        {
-          "publisher": "Aviation Week (related reading)",
-          "url": "https://aviationweek.com/aerospace/advanced-air-mobility/archer-closes-acquisition-boeings-wisk-insitu-skygrid",
-          "access": "paywalled",
-          "kind": "supplemental reading; full text not accessed",
-          "published_at": "2026-12-02T15:34:41+00:00",
-          "used_as_evidence": false
+          "published_at": "2026-12-04T00:00:51+00:00",
+          "kind": "company announcement"
         }
       ],
       "score": 88
     },
     {
-      "headline": "US Navy Receives 500th LRASM Anti-Ship Missile from Lockheed Martin",
-      "summary": "The US Navy's Long Range Anti-Ship Missile program has delivered its 500th missile, a production milestone for the stealthy Lockheed Martin weapon built to hunt warships. PAE Munitions, the navy office that develops, buys, and delivers naval munitions, announced the 500th complete round on social media and congratulated Lockheed Martin as its industry partner.",
-      "why_it_matters": "Reaching this production milestone demonstrates scaled manufacturing capability for critical anti-ship munitions supporting Indo-Pacific naval deterrence.",
-      "category": "industry",
-      "companies": [
-        "Lockheed Martin",
-        "BAE Systems"
-      ],
-      "topics": [
-        "Missiles",
-        "Naval",
-        "Manufacturing"
-      ],
-      "sources": [
-        {
-          "publisher": "The Defense Post",
-          "url": "https://thedefensepost.com/2026/12/03/us-navy-500th-lrasm/",
-          "access": "free",
-          "published_at": "2026-12-03T12:48:48+00:00",
-          "kind": "reporting"
-        },
-        {
-          "publisher": "Naval News",
-          "url": "https://www.navalnews.com/naval-news/2026/12/u-s-stealthy-anti-ship-missile-program-delivers-500th-lrasm/",
-          "access": "free",
-          "published_at": "2026-12-03T19:59:44+00:00",
-          "kind": "reporting"
-        }
-      ],
-      "score": 85
-    },
-    {
-      "headline": "Airbus and Paras Defence Form Exclusive Teaming Agreement to Manufacture Five Drone Types in India",
-      "summary": "Airbus has partnered with India's Paras Defence and Space Technologies to manufacture and integrate five types of uncrewed aircraft in India, including the recently unveiled U145 uncrewed helicopter. Under a teaming agreement disclosed on December 3, 2026, Paras will become Airbus's exclusive partner for military and paramilitary drone tenders issued by India's Ministry of Defense and Ministry of Home Affairs.",
-      "why_it_matters": "Establishing local manufacturing and exclusive teaming in South Asia creates direct pathways into Ministry of Defense and Ministry of Home Affairs tenders, shaping regional industrial positioning for uncrewed platforms.",
+      "headline": "FAA Mandates Airbus A220 Throttle Replacements and Freezing Fog Restrictions",
+      "summary": "The US Federal Aviation Administration ordered operators to replace certain Airbus A220 throttle assemblies following an in-flight incident where a thrust lever jammed due to an insufficiently tightened reverser lockout cam. Additionally, a new FAA regulation effective December 14 restricts Airbus A220 takeoffs in freezing fog when visibility drops below 500 feet to prevent engine stalls.",
+      "why_it_matters": "Operational mandates affecting major fleet assets highlight how early-stage component torque defects and severe weather edge cases create operational risks for commercial airline customers.",
       "category": "industry",
       "companies": [
         "Airbus",
-        "Paras Defence and Space Technologies"
+        "Pratt & Whitney"
       ],
       "topics": [
-        "Drones",
-        "Manufacturing",
-        "Procurement",
-        "Supply Chain"
+        "civil aviation",
+        "airworthiness directives",
+        "regulatory compliance",
+        "flight safety"
       ],
       "sources": [
         {
           "publisher": "AeroTime",
-          "url": "https://www.aerotime.aero/articles/airbus-paras-defence-drone-manufacturing-india",
+          "url": "https://www.aerotime.aero/articles/faa-airbus-a220-throttle-replacements",
           "access": "free",
-          "published_at": "2026-12-03T16:00:36+00:00",
+          "published_at": "2026-12-03T22:09:21+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "FOX Weather",
+          "url": "https://www.foxweather.com/weather-news/air-travel-freezing-fog-faa-rule-airbus-a220-holiday-season",
+          "access": "free",
+          "published_at": "2026-12-03T19:32:00+00:00",
           "kind": "reporting"
         }
       ],
       "score": 85
     },
     {
-      "headline": "Israel Completes First Flight Test of Advanced Arrow 4 Missile Interceptor",
-      "summary": "Israel has completed the first flight test of its Arrow 4 interceptor, the next addition to the top layer of the country's missile defenses, the Israeli defense ministry and Israel Aerospace Industries said. The ministry called the test a success but did not say when or where it took place, or what the interceptor was fired against.",
-      "why_it_matters": "Successful initial flight tests signal tangible progress in upgrading upper-tier layered missile defense systems against future ballistic threats.",
+      "headline": "Air Force Outlines Multi-Phase Timeline for CAMP Containerized Missile Program",
+      "summary": "The U.S. Air Force outlined a multi-phase timeline for its Counter-Air Missile Program (CAMP) to develop low-cost counter-air missiles and containerized launchers. The service confirmed contract awards to Anduril, Castelion, and Sierra Nevada Corp, with individual contract values reaching up to $215 million.",
+      "why_it_matters": "The program structure reflects growing customer demand for low-cost, mass-producible munitions and open-architecture ground launchers, opening competitive avenues for non-traditional primes.",
       "category": "industry",
       "companies": [
-        "Israel Aerospace Industries",
-        "Elbit Systems",
-        "Rafael Advanced Defense Systems"
+        "Anduril",
+        "Castelion",
+        "Sierra Nevada Corp",
+        "Specter Aerospace",
+        "Mach Industries"
       ],
       "topics": [
-        "Missiles",
-        "Defense",
-        "Space"
+        "missiles",
+        "containerized launchers",
+        "counter-air",
+        "usaf"
       ],
       "sources": [
         {
-          "publisher": "Defensehere",
-          "url": "https://defensehere.com/en/israel-conducts-first-flight-test-of-arrow-4-missile/",
+          "publisher": "Breaking Defense",
+          "url": "https://breakingdefense.com/2026/12/going-camping-air-force-shares-timeline-for-low-cost-containerized-missile-program/",
           "access": "free",
-          "published_at": "2026-12-03T17:56:38+00:00",
+          "published_at": "2026-12-04T14:18:04+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 85
+    },
+    {
+      "headline": "L3Harris Expands Navy Partnership to Surge Tomahawk Warhead Production",
+      "summary": "L3Harris Technologies expanded its public-private partnership with the Naval Surface Warfare Center Indian Head Division to manufacture unitary warheads for the Tomahawk cruise missile. The agreement leverages Navy facilities and personnel to mix, cast, and assemble high-explosive warhead fills, addressing precision munitions bottlenecks without building greenfield commercial factories.",
+      "why_it_matters": "Utilizing organic defense industrial base infrastructure allows contractors to ramp up energetics production rapidly while navigating environmental and regulatory hurdles.",
+      "category": "industry",
+      "companies": [
+        "L3Harris Technologies",
+        "RTX"
+      ],
+      "topics": [
+        "defense manufacturing",
+        "cruise missiles",
+        "energetics",
+        "supply chain"
+      ],
+      "sources": [
+        {
+          "publisher": "Interesting Engineering",
+          "url": "https://interestingengineering.com/military/l3harris-us-navy-expand-tomahawk-warheads",
+          "access": "free",
+          "published_at": "2026-12-04T15:33:00+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 84
+    },
+    {
+      "headline": "U.S. Air Force Taps Asylon and Agility Robotics to Field Digit Humanoid for Aircraft Inspections",
+      "summary": "Asylon Robotics won a multi-million-dollar SBIR Direct-to-Phase II contract with the U.S. Air Force to integrate Agility Robotics' Digit humanoid robot into aircraft maintenance operations. The 18-month program at Robins Air Force Base will incorporate Digit into Asylon's DroneIQ platform to coordinate aerial, quadruped, and humanoid robots under a single operator.",
+      "why_it_matters": "Combining heterogeneous aerial and ground autonomous platforms under unified command software offers a path to alleviate chronic military depot maintenance delays.",
+      "category": "industry",
+      "companies": [
+        "Asylon Robotics",
+        "Agility Robotics"
+      ],
+      "topics": [
+        "autonomy",
+        "humanoid robotics",
+        "aircraft maintenance",
+        "defense innovation"
+      ],
+      "sources": [
+        {
+          "publisher": "AeroTime",
+          "url": "https://www.aerotime.aero/articles/us-air-force-humanoid-robot-aircraft-inspections",
+          "access": "free",
+          "published_at": "2026-12-04T14:29:27+00:00",
           "kind": "reporting"
         },
         {
-          "publisher": "The Defense Post",
-          "url": "https://thedefensepost.com/2026/12/02/israel-flight-test-arrow-4/",
+          "publisher": "PR Newswire",
+          "url": "https://www.prnewswire.com/news-releases/asylon-robotics-wins-multi-million-dollar-us-air-force-contract-to-bring-agilitys-humanoid-to-aircraft-inspections-302957365.html",
           "access": "free",
-          "published_at": "2026-12-02T14:10:19+00:00",
+          "published_at": "2026-12-03T21:38:00+00:00",
+          "kind": "distributed press release"
+        },
+        {
+          "publisher": "Quiver Quantitative",
+          "url": "https://www.quiverquant.com/news/Asylon+Robotics+and+Agility+Robotics+Win+U.S.+Air+Force+SBIR+Contract+to+Deploy+Digit+for+Autonomous+Aircraft+Inspections",
+          "access": "free",
+          "published_at": "2026-12-03T21:22:00+00:00",
           "kind": "reporting"
         }
       ],
       "score": 83
     },
     {
-      "headline": "First Air Force B-52 Arrives at Boeing for Commercial Engine Replacement Program Retrofit",
-      "summary": "A B-52H Stratofortress has arrived at Boeing's San Antonio, Texas, facility, to receive eight new engines and a new radar. Once those upgrades are complete, the bomber will become a key test asset for the B-52's sweeping modernization program.",
-      "why_it_matters": "Initiating the engineering and manufacturing development phase advances major bomber modernization efforts aimed at extending operational lifespans through the 2050s.",
-      "category": "industry",
-      "companies": [
-        "Boeing",
-        "Rolls-Royce"
-      ],
-      "topics": [
-        "Aviation",
-        "Manufacturing",
-        "Procurement"
-      ],
-      "sources": [
-        {
-          "publisher": "Defence Industry Europe",
-          "url": "https://defence-industry.eu/u-s-air-force-says-first-b-52-has-arrived-at-boeing-for-engine-swap-to-keep-bomber-flying-through-2050s/",
-          "access": "free",
-          "published_at": "2026-12-02T23:09:34+00:00",
-          "kind": "reporting"
-        },
-        {
-          "publisher": "Air & Space Forces Magazine",
-          "url": "https://www.airandspaceforces.com/first-b-52-arrives-boeing-facility-new-engines/",
-          "access": "free",
-          "published_at": "2026-12-02T21:58:21+00:00",
-          "kind": "reporting"
-        },
-        {
-          "publisher": "AeroTime",
-          "url": "https://www.aerotime.aero/articles/b-52-boeing-b-52j-engine-upgrade",
-          "access": "free",
-          "published_at": "2026-12-03T13:41:47+00:00",
-          "kind": "reporting"
-        },
-        {
-          "publisher": "Aviation Week (related reading)",
-          "url": "https://aviationweek.com/defense/aircraft-propulsion/boeing-start-first-b-52-reengining-modification",
-          "access": "paywalled",
-          "kind": "supplemental reading; full text not accessed",
-          "published_at": "2026-12-03T10:51:19+00:00",
-          "used_as_evidence": false
-        }
-      ],
-      "score": 82
-    },
-    {
-      "headline": "Northrop Grumman Expands Apopka Advanced Packaging Facility to Boost U.S. Microelectronics Capacity",
-      "summary": "Northrop Grumman has expanded its Microelectronics Center's Advanced Packaging mu-Line in Apopka, Florida, strengthening U.S. capacity for critical microelectronics. The company has now invested more than $70 million in the site, adding 15,000 square feet of manufacturing and cleanroom space with state-of-the-art equipment.",
-      "why_it_matters": "Expanding onshore, open-access microelectronics manufacturing capacity addresses critical domestic semiconductor packaging dependencies for defense and commercial customers.",
-      "category": "industry",
-      "companies": [
-        "Northrop Grumman"
-      ],
-      "topics": [
-        "Manufacturing",
-        "Supply Chain",
-        "Procurement"
-      ],
-      "sources": [
-        {
-          "publisher": "Northrop Grumman",
-          "url": "https://news.northropgrumman.com/microelectronics/northrop-grumman-continues-to-lead-us-microelectronics-production-for-defense-and-commercial-use-with-expanded-advanced-packaging-facility-in-florida",
-          "access": "free",
-          "published_at": "2026-12-02T15:41:56+00:00",
-          "kind": "company announcement"
-        }
-      ],
-      "score": 82
-    },
-    {
-      "headline": "Anduril Selects Ursa Major as Second Solid Rocket Motor Source for Future Missile Systems",
-      "summary": "Anduril has tapped Ursa Major as a second source to build solid rocket motors for future missile systems that Anduril has not yet revealed, the companies announced today, marking the first such deal between the two defense tech startups. Under a multimillion dollar contract, Ursa will design and develop a new mid-size solid rocket motor from scratch.",
-      "why_it_matters": "Diversifying motor suppliers underscores deliberate supply chain mitigation strategies among emerging defense contractors scaling next-generation munition programs.",
+      "headline": "Space Force Selects Anduril, Leonardo DRS, and Snowflake for Project Hydra C2 Prototype",
+      "summary": "The U.S. Space Force and Defense Innovation Unit selected Anduril, Leonardo DRS, and Snowflake to develop prototype software for Project Hydra. The program aims to modernize space ground architectures and resolve incompatible satellite control silos by linking legacy hardware, cloud platforms, and data fabric architectures.",
+      "why_it_matters": "Commercial software solutions are being selected over traditional monolithic acquisitions to establish open data fabrics across military space operational networks.",
       "category": "industry",
       "companies": [
         "Anduril",
-        "Ursa Major"
+        "Leonardo DRS",
+        "Snowflake"
       ],
       "topics": [
-        "Missiles",
-        "Supply Chains",
-        "Manufacturing"
+        "space systems",
+        "command and control",
+        "data fabric",
+        "defense software"
       ],
       "sources": [
+        {
+          "publisher": "Military Embedded Systems",
+          "url": "https://militaryembedded.com/comms/communications/mesh-network-prototype-selected-for-space-force-command-and-control-program",
+          "access": "free",
+          "published_at": "2026-12-04T15:58:29+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "Quiver Quantitative",
+          "url": "https://www.quiverquant.com/news/Leonardo+DRS+Selected+by+Defense+Innovation+Unit+to+Develop+Project+Hydra+Prototype+for+U.S.+Space+Force",
+          "access": "free",
+          "published_at": "2026-12-04T13:41:00+00:00",
+          "kind": "reporting"
+        },
         {
           "publisher": "Breaking Defense",
-          "url": "https://breakingdefense.com/2026/12/anduril-picks-ursa-major-as-second-solid-rocket-motor-source-for-mystery-missile/",
+          "url": "https://breakingdefense.com/2026/12/diu-space-force-launch-project-hydra-to-link-siloed-space-ground-systems/",
           "access": "free",
-          "published_at": "2026-12-03T14:03:00+00:00",
+          "published_at": "2026-12-04T16:45:20+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 82
+    },
+    {
+      "headline": "Pentagon Permits Case-by-Case Critical Mineral Procurement Waivers for Defense Contractors",
+      "summary": "Pentagon officials have informed major contractors that case-by-case waivers will be granted to allow the use of Chinese critical minerals in urgent situations. The decision follows warnings from defense firms regarding inadequate domestic and allied supplies of missiles and ammunition.",
+      "why_it_matters": "The waiver authority signals to defense marketers and prime contractors that short-term supply chain bottlenecks will not halt production schedules, even as long-term domestic sourcing requirements tighten.",
+      "category": "industry",
+      "companies": [
+        "MP Materials",
+        "USA Rare Earth"
+      ],
+      "topics": [
+        "critical minerals",
+        "supply chain",
+        "defense procurement",
+        "pentagon waivers"
+      ],
+      "sources": [
+        {
+          "publisher": "TradingView",
+          "url": "https://www.tradingview.com/news/stocktwits:fab797e11094b:0-mp-usar-stocks-slide-pentagon-reportedly-allows-waivers-on-chinese-critical-minerals-procurement/",
+          "access": "free",
+          "published_at": "2026-12-04T17:47:27+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 82
+    },
+    {
+      "headline": "Apex Announces Software-Driven Factory 2 Expansion to Build Daily Satellite Platforms",
+      "summary": "Spacecraft manufacturer Apex announced plans to construct a 215,000-square-foot facility called Factory 2 in Los Angeles designed to produce more than 365 satellite buses per year. Controlled by Apex's proprietary Octopus software, the site will target high-rate production of Comet Mini and Comet XL platforms starting in 2028.",
+      "why_it_matters": "Apex's software-centric manufacturing model targets satellite bus delivery lead times, positioning standardized platform availability as a primary key differentiator for constellation operators.",
+      "category": "industry",
+      "companies": [
+        "Apex"
+      ],
+      "topics": [
+        "satellites",
+        "spacecraft manufacturing",
+        "software-driven factory",
+        "constellations"
+      ],
+      "sources": [
+        {
+          "publisher": "Interesting Engineering",
+          "url": "https://interestingengineering.com/innovation/software-driven-factory-spacecraft-production-one-a-day",
+          "access": "free",
+          "published_at": "2026-12-04T02:08:00+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 81
+    },
+    {
+      "headline": "Airlink Secures World-First ETOPS 120 Approval for Embraer E195-E2",
+      "summary": "South African regional carrier Airlink became the first operator globally to receive ETOPS 120 certification for the Pratt & Whitney GTF-powered Embraer E195-E2. The regulatory milestone allows the twin-engine jet to operate up to 120 minutes from emergency diversion airports, opening direct routes across the Indian Ocean between Cape Town and Mauritius.",
+      "why_it_matters": "Securing extended overwater operational clearance expands the commercial deployment flexibility of single-aisle regional jets on oceanic corridors.",
+      "category": "industry",
+      "companies": [
+        "Airlink",
+        "Embraer",
+        "Pratt & Whitney"
+      ],
+      "topics": [
+        "civil aviation",
+        "etops",
+        "commercial engines",
+        "airline operations"
+      ],
+      "sources": [
+        {
+          "publisher": "Business Insider Africa",
+          "url": "https://africa.businessinsider.com/local/markets/south-africas-airlink-makes-aviation-history-with-worlds-first-approval-for-longer/93yje95",
+          "access": "free",
+          "published_at": "2026-12-04T14:09:36+00:00",
           "kind": "reporting"
         }
       ],
       "score": 80
     },
     {
-      "headline": "Bombardier Completes Acquisition of MHI Canada Aerospace to Bring All Business Jet Wing Production In-House",
-      "summary": "Bombardier is now building the wings for every business jet in its lineup after completing its purchase of MHI Canada Aerospace's manufacturing operations in Mississauga, Ontario. The Canadian aircraft manufacturer announced the closing on December 1, 2026, three months after it agreed to buy the assets from Mitsubishi Heavy Industries.",
-      "why_it_matters": "Consolidating aerostructures and wing manufacturing operations under an in-house structure deepens supply chain vertical integration across major business jet programs.",
+      "headline": "Saronic Contracts Pemamek for $60M Automated Steel Fabrication Line at Texas Shipyard",
+      "summary": "Saronic Technologies signed a $60 million contract with Pemamek to provide automated steel fabrication lines for its Port Alpha shipyard in Brownsville, Texas. The digital manufacturing setup is engineered to support modular vessel construction and process 75,000 tonnes of steel annually.",
+      "why_it_matters": "Saronic's investment underscores how naval defense entrants are using modern, software-driven factory automation to challenge traditional shipyard build rates.",
       "category": "industry",
       "companies": [
-        "Bombardier",
-        "Mitsubishi Heavy Industries"
+        "Saronic",
+        "Pemamek",
+        "Syncrolift"
       ],
       "topics": [
-        "Aviation",
-        "Manufacturing",
-        "Supply Chain",
-        "M&A"
+        "shipbuilding",
+        "automation",
+        "manufacturing",
+        "naval surface vessels"
       ],
       "sources": [
         {
-          "publisher": "AeroTime",
-          "url": "https://www.aerotime.aero/articles/bombardier-business-jet-wing-production-mississauga",
+          "publisher": "gCaptain",
+          "url": "https://gcaptain.com/saronic-advances-port-alpha-shipyard-with-60-million-automation-contract/",
           "access": "free",
-          "published_at": "2026-12-03T20:46:53+00:00",
+          "published_at": "2026-12-04T18:08:04+00:00",
           "kind": "reporting"
         }
       ],
       "score": 80
     },
     {
-      "headline": "U.S. Navy Awards Lockheed Martin $827 Million eCASS Contract for Aviation Maintenance",
-      "summary": "The U.S. Navy's Common Aviation Support Equipment program office awarded Lockheed Martin a six-year indefinite-delivery, indefinite-quantity contract valued at $827.2 million for the third full rate production of the electronic Consolidated Automated Support System. The production contract delivers eCASS automatic test stations globally ashore and afloat.",
-      "why_it_matters": "Securing multi-year sustainment awards stabilizes long-term avionics testing support and fleet maintenance pipelines across naval aviation assets.",
+      "headline": "Rolls-Royce Replaces Hydraulic Mechanical Units on Airbus A330neo Trent 7000 Engines",
+      "summary": "Rolls-Royce is replacing faulty hydraulic mechanical units on Trent 7000 engines powering Airbus A330neo jets following a software update issue. Airbus confirmed that four affected production aircraft have received replacement parts to maintain assembly schedules alongside repairs on affected in-service aircraft.",
+      "why_it_matters": "Component reliability issues on sole-source engine platforms compound existing supply chain friction and impact delivery commitments for commercial widebody airframes.",
       "category": "industry",
       "companies": [
-        "Lockheed Martin"
+        "Rolls-Royce",
+        "Airbus"
       ],
       "topics": [
-        "Aviation",
-        "Procurement",
-        "Naval"
+        "commercial aviation",
+        "jet engines",
+        "mro",
+        "supply chain"
       ],
       "sources": [
         {
-          "publisher": "DVIDS",
-          "url": "https://www.dvidshub.net/news/580657/navy-awards-electronic-consolidated-automated-support-system-full-rate-production-contract-boosting-aviation-maintenance-readiness",
+          "publisher": "Dj's Aviation",
+          "url": "https://djsaviation.net/rolls-royce-confirms-airbus-a330neo-issue/",
           "access": "free",
-          "published_at": "2026-12-03T19:48:00+00:00",
+          "published_at": "2026-12-04T09:22:02+00:00",
           "kind": "reporting"
         }
       ],
-      "score": 78
+      "score": 79
+    },
+    {
+      "headline": "Slovakia Orders Three Airbus H215 Helicopters via EU rescEU Framework",
+      "summary": "Slovakia's Ministry of the Interior signed a framework agreement to acquire three Airbus H215 heavy twin-engine helicopters funded by the EU's rescEU mechanism. The deal includes a comprehensive support package featuring Parts-By-the-Hour maintenance, spare parts, and specialized flight training.",
+      "why_it_matters": "The selection illustrates how civil protection authorities leverage multilateral EU funding mechanisms to recapitalize heavy-lift emergency response fleets.",
+      "category": "industry",
+      "companies": [
+        "Airbus",
+        "Airbus Helicopters"
+      ],
+      "topics": [
+        "civil protection",
+        "helicopters",
+        "resceu",
+        "procurement"
+      ],
+      "sources": [
+        {
+          "publisher": "Machinery Market",
+          "url": "https://www.machinery-market.co.uk/news/43998/Slovakia-signs-contract-for-Airbus-helicopters-for-disaster-relief",
+          "access": "free",
+          "published_at": "2026-12-04T10:34:02+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 76
     }
   ],
-  "coverage_start": "2026-11-30T09:49:59.319656+00:00",
-  "coverage_end": "2026-12-03T22:20:41.302849+00:00",
-  "today_in_a_sentence": "The aerospace and defense sector saw major corporate and manufacturing milestones, featuring Archer Aviation's acquisition of Wisk, Insitu, and SkyGrid, and Bombardier bringing all business jet wing production in-house. Meanwhile, defense manufacturers advanced military capabilities, with the U.S. Navy receiving its 500th LRASM missile, Lockheed Martin unveiling a ground-launched JASSM variant, and Israel completing the first flight test of the Arrow 4 interceptor."
+  "coverage_start": "2026-12-03T16:20:41.302849+00:00",
+  "coverage_end": "2026-12-04T19:03:26.205652+00:00",
+  "today_in_a_sentence": "Defense sector developments center on surging production capabilities, with Lockheed Martin tripling its PAC-3 MSE capacity and L3Harris expanding a Navy partnership for Tomahawk warhead assembly. Concurrently, the U.S. Air Force outlined a multi-phase timeline for its Counter-Air Missile Program, awarding contracts to Anduril, Castelion, and Sierra Nevada Corp. Additionally, the Pentagon will permit case-by-case waivers for contractors to use Chinese critical minerals in urgent defense situations."
 }
