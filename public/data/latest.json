@@ -1,367 +1,339 @@
 {
-  "date": "2026-12-04",
-  "published_at": "2026-12-04T19:03:26.205652+00:00",
+  "date": "2026-12-07",
+  "published_at": "2026-12-07T23:49:24.380322+00:00",
   "stories": [
     {
-      "headline": "Lockheed Martin Triples PAC-3 MSE Capacity and Targets 2027 ACE Flight",
-      "summary": "Lockheed Martin is tripling its PAC-3 MSE production capacity to address surging global air and missile defense requirements across 17 partner nations. The company is also completing warhead testing for its lower-cost PAC-3 Adapted Capability Effector ahead of its planned initial flight in 2027.",
-      "why_it_matters": "Lockheed's high-rate manufacturing investments and tiered effector platform strategy demonstrate how prime contractors are responding to international demand for affordable inventory depth.",
+      "headline": "Shield AI Begins Engine Runs and Prepares First Flight Campaign for X-BAT Stealth VTOL Drone",
+      "summary": "Shield AI has started engine tests in Kansas for its X-BAT jet-powered stealth VTOL fighter drone ahead of its initial flight campaign. The company plans to begin tethered operations before advancing to untethered flight testing in early 2027.",
+      "why_it_matters": "Demonstrating jet-powered autonomous VTOL capabilities aims to provide fighter-like combat performance without reliance on conventional runways, offering new operational options for naval and land forces.",
       "category": "industry",
       "companies": [
-        "Lockheed Martin"
+        "Shield AI",
+        "General Electric"
       ],
       "topics": [
-        "missile defense",
-        "production capacity",
-        "pac-3",
-        "defense procurement"
+        "drones",
+        "VTOL",
+        "autonomy",
+        "stealth",
+        "flight testing"
       ],
       "sources": [
         {
-          "publisher": "Defence Industry Europe",
-          "url": "https://defence-industry.eu/lockheed-martin-says-it-is-tripling-pac-3-mse-production-capacity-and-plans-first-pac-3-ace-flight-in-2027/",
+          "publisher": "TWZ",
+          "url": "https://www.twz.com/air/x-bat-vtol-fighter-drone-nears-first-flight",
           "access": "free",
-          "published_at": "2026-12-04T00:58:28+00:00",
+          "published_at": "2026-12-07T21:29:12+00:00",
           "kind": "reporting"
         },
         {
-          "publisher": "Lockheed Martin",
-          "url": "https://www.lockheedmartin.com/en-us/news/features/2026/the-pac-3-family-of-systems-a-shared-mission-to-protect-and-defend.html",
-          "access": "free",
-          "published_at": "2026-12-04T00:00:51+00:00",
-          "kind": "company announcement"
+          "publisher": "Aviation Week (related reading)",
+          "url": "https://aviationweek.com/defense/aircraft-propulsion/shields-x-bat-loaded-launcher-set-first-flight",
+          "access": "paywalled",
+          "kind": "supplemental reading; full text not accessed",
+          "published_at": "2026-12-07T22:39:59+00:00",
+          "used_as_evidence": false
         }
       ],
       "score": 88
     },
     {
-      "headline": "FAA Mandates Airbus A220 Throttle Replacements and Freezing Fog Restrictions",
-      "summary": "The US Federal Aviation Administration ordered operators to replace certain Airbus A220 throttle assemblies following an in-flight incident where a thrust lever jammed due to an insufficiently tightened reverser lockout cam. Additionally, a new FAA regulation effective December 14 restricts Airbus A220 takeoffs in freezing fog when visibility drops below 500 feet to prevent engine stalls.",
-      "why_it_matters": "Operational mandates affecting major fleet assets highlight how early-stage component torque defects and severe weather edge cases create operational risks for commercial airline customers.",
+      "headline": "Air Force and DIU Select Seven Vendors for Massed Modular Aircraft Program",
+      "summary": "The U.S. Air Force and Defense Innovation Unit selected seven companies to advance candidate designs for the Massed Modular Aircraft program. The effort seeks a lower-cost, modular alternative to replace MQ-9A Reaper losses with an initial target of fielding at least 180 uncrewed aircraft.",
+      "why_it_matters": "The decision highlights how military customers are prioritizing rapid, lower-cost attrition fill-ins over traditional exquisite platforms, opening operational and marketing space for non-traditional defense vendors.",
+      "category": "industry",
+      "companies": [
+        "Anduril",
+        "Chaos Industries",
+        "General Atomics",
+        "Grid Aero",
+        "Otto Aerospace",
+        "Shield AI",
+        "Swarm Aero"
+      ],
+      "topics": [
+        "drones",
+        "procurement",
+        "autonomy"
+      ],
+      "sources": [
+        {
+          "publisher": "Breaking Defense",
+          "url": "https://breakingdefense.com/2026/12/air-force-diu-pick-seven-contenders-to-replace-reaper-in-mma-program/",
+          "access": "free",
+          "published_at": "2026-12-06T11:26:07+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "Aviation Week (related reading)",
+          "url": "https://aviationweek.com/defense/aircraft-propulsion/pentagon-names-massed-modular-aircraft-prototype-contractors",
+          "access": "paywalled",
+          "kind": "supplemental reading; full text not accessed",
+          "published_at": "2026-12-07T11:51:39+00:00",
+          "used_as_evidence": false
+        }
+      ],
+      "score": 85
+    },
+    {
+      "headline": "Airbus and Toshiba Advance Superconducting Propulsion Partnership for Hydrogen Aircraft",
+      "summary": "Airbus and Toshiba signed a Memorandum of Understanding to expand their collaboration on superconducting electric propulsion technologies for future hydrogen-powered aircraft. The agreement establishes a framework to co-design, manufacture, and test a full-scale functional prototype of a superconducting motor.",
+      "why_it_matters": "The partnership targets the scaling of low-emission propulsion for larger single-aisle commercial aircraft, positioning cryogenic-superconducting architecture as a key capability for future zero-emission platforms.",
       "category": "industry",
       "companies": [
         "Airbus",
-        "Pratt & Whitney"
+        "Toshiba"
       ],
       "topics": [
-        "civil aviation",
-        "airworthiness directives",
-        "regulatory compliance",
-        "flight safety"
+        "superconducting propulsion",
+        "hydrogen-powered aircraft",
+        "electric propulsion",
+        "decarbonization"
       ],
       "sources": [
         {
-          "publisher": "AeroTime",
-          "url": "https://www.aerotime.aero/articles/faa-airbus-a220-throttle-replacements",
+          "publisher": "Airbus",
+          "url": "https://www.airbus.com/en/newsroom/press-releases/2026-12-airbus-and-toshiba-strengthen-collaboration-on-superconducting-propulsion-for-hydrogen-powered",
           "access": "free",
-          "published_at": "2026-12-03T22:09:21+00:00",
-          "kind": "reporting"
-        },
-        {
-          "publisher": "FOX Weather",
-          "url": "https://www.foxweather.com/weather-news/air-travel-freezing-fog-faa-rule-airbus-a220-holiday-season",
-          "access": "free",
-          "published_at": "2026-12-03T19:32:00+00:00",
-          "kind": "reporting"
+          "published_at": "2026-12-07T03:00:00+00:00",
+          "kind": "company announcement"
         }
       ],
       "score": 85
     },
     {
-      "headline": "Air Force Outlines Multi-Phase Timeline for CAMP Containerized Missile Program",
-      "summary": "The U.S. Air Force outlined a multi-phase timeline for its Counter-Air Missile Program (CAMP) to develop low-cost counter-air missiles and containerized launchers. The service confirmed contract awards to Anduril, Castelion, and Sierra Nevada Corp, with individual contract values reaching up to $215 million.",
-      "why_it_matters": "The program structure reflects growing customer demand for low-cost, mass-producible munitions and open-architecture ground launchers, opening competitive avenues for non-traditional primes.",
+      "headline": "Royal Navy to Test Northrop Grumman Talon CCA from Carrier in 2027",
+      "summary": "The UK Royal Navy signed an agreement with Northrop Grumman to launch its jet-powered Talon Collaborative Combat Aircraft demonstrator from an unmodified Queen Elizabeth-class carrier in late 2027. Under Project Vanquish, the trial will test autonomous carrier launch without catapults or arresting gear to evaluate hybrid air wing operations alongside F-35Bs.",
+      "why_it_matters": "The initiative marks a key milestone in uncrewed carrier aviation, proving that loyal wingman platforms can integrate into existing naval flight decks without massive infrastructure overhauls.",
       "category": "industry",
       "companies": [
-        "Anduril",
-        "Castelion",
-        "Sierra Nevada Corp",
-        "Specter Aerospace",
-        "Mach Industries"
+        "Northrop Grumman"
       ],
       "topics": [
-        "missiles",
-        "containerized launchers",
-        "counter-air",
-        "usaf"
-      ],
-      "sources": [
-        {
-          "publisher": "Breaking Defense",
-          "url": "https://breakingdefense.com/2026/12/going-camping-air-force-shares-timeline-for-low-cost-containerized-missile-program/",
-          "access": "free",
-          "published_at": "2026-12-04T14:18:04+00:00",
-          "kind": "reporting"
-        }
-      ],
-      "score": 85
-    },
-    {
-      "headline": "L3Harris Expands Navy Partnership to Surge Tomahawk Warhead Production",
-      "summary": "L3Harris Technologies expanded its public-private partnership with the Naval Surface Warfare Center Indian Head Division to manufacture unitary warheads for the Tomahawk cruise missile. The agreement leverages Navy facilities and personnel to mix, cast, and assemble high-explosive warhead fills, addressing precision munitions bottlenecks without building greenfield commercial factories.",
-      "why_it_matters": "Utilizing organic defense industrial base infrastructure allows contractors to ramp up energetics production rapidly while navigating environmental and regulatory hurdles.",
-      "category": "industry",
-      "companies": [
-        "L3Harris Technologies",
-        "RTX"
-      ],
-      "topics": [
-        "defense manufacturing",
-        "cruise missiles",
-        "energetics",
-        "supply chain"
-      ],
-      "sources": [
-        {
-          "publisher": "Interesting Engineering",
-          "url": "https://interestingengineering.com/military/l3harris-us-navy-expand-tomahawk-warheads",
-          "access": "free",
-          "published_at": "2026-12-04T15:33:00+00:00",
-          "kind": "reporting"
-        }
-      ],
-      "score": 84
-    },
-    {
-      "headline": "U.S. Air Force Taps Asylon and Agility Robotics to Field Digit Humanoid for Aircraft Inspections",
-      "summary": "Asylon Robotics won a multi-million-dollar SBIR Direct-to-Phase II contract with the U.S. Air Force to integrate Agility Robotics' Digit humanoid robot into aircraft maintenance operations. The 18-month program at Robins Air Force Base will incorporate Digit into Asylon's DroneIQ platform to coordinate aerial, quadruped, and humanoid robots under a single operator.",
-      "why_it_matters": "Combining heterogeneous aerial and ground autonomous platforms under unified command software offers a path to alleviate chronic military depot maintenance delays.",
-      "category": "industry",
-      "companies": [
-        "Asylon Robotics",
-        "Agility Robotics"
-      ],
-      "topics": [
+        "drones",
         "autonomy",
-        "humanoid robotics",
-        "aircraft maintenance",
-        "defense innovation"
+        "naval"
       ],
       "sources": [
+        {
+          "publisher": "Defense News",
+          "url": "https://www.defensenews.com/global/europe/2026/12/07/british-navy-to-launch-northrops-talon-combat-drone-from-aircraft-carrier/",
+          "access": "unknown",
+          "published_at": "2026-12-07T17:19:32+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "Naval News",
+          "url": "https://www.navalnews.com/naval-news/2026/12/royal-navy-northrop-grumman-talon-cca-carrier-trials-2027/",
+          "access": "free",
+          "published_at": "2026-12-07T13:24:25+00:00",
+          "kind": "reporting"
+        },
         {
           "publisher": "AeroTime",
-          "url": "https://www.aerotime.aero/articles/us-air-force-humanoid-robot-aircraft-inspections",
+          "url": "https://www.aerotime.aero/articles/royal-navy-talon-jet-combat-drone-carrier-2027",
           "access": "free",
-          "published_at": "2026-12-04T14:29:27+00:00",
-          "kind": "reporting"
-        },
-        {
-          "publisher": "PR Newswire",
-          "url": "https://www.prnewswire.com/news-releases/asylon-robotics-wins-multi-million-dollar-us-air-force-contract-to-bring-agilitys-humanoid-to-aircraft-inspections-302957365.html",
-          "access": "free",
-          "published_at": "2026-12-03T21:38:00+00:00",
-          "kind": "distributed press release"
-        },
-        {
-          "publisher": "Quiver Quantitative",
-          "url": "https://www.quiverquant.com/news/Asylon+Robotics+and+Agility+Robotics+Win+U.S.+Air+Force+SBIR+Contract+to+Deploy+Digit+for+Autonomous+Aircraft+Inspections",
-          "access": "free",
-          "published_at": "2026-12-03T21:22:00+00:00",
-          "kind": "reporting"
-        }
-      ],
-      "score": 83
-    },
-    {
-      "headline": "Space Force Selects Anduril, Leonardo DRS, and Snowflake for Project Hydra C2 Prototype",
-      "summary": "The U.S. Space Force and Defense Innovation Unit selected Anduril, Leonardo DRS, and Snowflake to develop prototype software for Project Hydra. The program aims to modernize space ground architectures and resolve incompatible satellite control silos by linking legacy hardware, cloud platforms, and data fabric architectures.",
-      "why_it_matters": "Commercial software solutions are being selected over traditional monolithic acquisitions to establish open data fabrics across military space operational networks.",
-      "category": "industry",
-      "companies": [
-        "Anduril",
-        "Leonardo DRS",
-        "Snowflake"
-      ],
-      "topics": [
-        "space systems",
-        "command and control",
-        "data fabric",
-        "defense software"
-      ],
-      "sources": [
-        {
-          "publisher": "Military Embedded Systems",
-          "url": "https://militaryembedded.com/comms/communications/mesh-network-prototype-selected-for-space-force-command-and-control-program",
-          "access": "free",
-          "published_at": "2026-12-04T15:58:29+00:00",
-          "kind": "reporting"
-        },
-        {
-          "publisher": "Quiver Quantitative",
-          "url": "https://www.quiverquant.com/news/Leonardo+DRS+Selected+by+Defense+Innovation+Unit+to+Develop+Project+Hydra+Prototype+for+U.S.+Space+Force",
-          "access": "free",
-          "published_at": "2026-12-04T13:41:00+00:00",
-          "kind": "reporting"
-        },
-        {
-          "publisher": "Breaking Defense",
-          "url": "https://breakingdefense.com/2026/12/diu-space-force-launch-project-hydra-to-link-siloed-space-ground-systems/",
-          "access": "free",
-          "published_at": "2026-12-04T16:45:20+00:00",
+          "published_at": "2026-12-07T15:29:37+00:00",
           "kind": "reporting"
         }
       ],
       "score": 82
     },
     {
-      "headline": "Pentagon Permits Case-by-Case Critical Mineral Procurement Waivers for Defense Contractors",
-      "summary": "Pentagon officials have informed major contractors that case-by-case waivers will be granted to allow the use of Chinese critical minerals in urgent situations. The decision follows warnings from defense firms regarding inadequate domestic and allied supplies of missiles and ammunition.",
-      "why_it_matters": "The waiver authority signals to defense marketers and prime contractors that short-term supply chain bottlenecks will not halt production schedules, even as long-term domestic sourcing requirements tighten.",
+      "headline": "US Navy Plans First Funding for Long-Range Anti-Submarine Standoff Weapon",
+      "summary": "The U.S. Navy has allocated $11.423 million in FY 2027 research funding to begin developing the Long Range ASW Weapon to replace shrinking inventories of RUM-139C missiles. The program schedule includes an AUKUS review, signaling intended weapon compatibility across Australian, British, and American naval forces.",
+      "why_it_matters": "The effort highlights a prioritized shift toward longer-range standoff anti-submarine warfare and trilateral munitions interoperability across MK-41 vertical launch systems.",
       "category": "industry",
-      "companies": [
-        "MP Materials",
-        "USA Rare Earth"
-      ],
+      "companies": [],
       "topics": [
-        "critical minerals",
-        "supply chain",
-        "defense procurement",
-        "pentagon waivers"
+        "anti-submarine warfare",
+        "missiles",
+        "procurement",
+        "AUKUS",
+        "US Navy"
       ],
       "sources": [
         {
-          "publisher": "TradingView",
-          "url": "https://www.tradingview.com/news/stocktwits:fab797e11094b:0-mp-usar-stocks-slide-pentagon-reportedly-allows-waivers-on-chinese-critical-minerals-procurement/",
+          "publisher": "Naval News",
+          "url": "https://www.navalnews.com/naval-news/2026/05/u-s-navy-wants-new-lraw-stand-off-anti-submarine-weapon/",
           "access": "free",
-          "published_at": "2026-12-04T17:47:27+00:00",
+          "published_at": "2026-12-05T08:00:00+00:00",
           "kind": "reporting"
         }
       ],
       "score": 82
     },
     {
-      "headline": "Apex Announces Software-Driven Factory 2 Expansion to Build Daily Satellite Platforms",
-      "summary": "Spacecraft manufacturer Apex announced plans to construct a 215,000-square-foot facility called Factory 2 in Los Angeles designed to produce more than 365 satellite buses per year. Controlled by Apex's proprietary Octopus software, the site will target high-rate production of Comet Mini and Comet XL platforms starting in 2028.",
-      "why_it_matters": "Apex's software-centric manufacturing model targets satellite bus delivery lead times, positioning standardized platform availability as a primary key differentiator for constellation operators.",
+      "headline": "Friendly Fire Incident Downs U.S. F-16 Near Strait of Hormuz",
+      "summary": "A U.S. Air Force F-16 Fighting Falcon was shot down near the Strait of Hormuz on December 4 due to incorrect targeting by another U.S. aircraft. The pilot ejected safely and was initially picked up by a Saronic Corsair autonomous drone boat.",
+      "why_it_matters": "This high-profile friendly fire incident underlines critical operational challenges in identification friend-or-foe and command-and-control integration in high-density combat environments.",
       "category": "industry",
       "companies": [
-        "Apex"
+        "Saronic"
       ],
       "topics": [
-        "satellites",
-        "spacecraft manufacturing",
-        "software-driven factory",
-        "constellations"
+        "aviation",
+        "autonomy",
+        "drones"
       ],
       "sources": [
         {
-          "publisher": "Interesting Engineering",
-          "url": "https://interestingengineering.com/innovation/software-driven-factory-spacecraft-production-one-a-day",
+          "publisher": "Air & Space Forces Magazine",
+          "url": "https://www.airandspaceforces.com/us-air-force-f-16-downed-near-iran-pilot-rescued-drone-boat/",
           "access": "free",
-          "published_at": "2026-12-04T02:08:00+00:00",
+          "published_at": "2026-12-06T00:05:59+00:00",
           "kind": "reporting"
-        }
-      ],
-      "score": 81
-    },
-    {
-      "headline": "Airlink Secures World-First ETOPS 120 Approval for Embraer E195-E2",
-      "summary": "South African regional carrier Airlink became the first operator globally to receive ETOPS 120 certification for the Pratt & Whitney GTF-powered Embraer E195-E2. The regulatory milestone allows the twin-engine jet to operate up to 120 minutes from emergency diversion airports, opening direct routes across the Indian Ocean between Cape Town and Mauritius.",
-      "why_it_matters": "Securing extended overwater operational clearance expands the commercial deployment flexibility of single-aisle regional jets on oceanic corridors.",
-      "category": "industry",
-      "companies": [
-        "Airlink",
-        "Embraer",
-        "Pratt & Whitney"
-      ],
-      "topics": [
-        "civil aviation",
-        "etops",
-        "commercial engines",
-        "airline operations"
-      ],
-      "sources": [
+        },
         {
-          "publisher": "Business Insider Africa",
-          "url": "https://africa.businessinsider.com/local/markets/south-africas-airlink-makes-aviation-history-with-worlds-first-approval-for-longer/93yje95",
+          "publisher": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/05/us-pilot-in-good-condition-after-jet-downed-near-iran-us-military.html",
           "access": "free",
-          "published_at": "2026-12-04T14:09:36+00:00",
+          "published_at": "2026-12-05T08:21:56+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "Defense News",
+          "url": "https://www.defensenews.com/global/mideast-africa/2026/12/04/us-f-16-goes-down-near-iran-pilot-rescued-by-drone-boat-report/",
+          "access": "unknown",
+          "published_at": "2026-12-04T23:58:22+00:00",
           "kind": "reporting"
         }
       ],
       "score": 80
     },
     {
-      "headline": "Saronic Contracts Pemamek for $60M Automated Steel Fabrication Line at Texas Shipyard",
-      "summary": "Saronic Technologies signed a $60 million contract with Pemamek to provide automated steel fabrication lines for its Port Alpha shipyard in Brownsville, Texas. The digital manufacturing setup is engineered to support modular vessel construction and process 75,000 tonnes of steel annually.",
-      "why_it_matters": "Saronic's investment underscores how naval defense entrants are using modern, software-driven factory automation to challenge traditional shipyard build rates.",
-      "category": "industry",
+      "headline": "GE Aerospace and BETA Release 20-Minute Hybrid Flight Documentary 'Beyond 30,000 Feet'",
+      "summary": "GE Aerospace and BETA Technologies released a nearly 20-minute documentary documenting their test campaign of a megawatt-class hybrid electric system integrated into a modified Saab 340B. The film highlights flight achievements including reaching altitudes above 30,000 feet and completing a transatlantic ferry flight.",
+      "why_it_matters": "The long-form documentary demonstrates how B2B propulsion marketers can leverage narrative flight-test storytelling to build technical credibility around next-generation hybrid-electric technologies.",
+      "category": "marketing",
       "companies": [
-        "Saronic",
-        "Pemamek",
-        "Syncrolift"
+        "GE Aerospace",
+        "BETA Technologies",
+        "Boeing"
       ],
       "topics": [
-        "shipbuilding",
-        "automation",
-        "manufacturing",
-        "naval surface vessels"
+        "B2B storytelling",
+        "documentary",
+        "hybrid-electric",
+        "propulsion",
+        "content marketing"
       ],
       "sources": [
         {
-          "publisher": "gCaptain",
-          "url": "https://gcaptain.com/saronic-advances-port-alpha-shipyard-with-60-million-automation-contract/",
+          "publisher": "Wisevoter",
+          "url": "https://wisevoter.com/world/2026/12/07/ge-aerospace-beta-hybrid-flight-documentary",
           "access": "free",
-          "published_at": "2026-12-04T18:08:04+00:00",
+          "published_at": "2026-12-07T14:44:00+00:00",
           "kind": "reporting"
         }
       ],
       "score": 80
     },
     {
-      "headline": "Rolls-Royce Replaces Hydraulic Mechanical Units on Airbus A330neo Trent 7000 Engines",
-      "summary": "Rolls-Royce is replacing faulty hydraulic mechanical units on Trent 7000 engines powering Airbus A330neo jets following a software update issue. Airbus confirmed that four affected production aircraft have received replacement parts to maintain assembly schedules alongside repairs on affected in-service aircraft.",
-      "why_it_matters": "Component reliability issues on sole-source engine platforms compound existing supply chain friction and impact delivery commitments for commercial widebody airframes.",
+      "headline": "Congressional Agreement Reached on Mandating ADS-B In Avionics Technology",
+      "summary": "Four U.S. House and Senate committees reached a bipartisan agreement requiring aircraft equipped with ADS-B Out to also carry and operate ADS-B In technology. The legislative initiative follows NTSB recommendations after a fatal January 2025 midair collision near Washington National Airport.",
+      "why_it_matters": "Mandating dual ADS-B capability creates regulatory momentum for fleet-wide avionics updates across commercial, military, and general aviation aircraft sharing domestic airspace.",
       "category": "industry",
-      "companies": [
-        "Rolls-Royce",
-        "Airbus"
-      ],
+      "companies": [],
       "topics": [
-        "commercial aviation",
-        "jet engines",
-        "mro",
-        "supply chain"
+        "avionics",
+        "aviation safety",
+        "regulation",
+        "ADS-B",
+        "FAA"
       ],
       "sources": [
         {
-          "publisher": "Dj's Aviation",
-          "url": "https://djsaviation.net/rolls-royce-confirms-airbus-a330neo-issue/",
+          "publisher": "Falls Church News-Press",
+          "url": "https://www.fcnp.com/2026/12/07/beyer-welcomes-bipartisan-agreement-on-aviation-safety-legislation/",
           "access": "free",
-          "published_at": "2026-12-04T09:22:02+00:00",
+          "published_at": "2026-12-07T21:37:06+00:00",
           "kind": "reporting"
         }
       ],
       "score": 79
     },
     {
-      "headline": "Slovakia Orders Three Airbus H215 Helicopters via EU rescEU Framework",
-      "summary": "Slovakia's Ministry of the Interior signed a framework agreement to acquire three Airbus H215 heavy twin-engine helicopters funded by the EU's rescEU mechanism. The deal includes a comprehensive support package featuring Parts-By-the-Hour maintenance, spare parts, and specialized flight training.",
-      "why_it_matters": "The selection illustrates how civil protection authorities leverage multilateral EU funding mechanisms to recapitalize heavy-lift emergency response fleets.",
+      "headline": "Raytheon Wins SeaRAM Contract for Australia's Upgraded Mogami Frigates",
+      "summary": "Raytheon secured a contract from Mitsubishi Heavy Industries to supply SeaRAM ship self-defense systems for Australia's SEA 3000 General Purpose Frigate program. Under the agreement, Raytheon will provide launchers, test vehicles, and support services for the first three frigates built in Japan.",
+      "why_it_matters": "The win expands Raytheon's naval point-defense export presence and positions the SeaRAM as a preferred close-in weapon system for allied surface combatant recapitalization efforts.",
       "category": "industry",
       "companies": [
-        "Airbus",
-        "Airbus Helicopters"
+        "RTX",
+        "Raytheon",
+        "Mitsubishi Heavy Industries"
       ],
       "topics": [
-        "civil protection",
-        "helicopters",
-        "resceu",
+        "missiles",
+        "naval",
         "procurement"
       ],
       "sources": [
         {
-          "publisher": "Machinery Market",
-          "url": "https://www.machinery-market.co.uk/news/43998/Slovakia-signs-contract-for-Airbus-helicopters-for-disaster-relief",
+          "publisher": "Naval News",
+          "url": "https://www.navalnews.com/naval-news/2026/05/upgraded-mogami-frigates-for-australia-to-receive-searam/",
           "access": "free",
-          "published_at": "2026-12-04T10:34:02+00:00",
+          "published_at": "2026-12-05T08:00:00+00:00",
           "kind": "reporting"
+        }
+      ],
+      "score": 78
+    },
+    {
+      "headline": "China Southern Selects CFM LEAP-1A Engines for 63 Airbus A320neo Aircraft",
+      "summary": "China Southern Airlines selected CFM International's LEAP-1A engines to power 63 new Airbus A320neo family jets. The deal covers 126 installed engines plus spares for A320neo, A321neo, and A321XLR aircraft slated for delivery between 2028 and 2032.",
+      "why_it_matters": "The major engine selection reinforces CFM International's commercial propulsion footprint in China's rapidly growing single-aisle market.",
+      "category": "industry",
+      "companies": [
+        "CFM International",
+        "Airbus",
+        "China Southern Airlines"
+      ],
+      "topics": [
+        "aviation",
+        "procurement",
+        "manufacturing"
+      ],
+      "sources": [
+        {
+          "publisher": "AeroTime",
+          "url": "https://www.aerotime.aero/articles/china-southern-airlines-cfm-engine-airbus-neo-aircraft",
+          "access": "free",
+          "published_at": "2026-12-07T14:59:16+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 76
+    },
+    {
+      "headline": "Satair Expands Asia-Pacific Aftermarket Footprint with New Guangzhou Hub",
+      "summary": "Airbus services subsidiary Satair signed an agreement to construct a new 17,000-square-metre logistics and warehouse facility in Guangzhou, China, scheduled to open in 2028. The site expands local inventory capacity to support long-term commercial airline fleet growth and MRO demand in southern China and the broader Asia-Pacific region.",
+      "why_it_matters": "The investment strengthens regional aftermarket supply chain responsiveness as commercial aviation services demand in Asia-Pacific is projected to capture over 40% of the global market by 2045.",
+      "category": "industry",
+      "companies": [
+        "Airbus",
+        "Satair"
+      ],
+      "topics": [
+        "MRO",
+        "aftermarket",
+        "supply chain",
+        "logistics",
+        "commercial aviation"
+      ],
+      "sources": [
+        {
+          "publisher": "Airbus",
+          "url": "https://www.airbus.com/en/newsroom/press-releases/2026-12-satair-to-expand-china-footprint-with-new-logistics-centre-in-guangzhou",
+          "access": "free",
+          "published_at": "2026-12-07T11:00:00+00:00",
+          "kind": "company announcement"
         }
       ],
       "score": 76
     }
   ],
-  "coverage_start": "2026-12-03T16:20:41.302849+00:00",
-  "coverage_end": "2026-12-04T19:03:26.205652+00:00",
-  "today_in_a_sentence": "Defense sector developments center on surging production capabilities, with Lockheed Martin tripling its PAC-3 MSE capacity and L3Harris expanding a Navy partnership for Tomahawk warhead assembly. Concurrently, the U.S. Air Force outlined a multi-phase timeline for its Counter-Air Missile Program, awarding contracts to Anduril, Castelion, and Sierra Nevada Corp. Additionally, the Pentagon will permit case-by-case waivers for contractors to use Chinese critical minerals in urgent defense situations."
+  "coverage_start": "2026-12-04T13:03:26.205652+00:00",
+  "coverage_end": "2026-12-07T23:49:24.380322+00:00",
+  "today_in_a_sentence": "Defense developments take center stage as the U.S. Air Force selects seven vendors for its Massed Modular Aircraft program, while Shield AI prepares its X-BAT stealth VTOL drone for initial flight testing. Meanwhile, international aerospace partnerships are advancing next-generation tech, with Airbus and Toshiba expanding hydrogen superconducting propulsion trials and Northrop Grumman agreeing to test its Talon CCA from a Royal Navy carrier in 2027."
 }

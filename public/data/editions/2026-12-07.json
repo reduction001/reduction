@@ -1,0 +1,339 @@
+{
+  "date": "2026-12-07",
+  "published_at": "2026-12-07T23:49:24.380322+00:00",
+  "stories": [
+    {
+      "headline": "Shield AI Begins Engine Runs and Prepares First Flight Campaign for X-BAT Stealth VTOL Drone",
+      "summary": "Shield AI has started engine tests in Kansas for its X-BAT jet-powered stealth VTOL fighter drone ahead of its initial flight campaign. The company plans to begin tethered operations before advancing to untethered flight testing in early 2027.",
+      "why_it_matters": "Demonstrating jet-powered autonomous VTOL capabilities aims to provide fighter-like combat performance without reliance on conventional runways, offering new operational options for naval and land forces.",
+      "category": "industry",
+      "companies": [
+        "Shield AI",
+        "General Electric"
+      ],
+      "topics": [
+        "drones",
+        "VTOL",
+        "autonomy",
+        "stealth",
+        "flight testing"
+      ],
+      "sources": [
+        {
+          "publisher": "TWZ",
+          "url": "https://www.twz.com/air/x-bat-vtol-fighter-drone-nears-first-flight",
+          "access": "free",
+          "published_at": "2026-12-07T21:29:12+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "Aviation Week (related reading)",
+          "url": "https://aviationweek.com/defense/aircraft-propulsion/shields-x-bat-loaded-launcher-set-first-flight",
+          "access": "paywalled",
+          "kind": "supplemental reading; full text not accessed",
+          "published_at": "2026-12-07T22:39:59+00:00",
+          "used_as_evidence": false
+        }
+      ],
+      "score": 88
+    },
+    {
+      "headline": "Air Force and DIU Select Seven Vendors for Massed Modular Aircraft Program",
+      "summary": "The U.S. Air Force and Defense Innovation Unit selected seven companies to advance candidate designs for the Massed Modular Aircraft program. The effort seeks a lower-cost, modular alternative to replace MQ-9A Reaper losses with an initial target of fielding at least 180 uncrewed aircraft.",
+      "why_it_matters": "The decision highlights how military customers are prioritizing rapid, lower-cost attrition fill-ins over traditional exquisite platforms, opening operational and marketing space for non-traditional defense vendors.",
+      "category": "industry",
+      "companies": [
+        "Anduril",
+        "Chaos Industries",
+        "General Atomics",
+        "Grid Aero",
+        "Otto Aerospace",
+        "Shield AI",
+        "Swarm Aero"
+      ],
+      "topics": [
+        "drones",
+        "procurement",
+        "autonomy"
+      ],
+      "sources": [
+        {
+          "publisher": "Breaking Defense",
+          "url": "https://breakingdefense.com/2026/12/air-force-diu-pick-seven-contenders-to-replace-reaper-in-mma-program/",
+          "access": "free",
+          "published_at": "2026-12-06T11:26:07+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "Aviation Week (related reading)",
+          "url": "https://aviationweek.com/defense/aircraft-propulsion/pentagon-names-massed-modular-aircraft-prototype-contractors",
+          "access": "paywalled",
+          "kind": "supplemental reading; full text not accessed",
+          "published_at": "2026-12-07T11:51:39+00:00",
+          "used_as_evidence": false
+        }
+      ],
+      "score": 85
+    },
+    {
+      "headline": "Airbus and Toshiba Advance Superconducting Propulsion Partnership for Hydrogen Aircraft",
+      "summary": "Airbus and Toshiba signed a Memorandum of Understanding to expand their collaboration on superconducting electric propulsion technologies for future hydrogen-powered aircraft. The agreement establishes a framework to co-design, manufacture, and test a full-scale functional prototype of a superconducting motor.",
+      "why_it_matters": "The partnership targets the scaling of low-emission propulsion for larger single-aisle commercial aircraft, positioning cryogenic-superconducting architecture as a key capability for future zero-emission platforms.",
+      "category": "industry",
+      "companies": [
+        "Airbus",
+        "Toshiba"
+      ],
+      "topics": [
+        "superconducting propulsion",
+        "hydrogen-powered aircraft",
+        "electric propulsion",
+        "decarbonization"
+      ],
+      "sources": [
+        {
+          "publisher": "Airbus",
+          "url": "https://www.airbus.com/en/newsroom/press-releases/2026-12-airbus-and-toshiba-strengthen-collaboration-on-superconducting-propulsion-for-hydrogen-powered",
+          "access": "free",
+          "published_at": "2026-12-07T03:00:00+00:00",
+          "kind": "company announcement"
+        }
+      ],
+      "score": 85
+    },
+    {
+      "headline": "Royal Navy to Test Northrop Grumman Talon CCA from Carrier in 2027",
+      "summary": "The UK Royal Navy signed an agreement with Northrop Grumman to launch its jet-powered Talon Collaborative Combat Aircraft demonstrator from an unmodified Queen Elizabeth-class carrier in late 2027. Under Project Vanquish, the trial will test autonomous carrier launch without catapults or arresting gear to evaluate hybrid air wing operations alongside F-35Bs.",
+      "why_it_matters": "The initiative marks a key milestone in uncrewed carrier aviation, proving that loyal wingman platforms can integrate into existing naval flight decks without massive infrastructure overhauls.",
+      "category": "industry",
+      "companies": [
+        "Northrop Grumman"
+      ],
+      "topics": [
+        "drones",
+        "autonomy",
+        "naval"
+      ],
+      "sources": [
+        {
+          "publisher": "Defense News",
+          "url": "https://www.defensenews.com/global/europe/2026/12/07/british-navy-to-launch-northrops-talon-combat-drone-from-aircraft-carrier/",
+          "access": "unknown",
+          "published_at": "2026-12-07T17:19:32+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "Naval News",
+          "url": "https://www.navalnews.com/naval-news/2026/12/royal-navy-northrop-grumman-talon-cca-carrier-trials-2027/",
+          "access": "free",
+          "published_at": "2026-12-07T13:24:25+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "AeroTime",
+          "url": "https://www.aerotime.aero/articles/royal-navy-talon-jet-combat-drone-carrier-2027",
+          "access": "free",
+          "published_at": "2026-12-07T15:29:37+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 82
+    },
+    {
+      "headline": "US Navy Plans First Funding for Long-Range Anti-Submarine Standoff Weapon",
+      "summary": "The U.S. Navy has allocated $11.423 million in FY 2027 research funding to begin developing the Long Range ASW Weapon to replace shrinking inventories of RUM-139C missiles. The program schedule includes an AUKUS review, signaling intended weapon compatibility across Australian, British, and American naval forces.",
+      "why_it_matters": "The effort highlights a prioritized shift toward longer-range standoff anti-submarine warfare and trilateral munitions interoperability across MK-41 vertical launch systems.",
+      "category": "industry",
+      "companies": [],
+      "topics": [
+        "anti-submarine warfare",
+        "missiles",
+        "procurement",
+        "AUKUS",
+        "US Navy"
+      ],
+      "sources": [
+        {
+          "publisher": "Naval News",
+          "url": "https://www.navalnews.com/naval-news/2026/05/u-s-navy-wants-new-lraw-stand-off-anti-submarine-weapon/",
+          "access": "free",
+          "published_at": "2026-12-05T08:00:00+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 82
+    },
+    {
+      "headline": "Friendly Fire Incident Downs U.S. F-16 Near Strait of Hormuz",
+      "summary": "A U.S. Air Force F-16 Fighting Falcon was shot down near the Strait of Hormuz on December 4 due to incorrect targeting by another U.S. aircraft. The pilot ejected safely and was initially picked up by a Saronic Corsair autonomous drone boat.",
+      "why_it_matters": "This high-profile friendly fire incident underlines critical operational challenges in identification friend-or-foe and command-and-control integration in high-density combat environments.",
+      "category": "industry",
+      "companies": [
+        "Saronic"
+      ],
+      "topics": [
+        "aviation",
+        "autonomy",
+        "drones"
+      ],
+      "sources": [
+        {
+          "publisher": "Air & Space Forces Magazine",
+          "url": "https://www.airandspaceforces.com/us-air-force-f-16-downed-near-iran-pilot-rescued-drone-boat/",
+          "access": "free",
+          "published_at": "2026-12-06T00:05:59+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/05/us-pilot-in-good-condition-after-jet-downed-near-iran-us-military.html",
+          "access": "free",
+          "published_at": "2026-12-05T08:21:56+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "Defense News",
+          "url": "https://www.defensenews.com/global/mideast-africa/2026/12/04/us-f-16-goes-down-near-iran-pilot-rescued-by-drone-boat-report/",
+          "access": "unknown",
+          "published_at": "2026-12-04T23:58:22+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 80
+    },
+    {
+      "headline": "GE Aerospace and BETA Release 20-Minute Hybrid Flight Documentary 'Beyond 30,000 Feet'",
+      "summary": "GE Aerospace and BETA Technologies released a nearly 20-minute documentary documenting their test campaign of a megawatt-class hybrid electric system integrated into a modified Saab 340B. The film highlights flight achievements including reaching altitudes above 30,000 feet and completing a transatlantic ferry flight.",
+      "why_it_matters": "The long-form documentary demonstrates how B2B propulsion marketers can leverage narrative flight-test storytelling to build technical credibility around next-generation hybrid-electric technologies.",
+      "category": "marketing",
+      "companies": [
+        "GE Aerospace",
+        "BETA Technologies",
+        "Boeing"
+      ],
+      "topics": [
+        "B2B storytelling",
+        "documentary",
+        "hybrid-electric",
+        "propulsion",
+        "content marketing"
+      ],
+      "sources": [
+        {
+          "publisher": "Wisevoter",
+          "url": "https://wisevoter.com/world/2026/12/07/ge-aerospace-beta-hybrid-flight-documentary",
+          "access": "free",
+          "published_at": "2026-12-07T14:44:00+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 80
+    },
+    {
+      "headline": "Congressional Agreement Reached on Mandating ADS-B In Avionics Technology",
+      "summary": "Four U.S. House and Senate committees reached a bipartisan agreement requiring aircraft equipped with ADS-B Out to also carry and operate ADS-B In technology. The legislative initiative follows NTSB recommendations after a fatal January 2025 midair collision near Washington National Airport.",
+      "why_it_matters": "Mandating dual ADS-B capability creates regulatory momentum for fleet-wide avionics updates across commercial, military, and general aviation aircraft sharing domestic airspace.",
+      "category": "industry",
+      "companies": [],
+      "topics": [
+        "avionics",
+        "aviation safety",
+        "regulation",
+        "ADS-B",
+        "FAA"
+      ],
+      "sources": [
+        {
+          "publisher": "Falls Church News-Press",
+          "url": "https://www.fcnp.com/2026/12/07/beyer-welcomes-bipartisan-agreement-on-aviation-safety-legislation/",
+          "access": "free",
+          "published_at": "2026-12-07T21:37:06+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 79
+    },
+    {
+      "headline": "Raytheon Wins SeaRAM Contract for Australia's Upgraded Mogami Frigates",
+      "summary": "Raytheon secured a contract from Mitsubishi Heavy Industries to supply SeaRAM ship self-defense systems for Australia's SEA 3000 General Purpose Frigate program. Under the agreement, Raytheon will provide launchers, test vehicles, and support services for the first three frigates built in Japan.",
+      "why_it_matters": "The win expands Raytheon's naval point-defense export presence and positions the SeaRAM as a preferred close-in weapon system for allied surface combatant recapitalization efforts.",
+      "category": "industry",
+      "companies": [
+        "RTX",
+        "Raytheon",
+        "Mitsubishi Heavy Industries"
+      ],
+      "topics": [
+        "missiles",
+        "naval",
+        "procurement"
+      ],
+      "sources": [
+        {
+          "publisher": "Naval News",
+          "url": "https://www.navalnews.com/naval-news/2026/05/upgraded-mogami-frigates-for-australia-to-receive-searam/",
+          "access": "free",
+          "published_at": "2026-12-05T08:00:00+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 78
+    },
+    {
+      "headline": "China Southern Selects CFM LEAP-1A Engines for 63 Airbus A320neo Aircraft",
+      "summary": "China Southern Airlines selected CFM International's LEAP-1A engines to power 63 new Airbus A320neo family jets. The deal covers 126 installed engines plus spares for A320neo, A321neo, and A321XLR aircraft slated for delivery between 2028 and 2032.",
+      "why_it_matters": "The major engine selection reinforces CFM International's commercial propulsion footprint in China's rapidly growing single-aisle market.",
+      "category": "industry",
+      "companies": [
+        "CFM International",
+        "Airbus",
+        "China Southern Airlines"
+      ],
+      "topics": [
+        "aviation",
+        "procurement",
+        "manufacturing"
+      ],
+      "sources": [
+        {
+          "publisher": "AeroTime",
+          "url": "https://www.aerotime.aero/articles/china-southern-airlines-cfm-engine-airbus-neo-aircraft",
+          "access": "free",
+          "published_at": "2026-12-07T14:59:16+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 76
+    },
+    {
+      "headline": "Satair Expands Asia-Pacific Aftermarket Footprint with New Guangzhou Hub",
+      "summary": "Airbus services subsidiary Satair signed an agreement to construct a new 17,000-square-metre logistics and warehouse facility in Guangzhou, China, scheduled to open in 2028. The site expands local inventory capacity to support long-term commercial airline fleet growth and MRO demand in southern China and the broader Asia-Pacific region.",
+      "why_it_matters": "The investment strengthens regional aftermarket supply chain responsiveness as commercial aviation services demand in Asia-Pacific is projected to capture over 40% of the global market by 2045.",
+      "category": "industry",
+      "companies": [
+        "Airbus",
+        "Satair"
+      ],
+      "topics": [
+        "MRO",
+        "aftermarket",
+        "supply chain",
+        "logistics",
+        "commercial aviation"
+      ],
+      "sources": [
+        {
+          "publisher": "Airbus",
+          "url": "https://www.airbus.com/en/newsroom/press-releases/2026-12-satair-to-expand-china-footprint-with-new-logistics-centre-in-guangzhou",
+          "access": "free",
+          "published_at": "2026-12-07T11:00:00+00:00",
+          "kind": "company announcement"
+        }
+      ],
+      "score": 76
+    }
+  ],
+  "coverage_start": "2026-12-04T13:03:26.205652+00:00",
+  "coverage_end": "2026-12-07T23:49:24.380322+00:00",
+  "today_in_a_sentence": "Defense developments take center stage as the U.S. Air Force selects seven vendors for its Massed Modular Aircraft program, while Shield AI prepares its X-BAT stealth VTOL drone for initial flight testing. Meanwhile, international aerospace partnerships are advancing next-generation tech, with Airbus and Toshiba expanding hydrogen superconducting propulsion trials and Northrop Grumman agreeing to test its Talon CCA from a Royal Navy carrier in 2027."
+}
