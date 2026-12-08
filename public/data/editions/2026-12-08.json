@@ -1,0 +1,440 @@
+{
+  "date": "2026-12-08",
+  "published_at": "2026-12-08T21:56:45.906952+00:00",
+  "stories": [
+    {
+      "headline": "Flydubai Finalizes $24 Billion Firm Order for 150 Airbus A321neo Aircraft",
+      "summary": "Flydubai converted its previous agreement into a firm order valued at $24 billion for 150 Airbus A321neo aircraft, covering both A321LR and A321XLR variants. The transaction marks the first Airbus acquisition for the historically Boeing-only operator, with initial aircraft deliveries scheduled to commence in 2031.",
+      "why_it_matters": "Reduction analysis: Securing flydubai breaks Boeing's narrowbody monopoly at a key Gulf carrier and cements Airbus's long-range single-aisle dominance for mid-haul hub operations out of Dubai.",
+      "category": "industry",
+      "companies": [
+        "Airbus",
+        "flydubai",
+        "Boeing"
+      ],
+      "topics": [
+        "commercial aviation",
+        "aircraft orders",
+        "fleet strategy"
+      ],
+      "sources": [
+        {
+          "publisher": "www.insideflyer.com",
+          "url": "https://www.insideflyer.com/posts/flydubai-confirms-firm-order-for-150-airbus-jets/",
+          "access": "free",
+          "published_at": "2026-12-08T20:22:28+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "Economy Class & Beyond -",
+          "url": "https://economyclassandbeyond.boardingarea.com/2026/12/08/flydubai-formally-signs-for-150-airbus-a321neo-family-aircraft/",
+          "access": "free",
+          "published_at": "2026-12-08T18:12:35+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "Aerospace Global News",
+          "url": "https://aerospaceglobalnews.com/news/flydubai-confirms-24-billion-order-150-airbus-a321neo-aircraft/",
+          "access": "free",
+          "published_at": "2026-12-08T15:18:49+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "The National",
+          "url": "https://www.thenationalnews.com/business/aviation/2026/12/08/flydubai-confirms-24bn-order-for-150-airbus-aircraft/",
+          "access": "free",
+          "published_at": "2026-12-08T12:09:02+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "Air Data News",
+          "url": "https://www.airdatanews.com/flydubai-firms-up-order-for-150-airbus-a321-lr-and-a321-xlr-aircraft/",
+          "access": "free",
+          "published_at": "2026-12-08T14:13:28+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 90
+    },
+    {
+      "headline": "Raytheon Wins $745 Million Missile Defense Agency Contract for SM-3 Block IIA Interceptors",
+      "summary": "Raytheon, RTX Corporation's defense unit, was awarded a $745 million contract by the Missile Defense Agency for the production and sustainment of Standard Missile-3 Block IIA interceptors. The award directly supports operations at Raytheon facilities in Tucson and Huntsville while enhancing delivery capacity for U.S. and allied ballistic missile defense needs.",
+      "why_it_matters": "Reduction analysis: The award confirms durable allied demand for upper-tier ballistic missile interceptors and expands Raytheon's production base across its expanded integration facilities in Alabama.",
+      "category": "industry",
+      "companies": [
+        "RTX",
+        "Raytheon"
+      ],
+      "topics": [
+        "missile defense",
+        "air defense",
+        "defense contracts"
+      ],
+      "sources": [
+        {
+          "publisher": "ad-hoc-news.de",
+          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/rtx-corporation-stock-raytheon-wins-usd-745-million-sm-3-contract/70657873",
+          "access": "free",
+          "published_at": "2026-12-08T15:48:52+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 88
+    },
+    {
+      "headline": "Swarm Aero Receives $40.6 Million U.S. Navy Production Award for Legion C2 Software",
+      "summary": "Swarm Aero was awarded a U.S. Navy production contract by DRPM RAS for service-wide deployment of its Legion command-and-control software across heterogeneous autonomous systems. The award has a first-year contracted value of $40.6 million with options extending over five years as a follow-on to prototype work supporting Replicator.",
+      "why_it_matters": "The transition of platform-agnostic autonomy software from prototyping into full navy-wide production validates command-and-control integration as a crucial bottleneck solved for scaling multi-domain uncrewed fleets.",
+      "category": "industry",
+      "companies": [
+        "Swarm Aero"
+      ],
+      "topics": [
+        "autonomy",
+        "drones",
+        "procurement",
+        "naval"
+      ],
+      "sources": [
+        {
+          "publisher": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/technology/articles/swarm-aero-awarded-40-million-130000449.html",
+          "access": "free",
+          "published_at": "2026-12-08T13:00:00+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 88
+    },
+    {
+      "headline": "U.S. Army Flight-Tests Autonomous UH-60L Black Hawk in 50-Mile Operational Demonstration",
+      "summary": "The U.S. Army successfully completed a two-hour uncrewed flight demonstration of an autonomous UH-60L Black Hawk helicopter managed from more than 50 miles away. Conducted at Redstone Army Airfield, the aircraft navigated obstacles independently and landed in an unprepared field without pilot intervention.",
+      "why_it_matters": "Reduction analysis: Proving uncrewed logistics capability on legacy airframes provides a cost-effective roadmap to retrofit existing military utility helicopter fleets for contested-logistics environments.",
+      "category": "industry",
+      "companies": [
+        "Honeywell",
+        "Moog",
+        "Near Earth Autonomy",
+        "XP Services"
+      ],
+      "topics": [
+        "military autonomy",
+        "rotorcraft",
+        "U.S. Army"
+      ],
+      "sources": [
+        {
+          "publisher": "Defense News",
+          "url": "https://www.defensenews.com/industry/2026/12/08/autonomous-black-hawk-navigates-lands-without-assistance/",
+          "access": "unknown",
+          "published_at": "2026-12-08T21:28:35+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 85
+    },
+    {
+      "headline": "IATA, Airbus, Boeing, and MIGA Launch SAF Risk-Pooling Guarantee Pilot",
+      "summary": "A coalition led by IATA and including Airbus, Boeing, and MIGA established the Sustainable Aviation Fuel Activation & Guarantee Pilot to address financial barriers. Scheduled for 2027 testing, the pilot will pool airline demand and introduce risk-transfer mechanisms to make voluntary SAF procurement more affordable.",
+      "why_it_matters": "By directly funding and de-risking environmental attribute purchases alongside financial institutions, OEMs are helping commercial customers overcome steep price premiums that delay sustainable aviation commitments.",
+      "category": "industry",
+      "companies": [
+        "Airbus",
+        "Boeing",
+        "BOC Aviation",
+        "Fiji Airways",
+        "Malaysia Aviation Group"
+      ],
+      "topics": [
+        "aviation",
+        "supply chains"
+      ],
+      "sources": [
+        {
+          "publisher": "The Star",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/09/mag-joins-global-saf-pilot",
+          "access": "free",
+          "published_at": "2026-12-08T20:33:26+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "IndexBox",
+          "url": "https://www.indexbox.io/blog/iata-led-coalition-launches-sustainable-aviation-fuel-activation-and-guarantee-pilot/",
+          "access": "free",
+          "published_at": "2026-12-08T13:41:31+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "aviationtoday.in",
+          "url": "https://aviationtoday.in/sustainable-aviation-fuel/iata-launches-global-saf-pilot-to-pool-airline-demand-and-share-procurement-risks/",
+          "access": "free",
+          "published_at": "2026-12-08T10:57:08+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "IATA",
+          "url": "https://www.iata.org/en/pressroom/2026-releases/12-08-new-saf-pilot-unlock-investment-expand-access-sustainable-aviation-fuel/",
+          "access": "free",
+          "published_at": "2026-12-08T10:25:39+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "Newswav",
+          "url": "https://newswav.com/article/sustainable-aviation-fuel-production-expected-to-increase-to-3-2-mln-tonnes-A2612_vrbfJo",
+          "access": "free",
+          "published_at": "2026-12-08T15:02:45+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 85
+    },
+    {
+      "headline": "L3Harris Secures $544 Million Lockheed Martin Contract for Viper Shield Electronic Warfare Systems",
+      "summary": "L3Harris Technologies received a $544 million contract from Lockheed Martin to provide Viper Shield electronic warfare suites for partner nations, including Poland and Peru. The new award expands L3Harris's total order book to 279 Viper Shield systems across eight allied partner nations.",
+      "why_it_matters": "Reduction analysis: The contract reinforces L3Harris's lock on international F-16 electronic warfare modernizations, serving as an attractive upgrade model as allied air forces counter advanced radar and missile threats.",
+      "category": "industry",
+      "companies": [
+        "L3Harris Technologies",
+        "Lockheed Martin"
+      ],
+      "topics": [
+        "electronic warfare",
+        "F-16",
+        "defense contracts"
+      ],
+      "sources": [
+        {
+          "publisher": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/l3harris-secures-544m-lockheed-martin-174352914.html",
+          "access": "free",
+          "published_at": "2026-12-08T17:43:52+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 83
+    },
+    {
+      "headline": "Air Europa Exercises Options to Double Airbus A350-900 Fleet Order to 40 Aircraft",
+      "summary": "Air Europa signed an agreement converting options for 20 additional Airbus A350-900 widebody aircraft into firm orders, doubling its total commitment to 40 jets. Deliveries are scheduled to begin in 2028, positioning the aircraft to serve long-haul transatlantic routes and replace older Boeing 787-8s.",
+      "why_it_matters": "Reduction analysis: Air Europa's fleet shift highlights how Boeing 787 delivery slot constraints are driving loyal operators to Airbus widebodies to protect competitive positioning on high-yield Latin American corridors.",
+      "category": "industry",
+      "companies": [
+        "Air Europa",
+        "Airbus",
+        "Boeing"
+      ],
+      "topics": [
+        "commercial aviation",
+        "widebody aircraft",
+        "fleet renewal"
+      ],
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "url": "https://simpleflying.com/air-europa-exercises-airbus-a350-options/",
+          "access": "free",
+          "published_at": "2026-12-08T16:53:38+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "Aviation News.eu",
+          "url": "https://aviationnews.eu/news/2026/12/air-europa-doubles-airbus-a350-900-order-to-40-aircraft-ahead-of-2028-deliveries/",
+          "access": "free",
+          "published_at": "2026-12-07T21:18:25+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "Economy Class & Beyond -",
+          "url": "https://economyclassandbeyond.boardingarea.com/2026/12/08/air-europa-formally-signs-for-further-airbus-a350-900-aircraft/",
+          "access": "free",
+          "published_at": "2026-12-08T12:37:33+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "Aerospace Global News",
+          "url": "https://aerospaceglobalnews.com/news/air-europa-airbus-a350-order-double/",
+          "access": "free",
+          "published_at": "2026-12-08T13:08:00+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "Air Data News",
+          "url": "https://www.airdatanews.com/air-europa-doubles-airbus-a350-order-to-40-aircraft/",
+          "access": "free",
+          "published_at": "2026-12-08T10:39:07+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 82
+    },
+    {
+      "headline": "Lockheed Martin Mates Fifth GPS IIIF Spacecraft Core on Factory Floor",
+      "summary": "Lockheed Martin completed the core mate assembly milestone for GPS IIIF Space Vehicle 15 in Denver, marking five assembled satellites concurrently on its factory floor for the first time. The company is under contract to produce 12 GPS IIIF satellites featuring anti-jamming upgrades for the U.S. Space Force.",
+      "why_it_matters": "Demonstrated digital twin acceleration in satellite manufacturing directly addresses Space Force demands for faster delivery of anti-jamming positioning and timing capabilities against peer threats.",
+      "category": "industry",
+      "companies": [
+        "Lockheed Martin"
+      ],
+      "topics": [
+        "space",
+        "manufacturing",
+        "procurement"
+      ],
+      "sources": [
+        {
+          "publisher": "Defence Industry Europe",
+          "url": "https://defence-industry.eu/lockheed-martin-has-five-assembled-gps-satellites-on-its-factory-floor-at-once-a-first-for-the-program/",
+          "access": "free",
+          "published_at": "2026-12-08T21:30:54+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 82
+    },
+    {
+      "headline": "Boeing Deliveries Drop to 45 Jets in November Amid 737 MAX Assembly Bottlenecks",
+      "summary": "Boeing delivered 45 commercial aircraft in November, including 31 737 MAX jets, marking its lowest monthly delivery output of the year. Persistent manufacturing constraints in wing production at Renton and fuselage assembly in Wichita have forced the manufacturer to project missing its annual 500-jet 737 delivery target.",
+      "why_it_matters": "Reduction analysis: Assembly bottlenecks on the 737 MAX heighten delivery delays for commercial airline customers while pushing Boeing's planned production rate ramp to 47 aircraft monthly into early 2027.",
+      "category": "industry",
+      "companies": [
+        "Boeing"
+      ],
+      "topics": [
+        "commercial aviation",
+        "aircraft deliveries",
+        "supply chain"
+      ],
+      "sources": [
+        {
+          "publisher": "AeroTime",
+          "url": "https://www.aerotime.aero/articles/boeing-november-2026-orders-deliveries",
+          "access": "free",
+          "published_at": "2026-12-08T20:19:58+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "Quartz",
+          "url": "https://qz.com/boeing-737-deliveries-monthly-low-year-end-push-120826",
+          "access": "free",
+          "published_at": "2026-12-08T18:38:46+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "TradingView",
+          "url": "https://www.tradingview.com/news/seekingalpha:3b4183f74094b:0-boeing-jetliner-deliveries-declined-in-november-as-company-struggles-to-boost-production/",
+          "access": "free",
+          "published_at": "2026-12-08T18:12:14+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "Leeham News",
+          "url": "https://leehamnews.com/2026/12/07/open-comments-thread-week-of-december-7-2026/",
+          "access": "free",
+          "published_at": "2026-12-07T20:15:32+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 80
+    },
+    {
+      "headline": "Royal Navy Readies Autonomous Mine-Neutralizing 'Project Mako' for Operational Deployment",
+      "summary": "The UK Royal Navy has completed trials and is preparing to deploy Project Mako, an autonomous mine-neutralization system developed within six months. The capability pairs converted Vahana remote work boats with submersibles carrying explosive charges to locate and destroy underwater threats remotely.",
+      "why_it_matters": "Rapid six-month acquisition and integration of uncrewed commercial platforms highlights growing demand for low-cost, stand-off countermeasure systems deployed from non-specialized naval vessels.",
+      "category": "industry",
+      "companies": [
+        "Sierra Nevada Corp",
+        "Rovtech"
+      ],
+      "topics": [
+        "naval",
+        "autonomy",
+        "procurement"
+      ],
+      "sources": [
+        {
+          "publisher": "Defense Mirror",
+          "url": "https://defensemirror.com/news/42516/British_Navy_to_Deploy_its_First_Autonomous_Mine_Neutralizing_System",
+          "access": "free",
+          "published_at": "2026-12-08T10:33:52+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "Naval News",
+          "url": "https://www.navalnews.com/naval-news/2026/12/uk-royal-navy-project-mako-autonomous-mcm/",
+          "access": "free",
+          "published_at": "2026-12-08T10:56:57+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 80
+    },
+    {
+      "headline": "NASA Selects Rocket Lab and Impulse Space for Geospace Dynamics Constellation Mission",
+      "summary": "NASA selected Rocket Lab and Impulse Space as the first commercial spacecraft providers for its reformulated Geospace Dynamics Constellation space weather mission. Rocket Lab received an award valued at $31 million to $36 million for its Photon spacecraft and Electron launch, while Impulse Space secured approximately $14 million using its Mira platform.",
+      "why_it_matters": "Reduction analysis: NASA's shift toward smaller commercial spacecraft buses and dedicated rides for heliophysics constellations validates low-cost commercial hardware for science missions in very low Earth orbit.",
+      "category": "industry",
+      "companies": [
+        "NASA",
+        "Rocket Lab",
+        "Impulse Space"
+      ],
+      "topics": [
+        "space exploration",
+        "satellites",
+        "commercial space"
+      ],
+      "sources": [
+        {
+          "publisher": "NASA",
+          "url": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/",
+          "access": "unknown",
+          "published_at": "2026-12-08T21:00:31+00:00",
+          "kind": "government announcement"
+        }
+      ],
+      "score": 79
+    },
+    {
+      "headline": "UK CAA and EASA Issue Joint Certification Basis for Vertical Aerospace Valo eVTOL",
+      "summary": "The UK Civil Aviation Authority and European Union Aviation Safety Agency issued a joint certification basis for Vertical Aerospace's four-passenger Valo eVTOL. The common framework outlines airworthiness and operational requirements for CAA-led type certification and concurrent EASA validation.",
+      "why_it_matters": "Bilateral regulatory harmonization early in the eVTOL certification process reduces duplicated testing costs and streamlines commercial market access across key European and British sectors.",
+      "category": "industry",
+      "companies": [
+        "Vertical Aerospace"
+      ],
+      "topics": [
+        "aviation",
+        "procurement"
+      ],
+      "sources": [
+        {
+          "publisher": "Avi-Go",
+          "url": "https://avi-go.com/news/articles/ebdf743eff2295d2edfeef08681a671c",
+          "access": "free",
+          "published_at": "2026-12-08T18:55:40+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "FLYING Magazine (related reading)",
+          "url": "https://www.flyingmag.com/uk-electric-air-taxi-firm-vertical-certification/",
+          "access": "paywalled",
+          "kind": "supplemental reading; full text not accessed",
+          "published_at": "2026-12-08T19:30:00+00:00",
+          "used_as_evidence": false
+        },
+        {
+          "publisher": "Aviation Week (related reading)",
+          "url": "https://aviationweek.com/aerospace/advanced-air-mobility/vertical-aerospace-secures-joint-uk-eu-certification-basis-valo",
+          "access": "paywalled",
+          "kind": "supplemental reading; full text not accessed",
+          "published_at": "2026-12-08T17:49:01+00:00",
+          "used_as_evidence": false
+        }
+      ],
+      "score": 78
+    }
+  ],
+  "coverage_start": "2026-12-07T17:49:24.380322+00:00",
+  "coverage_end": "2026-12-08T21:56:45.906952+00:00",
+  "today_in_a_sentence": "Major aerospace and defense developments include flydubai placing a $24 billion firm order for 150 Airbus A321neo jets, while Air Europa doubled its Airbus A350-900 commitment to 40 aircraft. Meanwhile, Raytheon secured a $745 million Missile Defense Agency contract, L3Harris received a $544 million electronic warfare suite order, and Swarm Aero won a $40.6 million Navy production award. In contrast, Boeing's monthly deliveries dropped to a yearly low of 45 jets due to manufacturing bottlenecks."
+}
