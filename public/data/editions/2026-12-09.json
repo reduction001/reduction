@@ -1,0 +1,400 @@
+{
+  "date": "2026-12-09",
+  "published_at": "2026-12-10T00:54:32.637617+00:00",
+  "stories": [
+    {
+      "headline": "US Navy and NATO Live-Fire Raytheon ESSM from BAE Systems Adaptable Deck Launcher",
+      "summary": "The U.S. Navy and the NATO SEASPARROW Program Office conducted live-fire tests at Naval Air Weapons Station China Lake firing Raytheon-manufactured Evolved Sea Sparrow Missiles from an Adaptable Deck Launcher. The modular launcher system developed by BAE Systems can double shipboard missile capacity and is slated to replace MK 29 Guided Missile Launching Systems on carriers and amphibious warships.",
+      "why_it_matters": "Reduction analysis: Validating the ADL with Raytheon's ESSM Block 2 enhances naval magazine depth and opens retrofit opportunities across allied NATO fleets seeking flexible deck installations.",
+      "category": "industry",
+      "companies": [
+        "RTX",
+        "Raytheon",
+        "BAE Systems"
+      ],
+      "topics": [
+        "naval air defense",
+        "missile systems",
+        "NATO",
+        "ESSM",
+        "ship defense"
+      ],
+      "sources": [
+        {
+          "publisher": "Defense News",
+          "url": "https://www.defensenews.com/industry/techwatch/2026/12/09/us-navy-successfully-tests-new-missile-launcher-to-boost-natos-power-at-sea/",
+          "access": "unknown",
+          "published_at": "2026-12-09T14:35:14+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 88
+    },
+    {
+      "headline": "Anduril Selected for UK Project Nyx to Build Wingman Drones for British Apaches",
+      "summary": "The UK selected Anduril to develop an autonomous drone to operate alongside British Army AH-64E Apache attack helicopters under Project Nyx. Anduril competed with Thunder, a hybrid-electric vertical takeoff and landing aircraft co-developed with Archer Aviation alongside UK team partner GKN Aerospace.",
+      "why_it_matters": "Reduction analysis: The win validates commercial hybrid-electric and air-taxi architectures adapted for military uncrewed teaming, creating competitive pressure on traditional rotorcraft suppliers to integrate cross-sector autonomous platforms.",
+      "category": "industry",
+      "companies": [
+        "Anduril",
+        "Archer Aviation",
+        "GKN Aerospace",
+        "BAE Systems",
+        "Thales"
+      ],
+      "topics": [
+        "uncrewed systems",
+        "crewed-uncrewed teaming",
+        "military rotorcraft",
+        "autonomous systems"
+      ],
+      "sources": [
+        {
+          "publisher": "AeroTime",
+          "url": "https://www.aerotime.aero/articles/anduril-uk-apache-wingman-drone-project-nyx/amp",
+          "access": "free",
+          "published_at": "2026-12-09T22:38:54+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 88
+    },
+    {
+      "headline": "France Taps ArianeGroup to Develop Ground-Launched Conventional Ballistic Missile",
+      "summary": "France commissioned ArianeGroup to conduct a de-risking study for a new ground-launched conventional ballistic missile boasting an operational range of 2,500 kilometers. The contract marks the initiation of a development program aiming for an initial operational capability delivered to French forces by 2035.",
+      "why_it_matters": "Reduction analysis: The initiative signals a European pivot toward sovereign ground-based long-range strike weapons, establishing theater-level ballistic missile industrial capacity outside traditional U.S. and bilateral cruise missile arrangements.",
+      "category": "industry",
+      "companies": [
+        "ArianeGroup"
+      ],
+      "topics": [
+        "ballistic missiles",
+        "deep strike",
+        "deterrence",
+        "procurement"
+      ],
+      "sources": [
+        {
+          "publisher": "Defense News",
+          "url": "https://www.defensenews.com/global/europe/2026/12/09/france-starts-work-on-ground-launched-deep-strike-ballistic-missile-for-2035/",
+          "access": "unknown",
+          "published_at": "2026-12-09T16:28:15+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 86
+    },
+    {
+      "headline": "Helsing Wins Initial US Military Production Award for AI-Powered HX-2 Strike Drones",
+      "summary": "Helsing received its initial U.S. military production contract to supply AI-powered HX-2 strike drones to special operations customers through an agreement with the Pentagon's civilian special operations office. The munitions are being built at Helsing's newly established West Virginia facility, marking the European company's first production plant outside Europe.",
+      "why_it_matters": "Reduction analysis: Helsing's onshoring and production contract demonstrate that venture-backed European defense software firms can establish domestic U.S. manufacturing footprints to compete directly against traditional munitions and drone providers for special operations requirements.",
+      "category": "industry",
+      "companies": [
+        "Helsing"
+      ],
+      "topics": [
+        "loitering munitions",
+        "artificial intelligence",
+        "defense manufacturing",
+        "special operations"
+      ],
+      "sources": [
+        {
+          "publisher": "Tectonic Defense",
+          "url": "https://www.tectonicdefense.com/exclusive-helsing-receives-its-first-us-hx-2-drone-production-contract/",
+          "access": "free",
+          "published_at": "2026-12-09T15:10:18+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "Legis1",
+          "url": "https://legis1.com/news/helsing-lobbying-adds-mercury-public-affairs-to",
+          "access": "free",
+          "published_at": "2026-12-08T16:19:23+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 85
+    },
+    {
+      "headline": "Boeing Issues Layoff Notices to Over 300 SPEEA Engineering and Technical Workers",
+      "summary": "Boeing has issued 60-day layoff notices to 332 workers represented by the Society of Professional Engineering Employees in Aerospace, with the vast majority based in Washington state. The planemaker stated that the workforce reductions will not affect the personnel required to support planned 737 MAX production rate increases.",
+      "why_it_matters": "Reduction analysis: The staff reductions in production and development engineering highlight Boeing's balancing act between overhead control and meeting critical narrowbody manufacturing ramp targets.",
+      "category": "industry",
+      "companies": [
+        "Boeing",
+        "SPEEA"
+      ],
+      "topics": [
+        "commercial aviation",
+        "aerospace manufacturing",
+        "workforce",
+        "737 MAX"
+      ],
+      "sources": [
+        {
+          "publisher": "MyNorthwest.com",
+          "url": "https://mynorthwest.com/local/boeing-to-issue-layoff-warnings/4310136",
+          "access": "free",
+          "published_at": "2026-12-09T23:30:33+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "HeraldNet.com",
+          "url": "https://www.heraldnet.com/2026/12/09/boeing-to-lay-off-hundreds-in-commercial-airplanes-division/",
+          "access": "free",
+          "published_at": "2026-12-09T23:24:10+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "Global Banking & Finance Review",
+          "url": "https://www.globalbankingandfinance.com/boeing-prepares-issue-layoff-notices-amid-737-production/",
+          "access": "free",
+          "published_at": "2026-12-09T14:59:06+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "TradingView (related reading)",
+          "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47K106:0-boeing-says-layoffs-will-not-impact-737-max-production/",
+          "access": "paywalled",
+          "kind": "supplemental reading; full text not accessed",
+          "published_at": "2026-12-09T17:42:59+00:00",
+          "used_as_evidence": false
+        }
+      ],
+      "score": 84
+    },
+    {
+      "headline": "NDAA Drafts Back Multiyear F-35 and F-15EX Buys While Adding AI Chip Export Controls",
+      "summary": "House and Senate drafts of the annual defense policy bill agree on granting multiyear procurement authority for F-35 and F-15EX fighter jets while barring early retirements of F-22s and E-3s. The legislative drafts also incorporate strict export controls on advanced artificial intelligence semiconductors while omitting an administration push to rename the Pentagon the Department of War.",
+      "why_it_matters": "Reduction analysis: Multiyear authorities offer long-term production and supply-chain predictability for Lockheed Martin and Boeing tactical fighter lines, while statutory semiconductor controls establish firm trade limits regardless of executive-branch policy shifts.",
+      "category": "industry",
+      "companies": [
+        "Boeing",
+        "Lockheed Martin",
+        "Nvidia",
+        "Anthropic"
+      ],
+      "topics": [
+        "defense legislation",
+        "fighter aircraft",
+        "procurement",
+        "export controls",
+        "semiconductors"
+      ],
+      "sources": [
+        {
+          "publisher": "Air & Space Forces Magazine",
+          "url": "https://www.airandspaceforces.com/ndaa-air-force/",
+          "access": "free",
+          "published_at": "2026-12-09T20:48:45+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/09/chip-export-controls-defense-bill-congress.html",
+          "access": "free",
+          "published_at": "2026-12-09T18:34:23+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "www.suaralandak.co.id",
+          "url": "https://www.suaralandak.co.id/en/congress-blocks-pentagon-name-change",
+          "access": "free",
+          "published_at": "2026-12-09T23:03:00+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "The Spokesman-Review (related reading)",
+          "url": "https://www.spokesman.com/stories/2026/dec/08/congress-rejects-trumps-department-of-war-rebrand-/",
+          "access": "paywalled",
+          "kind": "supplemental reading; full text not accessed",
+          "published_at": "2026-12-09T02:27:00+00:00",
+          "used_as_evidence": false
+        }
+      ],
+      "score": 84
+    },
+    {
+      "headline": "USS Zumwalt Completes Modernization to Receive Conventional Prompt Strike Hypersonics",
+      "summary": "USS Zumwalt completed its build-yard modernization availability at HII's Ingalls Shipbuilding division, concluding structural modifications that replaced twin 155mm gun mounts with the Large Missile Vertical Launch System. The warship is configured to carry four Advanced Payload Modules accommodating 12 Conventional Prompt Strike hypersonic missiles ahead of planned 2027 at-sea firing trials.",
+      "why_it_matters": "Reduction analysis: Completing shipyard integration for surface-launched hypersonics transitions the Zumwalt class from experimental platforms into operational long-range strike combatants, defining future payload and sensor upgrade paths across naval combatants.",
+      "category": "industry",
+      "companies": [
+        "Huntington Ingalls Industries",
+        "RTX",
+        "Raytheon"
+      ],
+      "topics": [
+        "naval modernizations",
+        "hypersonic weapons",
+        "surface combatants",
+        "missile launchers"
+      ],
+      "sources": [
+        {
+          "publisher": "Naval News",
+          "url": "https://www.navalnews.com/naval-news/2026/12/uss-zumwalt-ddg-1000-completes-cps-modernization/",
+          "access": "free",
+          "published_at": "2026-12-09T13:37:42+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 83
+    },
+    {
+      "headline": "Boeing Prepares Initial 737 MAX 7 Delivery to Southwest Airlines Following Flight Testing",
+      "summary": "Boeing is preparing to deliver its first 737 MAX 7 to launch customer Southwest Airlines as early as mid-December following the resumption of test flights across multiple facilities. The aircraft is currently completing final inspections ahead of receiving its individual airworthiness certificate from the Federal Aviation Administration.",
+      "why_it_matters": "Reduction analysis: Achieving the first customer delivery of the MAX 7 begins unlocking Boeing's 240-aircraft order commitment with Southwest while setting the stage for commercial entry in 2027.",
+      "category": "industry",
+      "companies": [
+        "Boeing",
+        "Southwest Airlines"
+      ],
+      "topics": [
+        "commercial aviation",
+        "narrowbody aircraft",
+        "737 MAX 7",
+        "FAA"
+      ],
+      "sources": [
+        {
+          "publisher": "Air Data News",
+          "url": "https://www.airdatanews.com/seven-years-behind-schedule-boeing-could-deliver-first-737-max-7-next-week/",
+          "access": "free",
+          "published_at": "2026-12-09T08:40:05+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 82
+    },
+    {
+      "headline": "Romania and Germany Partner on Airbus SAMOC Air-Defense Command Centers",
+      "summary": "Romania's Ministry of National Defence announced plans to procure two Surface-to-Air Missile Operations Center systems from Airbus Defence and Space through a joint acquisition led by Germany. Valued at roughly €158.3 million, the procurement operates under the European Sky Shield Initiative and is financed via low-cost EU SAFE loans.",
+      "why_it_matters": "Reduction analysis: The purchase reinforces Airbus SAMOC as an emerging standardization layer for European ground-based air and missile defense command and control, aligning Eastern flank requirements across NATO partners.",
+      "category": "industry",
+      "companies": [
+        "Airbus"
+      ],
+      "topics": [
+        "air defense",
+        "command and control",
+        "European Sky Shield Initiative",
+        "procurement"
+      ],
+      "sources": [
+        {
+          "publisher": "Defense News",
+          "url": "https://www.defensenews.com/global/europe/2026/12/09/romania-joins-germany-in-buying-air-defense-tech-for-black-sea-operations/",
+          "access": "unknown",
+          "published_at": "2026-12-09T12:17:16+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 80
+    },
+    {
+      "headline": "Willis Lease Finance Orders 60 CFM LEAP Spare Engines for A320neo and 737 MAX Fleets",
+      "summary": "Willis Lease Finance Corporation has placed a firm order with CFM International for 60 LEAP engines, split evenly between 30 LEAP-1A and 30 LEAP-1B spare units. The purchase brings the lessor's total LEAP spare engine commitment to 130 powerplants to support airline operators globally.",
+      "why_it_matters": "Reduction analysis: Surging lessor investment in dedicated spare propulsion underscores airline anxiety over shop visit turnarounds and tight engine supply chains across single-aisle platforms.",
+      "category": "industry",
+      "companies": [
+        "Willis Lease Finance Corporation",
+        "CFM International"
+      ],
+      "topics": [
+        "commercial aviation",
+        "aircraft engines",
+        "aftermarket",
+        "A320neo",
+        "737 MAX"
+      ],
+      "sources": [
+        {
+          "publisher": "AeroTime",
+          "url": "https://www.aerotime.aero/articles/cfm-international-wins-third-order-this-week-wlfc-purchases-60-leap-engines",
+          "access": "free",
+          "published_at": "2026-12-09T15:29:05+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 78
+    },
+    {
+      "headline": "Air India Inducts First Airbus A350-1000 Widebody Jet",
+      "summary": "Air India took delivery of its first Airbus A350-1000 aircraft, registered as VT-JRP, after a non-stop delivery flight from Airbus facilities in Toulouse to New Delhi. The arrival makes the carrier the first airline in India to induct the largest variant of the A350 family, expanding its active A350 fleet to seven aircraft.",
+      "why_it_matters": "Reduction analysis: The introduction of the A350-1000 into India provides long-haul capacity to challenge Gulf network carriers while testing Airbus's premium cabin integration supply base.",
+      "category": "industry",
+      "companies": [
+        "Air India",
+        "Airbus"
+      ],
+      "topics": [
+        "commercial aviation",
+        "fleet deliveries",
+        "widebody aircraft",
+        "A350-1000"
+      ],
+      "sources": [
+        {
+          "publisher": "Lokmat Times",
+          "url": "https://www.lokmattimes.com/technology/air-india-receives-airbus-a350-1000-becomes-first-indian-carrier-to-induct-aircraft-a001-w02/",
+          "access": "free",
+          "published_at": "2026-12-09T05:48:48+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "Aerospace Global News",
+          "url": "https://aerospaceglobalnews.com/news/air-india-first-airbus-a350-1000-delivery/",
+          "access": "free",
+          "published_at": "2026-12-09T11:31:31+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "AeroTime",
+          "url": "https://www.aerotime.aero/articles/airbus-delivers-air-indias-first-a350-1000-widebody-aircraft/amp",
+          "access": "free",
+          "published_at": "2026-12-09T13:51:05+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "The Hindu (related reading)",
+          "url": "https://www.thehindu.com/business/air-india-receives-first-airbus-a350-1000-aircraft-marks-india-debut/article71794293.ece",
+          "access": "paywalled",
+          "kind": "supplemental reading; full text not accessed",
+          "published_at": "2026-12-09T05:50:19+00:00",
+          "used_as_evidence": false
+        }
+      ],
+      "score": 75
+    },
+    {
+      "headline": "NASA and Lockheed Martin Decommission Mars Odyssey After Record 25-Year Mission",
+      "summary": "Lockheed Martin and NASA's Jet Propulsion Laboratory conducted planned end-of-mission decommissioning operations for the 2001 Mars Odyssey orbiter on December 7. The decision followed the failure of a reaction wheel in November that forced increased thruster activity and depleted the spacecraft's remaining propellant reserves after a quarter-century of flight.",
+      "why_it_matters": "Reduction analysis: The retirement of deep space's longest-running communications relay shifts orbital relay dependency onto newer spacecraft architectures while highlighting Lockheed Martin's long-term planetary bus design lineage.",
+      "category": "industry",
+      "companies": [
+        "Lockheed Martin"
+      ],
+      "topics": [
+        "deep space",
+        "planetary exploration",
+        "spacecraft operations",
+        "satellite communications"
+      ],
+      "sources": [
+        {
+          "publisher": "PR Newswire",
+          "url": "https://www.prnewswire.com/news-releases/lockheed-martin-celebrates-record-breaking-25-year-mars-odyssey-mission-302962609.html",
+          "access": "free",
+          "published_at": "2026-12-09T23:59:00+00:00",
+          "kind": "distributed press release"
+        }
+      ],
+      "score": 75
+    }
+  ],
+  "coverage_start": "2026-12-08T15:56:45.906952+00:00",
+  "coverage_end": "2026-12-10T00:54:32.637617+00:00",
+  "today_in_a_sentence": "Defense contractors advanced major strike and missile programs, with France commissioning ArianeGroup to study a 2,500-kilometer conventional ballistic missile and the U.S. Navy testing BAE Systems' Adaptable Deck Launcher. Autonomous systems also secured key military commitments, as the UK selected Anduril to develop Apache wingman drones and Helsing won a U.S. production contract for AI-powered strike drones. Meanwhile, congressional NDAA drafts backed multiyear buys for F-35 and F-15EX jets while adding AI chip export controls."
+}

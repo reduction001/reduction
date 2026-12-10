@@ -1,440 +1,400 @@
 {
-  "date": "2026-12-08",
-  "published_at": "2026-12-08T21:56:45.906952+00:00",
+  "date": "2026-12-09",
+  "published_at": "2026-12-10T00:54:32.637617+00:00",
   "stories": [
     {
-      "headline": "Flydubai Finalizes $24 Billion Firm Order for 150 Airbus A321neo Aircraft",
-      "summary": "Flydubai converted its previous agreement into a firm order valued at $24 billion for 150 Airbus A321neo aircraft, covering both A321LR and A321XLR variants. The transaction marks the first Airbus acquisition for the historically Boeing-only operator, with initial aircraft deliveries scheduled to commence in 2031.",
-      "why_it_matters": "Reduction analysis: Securing flydubai breaks Boeing's narrowbody monopoly at a key Gulf carrier and cements Airbus's long-range single-aisle dominance for mid-haul hub operations out of Dubai.",
-      "category": "industry",
-      "companies": [
-        "Airbus",
-        "flydubai",
-        "Boeing"
-      ],
-      "topics": [
-        "commercial aviation",
-        "aircraft orders",
-        "fleet strategy"
-      ],
-      "sources": [
-        {
-          "publisher": "www.insideflyer.com",
-          "url": "https://www.insideflyer.com/posts/flydubai-confirms-firm-order-for-150-airbus-jets/",
-          "access": "free",
-          "published_at": "2026-12-08T20:22:28+00:00",
-          "kind": "reporting"
-        },
-        {
-          "publisher": "Economy Class & Beyond -",
-          "url": "https://economyclassandbeyond.boardingarea.com/2026/12/08/flydubai-formally-signs-for-150-airbus-a321neo-family-aircraft/",
-          "access": "free",
-          "published_at": "2026-12-08T18:12:35+00:00",
-          "kind": "reporting"
-        },
-        {
-          "publisher": "Aerospace Global News",
-          "url": "https://aerospaceglobalnews.com/news/flydubai-confirms-24-billion-order-150-airbus-a321neo-aircraft/",
-          "access": "free",
-          "published_at": "2026-12-08T15:18:49+00:00",
-          "kind": "reporting"
-        },
-        {
-          "publisher": "The National",
-          "url": "https://www.thenationalnews.com/business/aviation/2026/12/08/flydubai-confirms-24bn-order-for-150-airbus-aircraft/",
-          "access": "free",
-          "published_at": "2026-12-08T12:09:02+00:00",
-          "kind": "reporting"
-        },
-        {
-          "publisher": "Air Data News",
-          "url": "https://www.airdatanews.com/flydubai-firms-up-order-for-150-airbus-a321-lr-and-a321-xlr-aircraft/",
-          "access": "free",
-          "published_at": "2026-12-08T14:13:28+00:00",
-          "kind": "reporting"
-        }
-      ],
-      "score": 90
-    },
-    {
-      "headline": "Raytheon Wins $745 Million Missile Defense Agency Contract for SM-3 Block IIA Interceptors",
-      "summary": "Raytheon, RTX Corporation's defense unit, was awarded a $745 million contract by the Missile Defense Agency for the production and sustainment of Standard Missile-3 Block IIA interceptors. The award directly supports operations at Raytheon facilities in Tucson and Huntsville while enhancing delivery capacity for U.S. and allied ballistic missile defense needs.",
-      "why_it_matters": "Reduction analysis: The award confirms durable allied demand for upper-tier ballistic missile interceptors and expands Raytheon's production base across its expanded integration facilities in Alabama.",
+      "headline": "US Navy and NATO Live-Fire Raytheon ESSM from BAE Systems Adaptable Deck Launcher",
+      "summary": "The U.S. Navy and the NATO SEASPARROW Program Office conducted live-fire tests at Naval Air Weapons Station China Lake firing Raytheon-manufactured Evolved Sea Sparrow Missiles from an Adaptable Deck Launcher. The modular launcher system developed by BAE Systems can double shipboard missile capacity and is slated to replace MK 29 Guided Missile Launching Systems on carriers and amphibious warships.",
+      "why_it_matters": "Reduction analysis: Validating the ADL with Raytheon's ESSM Block 2 enhances naval magazine depth and opens retrofit opportunities across allied NATO fleets seeking flexible deck installations.",
       "category": "industry",
       "companies": [
         "RTX",
-        "Raytheon"
+        "Raytheon",
+        "BAE Systems"
       ],
       "topics": [
-        "missile defense",
-        "air defense",
-        "defense contracts"
-      ],
-      "sources": [
-        {
-          "publisher": "ad-hoc-news.de",
-          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/rtx-corporation-stock-raytheon-wins-usd-745-million-sm-3-contract/70657873",
-          "access": "free",
-          "published_at": "2026-12-08T15:48:52+00:00",
-          "kind": "reporting"
-        }
-      ],
-      "score": 88
-    },
-    {
-      "headline": "Swarm Aero Receives $40.6 Million U.S. Navy Production Award for Legion C2 Software",
-      "summary": "Swarm Aero was awarded a U.S. Navy production contract by DRPM RAS for service-wide deployment of its Legion command-and-control software across heterogeneous autonomous systems. The award has a first-year contracted value of $40.6 million with options extending over five years as a follow-on to prototype work supporting Replicator.",
-      "why_it_matters": "The transition of platform-agnostic autonomy software from prototyping into full navy-wide production validates command-and-control integration as a crucial bottleneck solved for scaling multi-domain uncrewed fleets.",
-      "category": "industry",
-      "companies": [
-        "Swarm Aero"
-      ],
-      "topics": [
-        "autonomy",
-        "drones",
-        "procurement",
-        "naval"
-      ],
-      "sources": [
-        {
-          "publisher": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/technology/articles/swarm-aero-awarded-40-million-130000449.html",
-          "access": "free",
-          "published_at": "2026-12-08T13:00:00+00:00",
-          "kind": "reporting"
-        }
-      ],
-      "score": 88
-    },
-    {
-      "headline": "U.S. Army Flight-Tests Autonomous UH-60L Black Hawk in 50-Mile Operational Demonstration",
-      "summary": "The U.S. Army successfully completed a two-hour uncrewed flight demonstration of an autonomous UH-60L Black Hawk helicopter managed from more than 50 miles away. Conducted at Redstone Army Airfield, the aircraft navigated obstacles independently and landed in an unprepared field without pilot intervention.",
-      "why_it_matters": "Reduction analysis: Proving uncrewed logistics capability on legacy airframes provides a cost-effective roadmap to retrofit existing military utility helicopter fleets for contested-logistics environments.",
-      "category": "industry",
-      "companies": [
-        "Honeywell",
-        "Moog",
-        "Near Earth Autonomy",
-        "XP Services"
-      ],
-      "topics": [
-        "military autonomy",
-        "rotorcraft",
-        "U.S. Army"
+        "naval air defense",
+        "missile systems",
+        "NATO",
+        "ESSM",
+        "ship defense"
       ],
       "sources": [
         {
           "publisher": "Defense News",
-          "url": "https://www.defensenews.com/industry/2026/12/08/autonomous-black-hawk-navigates-lands-without-assistance/",
+          "url": "https://www.defensenews.com/industry/techwatch/2026/12/09/us-navy-successfully-tests-new-missile-launcher-to-boost-natos-power-at-sea/",
           "access": "unknown",
-          "published_at": "2026-12-08T21:28:35+00:00",
+          "published_at": "2026-12-09T14:35:14+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 88
+    },
+    {
+      "headline": "Anduril Selected for UK Project Nyx to Build Wingman Drones for British Apaches",
+      "summary": "The UK selected Anduril to develop an autonomous drone to operate alongside British Army AH-64E Apache attack helicopters under Project Nyx. Anduril competed with Thunder, a hybrid-electric vertical takeoff and landing aircraft co-developed with Archer Aviation alongside UK team partner GKN Aerospace.",
+      "why_it_matters": "Reduction analysis: The win validates commercial hybrid-electric and air-taxi architectures adapted for military uncrewed teaming, creating competitive pressure on traditional rotorcraft suppliers to integrate cross-sector autonomous platforms.",
+      "category": "industry",
+      "companies": [
+        "Anduril",
+        "Archer Aviation",
+        "GKN Aerospace",
+        "BAE Systems",
+        "Thales"
+      ],
+      "topics": [
+        "uncrewed systems",
+        "crewed-uncrewed teaming",
+        "military rotorcraft",
+        "autonomous systems"
+      ],
+      "sources": [
+        {
+          "publisher": "AeroTime",
+          "url": "https://www.aerotime.aero/articles/anduril-uk-apache-wingman-drone-project-nyx/amp",
+          "access": "free",
+          "published_at": "2026-12-09T22:38:54+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 88
+    },
+    {
+      "headline": "France Taps ArianeGroup to Develop Ground-Launched Conventional Ballistic Missile",
+      "summary": "France commissioned ArianeGroup to conduct a de-risking study for a new ground-launched conventional ballistic missile boasting an operational range of 2,500 kilometers. The contract marks the initiation of a development program aiming for an initial operational capability delivered to French forces by 2035.",
+      "why_it_matters": "Reduction analysis: The initiative signals a European pivot toward sovereign ground-based long-range strike weapons, establishing theater-level ballistic missile industrial capacity outside traditional U.S. and bilateral cruise missile arrangements.",
+      "category": "industry",
+      "companies": [
+        "ArianeGroup"
+      ],
+      "topics": [
+        "ballistic missiles",
+        "deep strike",
+        "deterrence",
+        "procurement"
+      ],
+      "sources": [
+        {
+          "publisher": "Defense News",
+          "url": "https://www.defensenews.com/global/europe/2026/12/09/france-starts-work-on-ground-launched-deep-strike-ballistic-missile-for-2035/",
+          "access": "unknown",
+          "published_at": "2026-12-09T16:28:15+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 86
+    },
+    {
+      "headline": "Helsing Wins Initial US Military Production Award for AI-Powered HX-2 Strike Drones",
+      "summary": "Helsing received its initial U.S. military production contract to supply AI-powered HX-2 strike drones to special operations customers through an agreement with the Pentagon's civilian special operations office. The munitions are being built at Helsing's newly established West Virginia facility, marking the European company's first production plant outside Europe.",
+      "why_it_matters": "Reduction analysis: Helsing's onshoring and production contract demonstrate that venture-backed European defense software firms can establish domestic U.S. manufacturing footprints to compete directly against traditional munitions and drone providers for special operations requirements.",
+      "category": "industry",
+      "companies": [
+        "Helsing"
+      ],
+      "topics": [
+        "loitering munitions",
+        "artificial intelligence",
+        "defense manufacturing",
+        "special operations"
+      ],
+      "sources": [
+        {
+          "publisher": "Tectonic Defense",
+          "url": "https://www.tectonicdefense.com/exclusive-helsing-receives-its-first-us-hx-2-drone-production-contract/",
+          "access": "free",
+          "published_at": "2026-12-09T15:10:18+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "Legis1",
+          "url": "https://legis1.com/news/helsing-lobbying-adds-mercury-public-affairs-to",
+          "access": "free",
+          "published_at": "2026-12-08T16:19:23+00:00",
           "kind": "reporting"
         }
       ],
       "score": 85
     },
     {
-      "headline": "IATA, Airbus, Boeing, and MIGA Launch SAF Risk-Pooling Guarantee Pilot",
-      "summary": "A coalition led by IATA and including Airbus, Boeing, and MIGA established the Sustainable Aviation Fuel Activation & Guarantee Pilot to address financial barriers. Scheduled for 2027 testing, the pilot will pool airline demand and introduce risk-transfer mechanisms to make voluntary SAF procurement more affordable.",
-      "why_it_matters": "By directly funding and de-risking environmental attribute purchases alongside financial institutions, OEMs are helping commercial customers overcome steep price premiums that delay sustainable aviation commitments.",
+      "headline": "Boeing Issues Layoff Notices to Over 300 SPEEA Engineering and Technical Workers",
+      "summary": "Boeing has issued 60-day layoff notices to 332 workers represented by the Society of Professional Engineering Employees in Aerospace, with the vast majority based in Washington state. The planemaker stated that the workforce reductions will not affect the personnel required to support planned 737 MAX production rate increases.",
+      "why_it_matters": "Reduction analysis: The staff reductions in production and development engineering highlight Boeing's balancing act between overhead control and meeting critical narrowbody manufacturing ramp targets.",
       "category": "industry",
       "companies": [
-        "Airbus",
         "Boeing",
-        "BOC Aviation",
-        "Fiji Airways",
-        "Malaysia Aviation Group"
+        "SPEEA"
       ],
       "topics": [
-        "aviation",
-        "supply chains"
+        "commercial aviation",
+        "aerospace manufacturing",
+        "workforce",
+        "737 MAX"
       ],
       "sources": [
         {
-          "publisher": "The Star",
-          "url": "https://www.thestar.com.my/business/business-news/2026/12/09/mag-joins-global-saf-pilot",
+          "publisher": "MyNorthwest.com",
+          "url": "https://mynorthwest.com/local/boeing-to-issue-layoff-warnings/4310136",
           "access": "free",
-          "published_at": "2026-12-08T20:33:26+00:00",
+          "published_at": "2026-12-09T23:30:33+00:00",
           "kind": "reporting"
         },
         {
-          "publisher": "IndexBox",
-          "url": "https://www.indexbox.io/blog/iata-led-coalition-launches-sustainable-aviation-fuel-activation-and-guarantee-pilot/",
+          "publisher": "HeraldNet.com",
+          "url": "https://www.heraldnet.com/2026/12/09/boeing-to-lay-off-hundreds-in-commercial-airplanes-division/",
           "access": "free",
-          "published_at": "2026-12-08T13:41:31+00:00",
+          "published_at": "2026-12-09T23:24:10+00:00",
           "kind": "reporting"
         },
         {
-          "publisher": "aviationtoday.in",
-          "url": "https://aviationtoday.in/sustainable-aviation-fuel/iata-launches-global-saf-pilot-to-pool-airline-demand-and-share-procurement-risks/",
+          "publisher": "Global Banking & Finance Review",
+          "url": "https://www.globalbankingandfinance.com/boeing-prepares-issue-layoff-notices-amid-737-production/",
           "access": "free",
-          "published_at": "2026-12-08T10:57:08+00:00",
+          "published_at": "2026-12-09T14:59:06+00:00",
           "kind": "reporting"
         },
         {
-          "publisher": "IATA",
-          "url": "https://www.iata.org/en/pressroom/2026-releases/12-08-new-saf-pilot-unlock-investment-expand-access-sustainable-aviation-fuel/",
-          "access": "free",
-          "published_at": "2026-12-08T10:25:39+00:00",
-          "kind": "reporting"
-        },
-        {
-          "publisher": "Newswav",
-          "url": "https://newswav.com/article/sustainable-aviation-fuel-production-expected-to-increase-to-3-2-mln-tonnes-A2612_vrbfJo",
-          "access": "free",
-          "published_at": "2026-12-08T15:02:45+00:00",
-          "kind": "reporting"
+          "publisher": "TradingView (related reading)",
+          "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47K106:0-boeing-says-layoffs-will-not-impact-737-max-production/",
+          "access": "paywalled",
+          "kind": "supplemental reading; full text not accessed",
+          "published_at": "2026-12-09T17:42:59+00:00",
+          "used_as_evidence": false
         }
       ],
-      "score": 85
+      "score": 84
     },
     {
-      "headline": "L3Harris Secures $544 Million Lockheed Martin Contract for Viper Shield Electronic Warfare Systems",
-      "summary": "L3Harris Technologies received a $544 million contract from Lockheed Martin to provide Viper Shield electronic warfare suites for partner nations, including Poland and Peru. The new award expands L3Harris's total order book to 279 Viper Shield systems across eight allied partner nations.",
-      "why_it_matters": "Reduction analysis: The contract reinforces L3Harris's lock on international F-16 electronic warfare modernizations, serving as an attractive upgrade model as allied air forces counter advanced radar and missile threats.",
+      "headline": "NDAA Drafts Back Multiyear F-35 and F-15EX Buys While Adding AI Chip Export Controls",
+      "summary": "House and Senate drafts of the annual defense policy bill agree on granting multiyear procurement authority for F-35 and F-15EX fighter jets while barring early retirements of F-22s and E-3s. The legislative drafts also incorporate strict export controls on advanced artificial intelligence semiconductors while omitting an administration push to rename the Pentagon the Department of War.",
+      "why_it_matters": "Reduction analysis: Multiyear authorities offer long-term production and supply-chain predictability for Lockheed Martin and Boeing tactical fighter lines, while statutory semiconductor controls establish firm trade limits regardless of executive-branch policy shifts.",
       "category": "industry",
       "companies": [
-        "L3Harris Technologies",
-        "Lockheed Martin"
+        "Boeing",
+        "Lockheed Martin",
+        "Nvidia",
+        "Anthropic"
       ],
       "topics": [
-        "electronic warfare",
-        "F-16",
-        "defense contracts"
+        "defense legislation",
+        "fighter aircraft",
+        "procurement",
+        "export controls",
+        "semiconductors"
       ],
       "sources": [
         {
-          "publisher": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/l3harris-secures-544m-lockheed-martin-174352914.html",
+          "publisher": "Air & Space Forces Magazine",
+          "url": "https://www.airandspaceforces.com/ndaa-air-force/",
           "access": "free",
-          "published_at": "2026-12-08T17:43:52+00:00",
+          "published_at": "2026-12-09T20:48:45+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/09/chip-export-controls-defense-bill-congress.html",
+          "access": "free",
+          "published_at": "2026-12-09T18:34:23+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "www.suaralandak.co.id",
+          "url": "https://www.suaralandak.co.id/en/congress-blocks-pentagon-name-change",
+          "access": "free",
+          "published_at": "2026-12-09T23:03:00+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "The Spokesman-Review (related reading)",
+          "url": "https://www.spokesman.com/stories/2026/dec/08/congress-rejects-trumps-department-of-war-rebrand-/",
+          "access": "paywalled",
+          "kind": "supplemental reading; full text not accessed",
+          "published_at": "2026-12-09T02:27:00+00:00",
+          "used_as_evidence": false
+        }
+      ],
+      "score": 84
+    },
+    {
+      "headline": "USS Zumwalt Completes Modernization to Receive Conventional Prompt Strike Hypersonics",
+      "summary": "USS Zumwalt completed its build-yard modernization availability at HII's Ingalls Shipbuilding division, concluding structural modifications that replaced twin 155mm gun mounts with the Large Missile Vertical Launch System. The warship is configured to carry four Advanced Payload Modules accommodating 12 Conventional Prompt Strike hypersonic missiles ahead of planned 2027 at-sea firing trials.",
+      "why_it_matters": "Reduction analysis: Completing shipyard integration for surface-launched hypersonics transitions the Zumwalt class from experimental platforms into operational long-range strike combatants, defining future payload and sensor upgrade paths across naval combatants.",
+      "category": "industry",
+      "companies": [
+        "Huntington Ingalls Industries",
+        "RTX",
+        "Raytheon"
+      ],
+      "topics": [
+        "naval modernizations",
+        "hypersonic weapons",
+        "surface combatants",
+        "missile launchers"
+      ],
+      "sources": [
+        {
+          "publisher": "Naval News",
+          "url": "https://www.navalnews.com/naval-news/2026/12/uss-zumwalt-ddg-1000-completes-cps-modernization/",
+          "access": "free",
+          "published_at": "2026-12-09T13:37:42+00:00",
           "kind": "reporting"
         }
       ],
       "score": 83
     },
     {
-      "headline": "Air Europa Exercises Options to Double Airbus A350-900 Fleet Order to 40 Aircraft",
-      "summary": "Air Europa signed an agreement converting options for 20 additional Airbus A350-900 widebody aircraft into firm orders, doubling its total commitment to 40 jets. Deliveries are scheduled to begin in 2028, positioning the aircraft to serve long-haul transatlantic routes and replace older Boeing 787-8s.",
-      "why_it_matters": "Reduction analysis: Air Europa's fleet shift highlights how Boeing 787 delivery slot constraints are driving loyal operators to Airbus widebodies to protect competitive positioning on high-yield Latin American corridors.",
+      "headline": "Boeing Prepares Initial 737 MAX 7 Delivery to Southwest Airlines Following Flight Testing",
+      "summary": "Boeing is preparing to deliver its first 737 MAX 7 to launch customer Southwest Airlines as early as mid-December following the resumption of test flights across multiple facilities. The aircraft is currently completing final inspections ahead of receiving its individual airworthiness certificate from the Federal Aviation Administration.",
+      "why_it_matters": "Reduction analysis: Achieving the first customer delivery of the MAX 7 begins unlocking Boeing's 240-aircraft order commitment with Southwest while setting the stage for commercial entry in 2027.",
       "category": "industry",
       "companies": [
-        "Air Europa",
-        "Airbus",
-        "Boeing"
+        "Boeing",
+        "Southwest Airlines"
       ],
       "topics": [
         "commercial aviation",
-        "widebody aircraft",
-        "fleet renewal"
+        "narrowbody aircraft",
+        "737 MAX 7",
+        "FAA"
       ],
       "sources": [
         {
-          "publisher": "Simple Flying",
-          "url": "https://simpleflying.com/air-europa-exercises-airbus-a350-options/",
-          "access": "free",
-          "published_at": "2026-12-08T16:53:38+00:00",
-          "kind": "reporting"
-        },
-        {
-          "publisher": "Aviation News.eu",
-          "url": "https://aviationnews.eu/news/2026/12/air-europa-doubles-airbus-a350-900-order-to-40-aircraft-ahead-of-2028-deliveries/",
-          "access": "free",
-          "published_at": "2026-12-07T21:18:25+00:00",
-          "kind": "reporting"
-        },
-        {
-          "publisher": "Economy Class & Beyond -",
-          "url": "https://economyclassandbeyond.boardingarea.com/2026/12/08/air-europa-formally-signs-for-further-airbus-a350-900-aircraft/",
-          "access": "free",
-          "published_at": "2026-12-08T12:37:33+00:00",
-          "kind": "reporting"
-        },
-        {
-          "publisher": "Aerospace Global News",
-          "url": "https://aerospaceglobalnews.com/news/air-europa-airbus-a350-order-double/",
-          "access": "free",
-          "published_at": "2026-12-08T13:08:00+00:00",
-          "kind": "reporting"
-        },
-        {
           "publisher": "Air Data News",
-          "url": "https://www.airdatanews.com/air-europa-doubles-airbus-a350-order-to-40-aircraft/",
+          "url": "https://www.airdatanews.com/seven-years-behind-schedule-boeing-could-deliver-first-737-max-7-next-week/",
           "access": "free",
-          "published_at": "2026-12-08T10:39:07+00:00",
+          "published_at": "2026-12-09T08:40:05+00:00",
           "kind": "reporting"
         }
       ],
       "score": 82
     },
     {
-      "headline": "Lockheed Martin Mates Fifth GPS IIIF Spacecraft Core on Factory Floor",
-      "summary": "Lockheed Martin completed the core mate assembly milestone for GPS IIIF Space Vehicle 15 in Denver, marking five assembled satellites concurrently on its factory floor for the first time. The company is under contract to produce 12 GPS IIIF satellites featuring anti-jamming upgrades for the U.S. Space Force.",
-      "why_it_matters": "Demonstrated digital twin acceleration in satellite manufacturing directly addresses Space Force demands for faster delivery of anti-jamming positioning and timing capabilities against peer threats.",
+      "headline": "Romania and Germany Partner on Airbus SAMOC Air-Defense Command Centers",
+      "summary": "Romania's Ministry of National Defence announced plans to procure two Surface-to-Air Missile Operations Center systems from Airbus Defence and Space through a joint acquisition led by Germany. Valued at roughly €158.3 million, the procurement operates under the European Sky Shield Initiative and is financed via low-cost EU SAFE loans.",
+      "why_it_matters": "Reduction analysis: The purchase reinforces Airbus SAMOC as an emerging standardization layer for European ground-based air and missile defense command and control, aligning Eastern flank requirements across NATO partners.",
+      "category": "industry",
+      "companies": [
+        "Airbus"
+      ],
+      "topics": [
+        "air defense",
+        "command and control",
+        "European Sky Shield Initiative",
+        "procurement"
+      ],
+      "sources": [
+        {
+          "publisher": "Defense News",
+          "url": "https://www.defensenews.com/global/europe/2026/12/09/romania-joins-germany-in-buying-air-defense-tech-for-black-sea-operations/",
+          "access": "unknown",
+          "published_at": "2026-12-09T12:17:16+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 80
+    },
+    {
+      "headline": "Willis Lease Finance Orders 60 CFM LEAP Spare Engines for A320neo and 737 MAX Fleets",
+      "summary": "Willis Lease Finance Corporation has placed a firm order with CFM International for 60 LEAP engines, split evenly between 30 LEAP-1A and 30 LEAP-1B spare units. The purchase brings the lessor's total LEAP spare engine commitment to 130 powerplants to support airline operators globally.",
+      "why_it_matters": "Reduction analysis: Surging lessor investment in dedicated spare propulsion underscores airline anxiety over shop visit turnarounds and tight engine supply chains across single-aisle platforms.",
+      "category": "industry",
+      "companies": [
+        "Willis Lease Finance Corporation",
+        "CFM International"
+      ],
+      "topics": [
+        "commercial aviation",
+        "aircraft engines",
+        "aftermarket",
+        "A320neo",
+        "737 MAX"
+      ],
+      "sources": [
+        {
+          "publisher": "AeroTime",
+          "url": "https://www.aerotime.aero/articles/cfm-international-wins-third-order-this-week-wlfc-purchases-60-leap-engines",
+          "access": "free",
+          "published_at": "2026-12-09T15:29:05+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 78
+    },
+    {
+      "headline": "Air India Inducts First Airbus A350-1000 Widebody Jet",
+      "summary": "Air India took delivery of its first Airbus A350-1000 aircraft, registered as VT-JRP, after a non-stop delivery flight from Airbus facilities in Toulouse to New Delhi. The arrival makes the carrier the first airline in India to induct the largest variant of the A350 family, expanding its active A350 fleet to seven aircraft.",
+      "why_it_matters": "Reduction analysis: The introduction of the A350-1000 into India provides long-haul capacity to challenge Gulf network carriers while testing Airbus's premium cabin integration supply base.",
+      "category": "industry",
+      "companies": [
+        "Air India",
+        "Airbus"
+      ],
+      "topics": [
+        "commercial aviation",
+        "fleet deliveries",
+        "widebody aircraft",
+        "A350-1000"
+      ],
+      "sources": [
+        {
+          "publisher": "Lokmat Times",
+          "url": "https://www.lokmattimes.com/technology/air-india-receives-airbus-a350-1000-becomes-first-indian-carrier-to-induct-aircraft-a001-w02/",
+          "access": "free",
+          "published_at": "2026-12-09T05:48:48+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "Aerospace Global News",
+          "url": "https://aerospaceglobalnews.com/news/air-india-first-airbus-a350-1000-delivery/",
+          "access": "free",
+          "published_at": "2026-12-09T11:31:31+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "AeroTime",
+          "url": "https://www.aerotime.aero/articles/airbus-delivers-air-indias-first-a350-1000-widebody-aircraft/amp",
+          "access": "free",
+          "published_at": "2026-12-09T13:51:05+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "The Hindu (related reading)",
+          "url": "https://www.thehindu.com/business/air-india-receives-first-airbus-a350-1000-aircraft-marks-india-debut/article71794293.ece",
+          "access": "paywalled",
+          "kind": "supplemental reading; full text not accessed",
+          "published_at": "2026-12-09T05:50:19+00:00",
+          "used_as_evidence": false
+        }
+      ],
+      "score": 75
+    },
+    {
+      "headline": "NASA and Lockheed Martin Decommission Mars Odyssey After Record 25-Year Mission",
+      "summary": "Lockheed Martin and NASA's Jet Propulsion Laboratory conducted planned end-of-mission decommissioning operations for the 2001 Mars Odyssey orbiter on December 7. The decision followed the failure of a reaction wheel in November that forced increased thruster activity and depleted the spacecraft's remaining propellant reserves after a quarter-century of flight.",
+      "why_it_matters": "Reduction analysis: The retirement of deep space's longest-running communications relay shifts orbital relay dependency onto newer spacecraft architectures while highlighting Lockheed Martin's long-term planetary bus design lineage.",
       "category": "industry",
       "companies": [
         "Lockheed Martin"
       ],
       "topics": [
-        "space",
-        "manufacturing",
-        "procurement"
+        "deep space",
+        "planetary exploration",
+        "spacecraft operations",
+        "satellite communications"
       ],
       "sources": [
         {
-          "publisher": "Defence Industry Europe",
-          "url": "https://defence-industry.eu/lockheed-martin-has-five-assembled-gps-satellites-on-its-factory-floor-at-once-a-first-for-the-program/",
+          "publisher": "PR Newswire",
+          "url": "https://www.prnewswire.com/news-releases/lockheed-martin-celebrates-record-breaking-25-year-mars-odyssey-mission-302962609.html",
           "access": "free",
-          "published_at": "2026-12-08T21:30:54+00:00",
-          "kind": "reporting"
+          "published_at": "2026-12-09T23:59:00+00:00",
+          "kind": "distributed press release"
         }
       ],
-      "score": 82
-    },
-    {
-      "headline": "Boeing Deliveries Drop to 45 Jets in November Amid 737 MAX Assembly Bottlenecks",
-      "summary": "Boeing delivered 45 commercial aircraft in November, including 31 737 MAX jets, marking its lowest monthly delivery output of the year. Persistent manufacturing constraints in wing production at Renton and fuselage assembly in Wichita have forced the manufacturer to project missing its annual 500-jet 737 delivery target.",
-      "why_it_matters": "Reduction analysis: Assembly bottlenecks on the 737 MAX heighten delivery delays for commercial airline customers while pushing Boeing's planned production rate ramp to 47 aircraft monthly into early 2027.",
-      "category": "industry",
-      "companies": [
-        "Boeing"
-      ],
-      "topics": [
-        "commercial aviation",
-        "aircraft deliveries",
-        "supply chain"
-      ],
-      "sources": [
-        {
-          "publisher": "AeroTime",
-          "url": "https://www.aerotime.aero/articles/boeing-november-2026-orders-deliveries",
-          "access": "free",
-          "published_at": "2026-12-08T20:19:58+00:00",
-          "kind": "reporting"
-        },
-        {
-          "publisher": "Quartz",
-          "url": "https://qz.com/boeing-737-deliveries-monthly-low-year-end-push-120826",
-          "access": "free",
-          "published_at": "2026-12-08T18:38:46+00:00",
-          "kind": "reporting"
-        },
-        {
-          "publisher": "TradingView",
-          "url": "https://www.tradingview.com/news/seekingalpha:3b4183f74094b:0-boeing-jetliner-deliveries-declined-in-november-as-company-struggles-to-boost-production/",
-          "access": "free",
-          "published_at": "2026-12-08T18:12:14+00:00",
-          "kind": "reporting"
-        },
-        {
-          "publisher": "Leeham News",
-          "url": "https://leehamnews.com/2026/12/07/open-comments-thread-week-of-december-7-2026/",
-          "access": "free",
-          "published_at": "2026-12-07T20:15:32+00:00",
-          "kind": "reporting"
-        }
-      ],
-      "score": 80
-    },
-    {
-      "headline": "Royal Navy Readies Autonomous Mine-Neutralizing 'Project Mako' for Operational Deployment",
-      "summary": "The UK Royal Navy has completed trials and is preparing to deploy Project Mako, an autonomous mine-neutralization system developed within six months. The capability pairs converted Vahana remote work boats with submersibles carrying explosive charges to locate and destroy underwater threats remotely.",
-      "why_it_matters": "Rapid six-month acquisition and integration of uncrewed commercial platforms highlights growing demand for low-cost, stand-off countermeasure systems deployed from non-specialized naval vessels.",
-      "category": "industry",
-      "companies": [
-        "Sierra Nevada Corp",
-        "Rovtech"
-      ],
-      "topics": [
-        "naval",
-        "autonomy",
-        "procurement"
-      ],
-      "sources": [
-        {
-          "publisher": "Defense Mirror",
-          "url": "https://defensemirror.com/news/42516/British_Navy_to_Deploy_its_First_Autonomous_Mine_Neutralizing_System",
-          "access": "free",
-          "published_at": "2026-12-08T10:33:52+00:00",
-          "kind": "reporting"
-        },
-        {
-          "publisher": "Naval News",
-          "url": "https://www.navalnews.com/naval-news/2026/12/uk-royal-navy-project-mako-autonomous-mcm/",
-          "access": "free",
-          "published_at": "2026-12-08T10:56:57+00:00",
-          "kind": "reporting"
-        }
-      ],
-      "score": 80
-    },
-    {
-      "headline": "NASA Selects Rocket Lab and Impulse Space for Geospace Dynamics Constellation Mission",
-      "summary": "NASA selected Rocket Lab and Impulse Space as the first commercial spacecraft providers for its reformulated Geospace Dynamics Constellation space weather mission. Rocket Lab received an award valued at $31 million to $36 million for its Photon spacecraft and Electron launch, while Impulse Space secured approximately $14 million using its Mira platform.",
-      "why_it_matters": "Reduction analysis: NASA's shift toward smaller commercial spacecraft buses and dedicated rides for heliophysics constellations validates low-cost commercial hardware for science missions in very low Earth orbit.",
-      "category": "industry",
-      "companies": [
-        "NASA",
-        "Rocket Lab",
-        "Impulse Space"
-      ],
-      "topics": [
-        "space exploration",
-        "satellites",
-        "commercial space"
-      ],
-      "sources": [
-        {
-          "publisher": "NASA",
-          "url": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/",
-          "access": "unknown",
-          "published_at": "2026-12-08T21:00:31+00:00",
-          "kind": "government announcement"
-        }
-      ],
-      "score": 79
-    },
-    {
-      "headline": "UK CAA and EASA Issue Joint Certification Basis for Vertical Aerospace Valo eVTOL",
-      "summary": "The UK Civil Aviation Authority and European Union Aviation Safety Agency issued a joint certification basis for Vertical Aerospace's four-passenger Valo eVTOL. The common framework outlines airworthiness and operational requirements for CAA-led type certification and concurrent EASA validation.",
-      "why_it_matters": "Bilateral regulatory harmonization early in the eVTOL certification process reduces duplicated testing costs and streamlines commercial market access across key European and British sectors.",
-      "category": "industry",
-      "companies": [
-        "Vertical Aerospace"
-      ],
-      "topics": [
-        "aviation",
-        "procurement"
-      ],
-      "sources": [
-        {
-          "publisher": "Avi-Go",
-          "url": "https://avi-go.com/news/articles/ebdf743eff2295d2edfeef08681a671c",
-          "access": "free",
-          "published_at": "2026-12-08T18:55:40+00:00",
-          "kind": "reporting"
-        },
-        {
-          "publisher": "FLYING Magazine (related reading)",
-          "url": "https://www.flyingmag.com/uk-electric-air-taxi-firm-vertical-certification/",
-          "access": "paywalled",
-          "kind": "supplemental reading; full text not accessed",
-          "published_at": "2026-12-08T19:30:00+00:00",
-          "used_as_evidence": false
-        },
-        {
-          "publisher": "Aviation Week (related reading)",
-          "url": "https://aviationweek.com/aerospace/advanced-air-mobility/vertical-aerospace-secures-joint-uk-eu-certification-basis-valo",
-          "access": "paywalled",
-          "kind": "supplemental reading; full text not accessed",
-          "published_at": "2026-12-08T17:49:01+00:00",
-          "used_as_evidence": false
-        }
-      ],
-      "score": 78
+      "score": 75
     }
   ],
-  "coverage_start": "2026-12-07T17:49:24.380322+00:00",
-  "coverage_end": "2026-12-08T21:56:45.906952+00:00",
-  "today_in_a_sentence": "Major aerospace and defense developments include flydubai placing a $24 billion firm order for 150 Airbus A321neo jets, while Air Europa doubled its Airbus A350-900 commitment to 40 aircraft. Meanwhile, Raytheon secured a $745 million Missile Defense Agency contract, L3Harris received a $544 million electronic warfare suite order, and Swarm Aero won a $40.6 million Navy production award. In contrast, Boeing's monthly deliveries dropped to a yearly low of 45 jets due to manufacturing bottlenecks."
+  "coverage_start": "2026-12-08T15:56:45.906952+00:00",
+  "coverage_end": "2026-12-10T00:54:32.637617+00:00",
+  "today_in_a_sentence": "Defense contractors advanced major strike and missile programs, with France commissioning ArianeGroup to study a 2,500-kilometer conventional ballistic missile and the U.S. Navy testing BAE Systems' Adaptable Deck Launcher. Autonomous systems also secured key military commitments, as the UK selected Anduril to develop Apache wingman drones and Helsing won a U.S. production contract for AI-powered strike drones. Meanwhile, congressional NDAA drafts backed multiyear buys for F-35 and F-15EX jets while adding AI chip export controls."
 }
