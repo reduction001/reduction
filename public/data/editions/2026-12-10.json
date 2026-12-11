@@ -1,0 +1,399 @@
+{
+  "date": "2026-12-10",
+  "published_at": "2026-12-11T03:26:34.648604+00:00",
+  "stories": [
+    {
+      "headline": "Raytheon Completes $53M Radar Manufacturing Expansion in Massachusetts for LTAMDS",
+      "summary": "Raytheon has finished a $53 million, 23,000-square-foot expansion of its manufacturing site in Andover, Massachusetts, to scale production of the Lower Tier Air and Missile Defense Sensor. The site will act as the final integration point for domestic and international buyers, supporting contracts with the U.S. Army and Poland.",
+      "why_it_matters": "Reduction analysis: The physical expansion positions RTX to accelerate production timelines and secure allied air-defense procurements as global demand for modern integrated sensors surges.",
+      "category": "industry",
+      "companies": [
+        "RTX",
+        "Raytheon"
+      ],
+      "topics": [
+        "air defense",
+        "manufacturing",
+        "radar",
+        "LTAMDS"
+      ],
+      "sources": [
+        {
+          "publisher": "citybiz",
+          "url": "https://www.citybiz.co/article/945327/rtxs-raytheon-completes-53-million-radar-manufacturing-facility-expansion-in-massachusetts/",
+          "access": "free",
+          "published_at": "2026-12-10T18:43:35+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 88
+    },
+    {
+      "headline": "U.S. Navy Exercises $3.95 Billion F-35 Global Logistics and Spares Option with Lockheed Martin",
+      "summary": "The U.S. Navy exercised a $3.95 billion contract option with Lockheed Martin covering global maintenance, logistics, training, and supply chain operations for the F-35 fleet through December 2027. The agreement supports delivered F-35A, F-35B, and F-35C aircraft for U.S. armed services, international partners, and foreign military sales customers through a centralized spare-parts pool.",
+      "why_it_matters": "Reduction analysis: The massive option execution reinforces the joint program's shift toward multi-operator shared sustainment, giving prime contractors predictable lifecycle revenue while highlighting the strategic importance of fleet mission-capable rates.",
+      "category": "industry",
+      "companies": [
+        "Lockheed Martin",
+        "Pratt & Whitney"
+      ],
+      "topics": [
+        "fighter aircraft",
+        "defense contracts",
+        "logistics",
+        "F-35"
+      ],
+      "sources": [
+        {
+          "publisher": "www.suaralandak.co.id",
+          "url": "https://www.suaralandak.co.id/en/us-navy-f35-support-contract",
+          "access": "free",
+          "published_at": "2026-12-11T01:09:23+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "Defence Industry Europe",
+          "url": "https://defence-industry.eu/f-35-contract-wave-lockheed-and-pratt-whitney-secure-up-to-6-7-billion-in-three-weeks/",
+          "access": "free",
+          "published_at": "2026-12-10T23:54:44+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 86
+    },
+    {
+      "headline": "BAE Systems Secures £3.85 Billion 10-Year TyTAN Sustainment Deal for UK Typhoons",
+      "summary": "The UK Ministry of Defence awarded BAE Systems a 10-year sustainment contract valued at £3.85 billion to maintain the Royal Air Force's fleet of 124 Eurofighter Typhoon aircraft. Under the TyTAN Next Generation framework, BAE Systems will provide engineering, maintenance, and logistics support primarily across northern England military bases and company sites.",
+      "why_it_matters": "Reduction analysis: Securing a decade of sustainment preserves BAE Systems' foundational military aircraft engineering base in the UK, reinforcing its prime contractor leverage for future European combat air upgrades.",
+      "category": "industry",
+      "companies": [
+        "BAE Systems",
+        "Eurofighter"
+      ],
+      "topics": [
+        "combat aircraft",
+        "sustainment",
+        "contracts",
+        "Eurofighter Typhoon"
+      ],
+      "sources": [
+        {
+          "publisher": "Defense News",
+          "url": "https://www.defensenews.com/global/europe/2026/12/10/bae-wins-10-year-3-85-billion-contract-to-sustain-uks-typhoon-fleet/",
+          "access": "unknown",
+          "published_at": "2026-12-11T00:01:00+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 85
+    },
+    {
+      "headline": "TAIC Issues Safety Warning Over Cockpit Engine Fire Switches on 13,000 Airbus Jets",
+      "summary": "New Zealand's Transport Accident Investigation Commission published findings warning that cockpit engine fire switches across 13,651 Airbus aircraft could cause uncommanded engine shutdowns. The safety investigation identified seven historical incidents and urged Airbus and Safran Electronics & Defense to replace components and redesign the mechanism.",
+      "why_it_matters": "Reduction analysis: The finding puts retrofit and redesign pressure on major tier-one flight deck suppliers while underscoring that current visual inspections may be inadequate across five commercial aircraft families.",
+      "category": "industry",
+      "companies": [
+        "Airbus",
+        "Safran Electronics & Defense",
+        "Air New Zealand"
+      ],
+      "topics": [
+        "civil aviation",
+        "airworthiness",
+        "flight safety",
+        "maintenance"
+      ],
+      "sources": [
+        {
+          "publisher": "Aviation A2Z",
+          "url": "https://aviationa2z.com/index.php/2026/12/10/13651-airbus-jets-face-potential-engine-shutdown-threat-from-faulty-fire-switches/",
+          "access": "free",
+          "published_at": "2026-12-10T13:30:00+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/business/airbus-safety-concerns-over-13600-aircraft-fitted-with-potentially-risky-engine-fire-switch-design-new-zealand-investigators-seek-urgent-replacement",
+          "access": "free",
+          "published_at": "2026-12-10T08:36:20+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "Aviation Week (related reading)",
+          "url": "https://aviationweek.com/air-transport/safety-ops-regulation/new-zealand-probe-reiterates-airbus-fire-switch-risk",
+          "access": "paywalled",
+          "kind": "supplemental reading; full text not accessed",
+          "published_at": "2026-12-10T09:56:04+00:00",
+          "used_as_evidence": false
+        }
+      ],
+      "score": 85
+    },
+    {
+      "headline": "Lockheed Martin Readies Internally Funded Exo-Atmospheric Kill Vehicle for February HASTE Flight",
+      "summary": "Lockheed Martin has shipped an internally funded exo-atmospheric midcourse kill vehicle to Wallops Island, Virginia, ahead of a planned February test launch aboard Rocket Lab's suborbital HASTE rocket. Developed by Lockheed's Ignite organization in 17 months, the mission will validate on-board propulsion, attitude control, sensing, and virtual intercept capabilities in outer space.",
+      "why_it_matters": "Reduction analysis: Lockheed's use of internal capital and commercial launch to prototype missile defense hardware highlights contractor moves to outpace traditional, slow Pentagon acquisition timelines.",
+      "category": "industry",
+      "companies": [
+        "Lockheed Martin",
+        "Rocket Lab"
+      ],
+      "topics": [
+        "missile defense",
+        "space",
+        "hypersonics",
+        "prototyping"
+      ],
+      "sources": [
+        {
+          "publisher": "PR Newswire",
+          "url": "https://www.prnewswire.com/news-releases/lockheed-martin-announces-upcoming-flight-test-of-new-kill-vehicle-302963835.html",
+          "access": "free",
+          "published_at": "2026-12-10T20:30:00+00:00",
+          "kind": "distributed press release"
+        },
+        {
+          "publisher": "StockTitan",
+          "url": "https://www.stocktitan.net/news/RKLB/rocket-lab-to-launch-haste-mission-for-lockheed-martin-6tm54smkaw2j.html",
+          "access": "free",
+          "published_at": "2026-12-10T21:05:00+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "Rocket Lab",
+          "url": "https://rocketlabcorp.com/updates/rocket-lab-to-launch-haste-mission-for-lockheed-martin-demonstration/",
+          "access": "free",
+          "published_at": "2026-12-10T21:30:36+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "TradingView (related reading)",
+          "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47L22L:0-rocket-lab-to-launch-haste-mission-for-lockheed-martin-demonstration/",
+          "access": "paywalled",
+          "kind": "supplemental reading; full text not accessed",
+          "published_at": "2026-12-10T21:15:25+00:00",
+          "used_as_evidence": false
+        },
+        {
+          "publisher": "Toronto Star (related reading)",
+          "url": "https://www.thestar.com/globenewswire/rocket-lab-to-launch-haste-mission-for-lockheed-martin-demonstration/article_6e0334bb-e2c1-5d58-bd71-6e56b1cd2c01.html",
+          "access": "paywalled",
+          "kind": "supplemental reading; full text not accessed",
+          "published_at": "2026-12-10T21:05:00+00:00",
+          "used_as_evidence": false
+        }
+      ],
+      "score": 84
+    },
+    {
+      "headline": "U.S. Navy Establishes 9th Fleet in Norfolk to Command Strategic Deterrence Assets",
+      "summary": "The U.S. Navy officially established U.S. 9th Fleet in Norfolk, Virginia, disestablishing Task Force 114 to unify command and control over more than 6,000 sailors, ballistic missile submarines, E-6B Mercury aircraft, and nuclear communications sites. The new numbered fleet provides U.S. Strategic Command with its first dedicated maritime operational fleet headquarters.",
+      "why_it_matters": "Reduction analysis: Consolidating nuclear sea-leg assets under an operational numbered fleet formalizes command structures, signaling defense prioritization for communications survivability and strategic deterrence modernization.",
+      "category": "industry",
+      "companies": [],
+      "topics": [
+        "naval",
+        "nuclear deterrence",
+        "strategic command",
+        "submarines"
+      ],
+      "sources": [
+        {
+          "publisher": "Naval News",
+          "url": "https://www.navalnews.com/naval-news/2026/12/us-navy-establishes-9th-fleet-strategic-deterrence/",
+          "access": "free",
+          "published_at": "2026-12-10T21:48:43+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "Defense News",
+          "url": "https://www.defensenews.com/naval/2026/12/10/navy-stands-up-us-9th-fleet-to-oversee-ballistic-missile-submarines-nuclear-facilities/",
+          "access": "unknown",
+          "published_at": "2026-12-10T19:41:56+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 83
+    },
+    {
+      "headline": "Space Force to Dissolve Space Development Agency Under Restructured Acquisition Model",
+      "summary": "Both House and Senate drafts of the annual defense policy bill include provisions revoking statutory authorizations for the Space Development Agency and Space Rapid Capabilities Office as the service restructures space procurement. Space Force acquisition leadership announced that its new Portfolio Acquisition Executive offices have achieved initial operational capability, scaling the agency's rapid development model across entire program portfolios.",
+      "why_it_matters": "Reduction analysis: Disbanding distinct fast-track offices in favor of centralized portfolio executives aims to reduce isolated program silos, altering how commercial space suppliers pitch and bid across broad orbital architectures.",
+      "category": "industry",
+      "companies": [],
+      "topics": [
+        "space acquisition",
+        "U.S. Space Force",
+        "procurement",
+        "satellites"
+      ],
+      "sources": [
+        {
+          "publisher": "Air & Space Forces Magazine",
+          "url": "https://www.airandspaceforces.com/space-development-agency-entity-model-space-force-acquisition/",
+          "access": "free",
+          "published_at": "2026-12-11T02:07:30+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 82
+    },
+    {
+      "headline": "Airbus A330 MRTT+ Tanker Prototype Completes Maiden Flight from Toulouse",
+      "summary": "Airbus Defence & Space's lead A330 MRTT+ tanker completed its first flight lasting over six hours from Toulouse Blagnac on December 10, 2026. The new aircraft variant is based on the A330-800neo and is equipped with a new wing alongside Rolls-Royce Trent 7000 engines.",
+      "why_it_matters": "Reduction analysis: Re-engining the MRTT platform with modern commercial powerplants strengthens Airbus's competitive offering against Boeing's KC-46 in upcoming international aerial refueling tenders.",
+      "category": "industry",
+      "companies": [
+        "Airbus",
+        "Airbus Defence & Space",
+        "Rolls-Royce"
+      ],
+      "topics": [
+        "military aircraft",
+        "tanker",
+        "defense",
+        "flight test"
+      ],
+      "sources": [
+        {
+          "publisher": "Wisevoter",
+          "url": "https://wisevoter.com/world/2026/12/10/airbus-a330-mrtt-plus-first-flight",
+          "access": "free",
+          "published_at": "2026-12-10T21:02:00+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 82
+    },
+    {
+      "headline": "First Boeing 737 MAX 10 Assembled at Everett Completes Maiden Flight",
+      "summary": "The first Boeing 737 MAX 10 assembled at the company's Everett, Washington facility completed its maiden flight on December 9, cruising to Victorville, California on a nearly four-hour flight. The aircraft is destined for WestJet and represents the inaugural flight from Boeing's new North Line, which was added to its FAA production certificate in late November.",
+      "why_it_matters": "Reduction analysis: Operational activation of the Everett line provides Boeing critical narrowbody surge capacity outside Renton as it aims to reach 52 jets per month despite ongoing supplier constraints.",
+      "category": "industry",
+      "companies": [
+        "Boeing",
+        "WestJet"
+      ],
+      "topics": [
+        "commercial aviation",
+        "manufacturing",
+        "flight test",
+        "737 MAX"
+      ],
+      "sources": [
+        {
+          "publisher": "Air Data News",
+          "url": "https://www.airdatanews.com/first-boeing-737-max-built-in-everett-takes-flight/",
+          "access": "free",
+          "published_at": "2026-12-10T21:57:36+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "Aviation Week (related reading)",
+          "url": "https://aviationweek.com/air-transport/aircraft-propulsion/boeing-flies-first-everett-built-737-10",
+          "access": "paywalled",
+          "kind": "supplemental reading; full text not accessed",
+          "published_at": "2026-12-10T20:39:25+00:00",
+          "used_as_evidence": false
+        }
+      ],
+      "score": 81
+    },
+    {
+      "headline": "Senate Unanimously Passes Bipartisan Bill to Advance AAM Aircraft Type Certification",
+      "summary": "The U.S. Senate unanimously passed the Aviation Innovation and Global Competitiveness Act to streamline FAA type certification for advanced air mobility aircraft. The bill establishes standard expected timelines for issue paper reviews, exemption petitions, and methods of compliance while directing the agency to update delegation guidance.",
+      "why_it_matters": "Reduction analysis: Establishing structured timelines addresses major regulatory backlogs that have delayed commercialization dates and investor milestones for electric aircraft developers.",
+      "category": "industry",
+      "companies": [
+        "FAA",
+        "Beta Technologies"
+      ],
+      "topics": [
+        "aerospace policy",
+        "advanced air mobility",
+        "eVTOL",
+        "certification"
+      ],
+      "sources": [
+        {
+          "publisher": "U.S. Senator Ted Budd (.gov)",
+          "url": "https://www.budd.senate.gov/2026/12/10/budd-welch-bipartisan-bill-to-advance-american-aviation-innovation-unanimously-passes-senate/",
+          "access": "free",
+          "published_at": "2026-12-10T20:45:45+00:00",
+          "kind": "government announcement"
+        },
+        {
+          "publisher": "AVweb",
+          "url": "https://avweb.com/aviation-news/senate-pass-aircraft-certification-reform/",
+          "access": "free",
+          "published_at": "2026-12-10T19:17:24+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 80
+    },
+    {
+      "headline": "Rheinmetall Displays FlaRakPz Boxer Air Defense Vehicle Under German NNbS Program",
+      "summary": "Rheinmetall presented a mock-up of the FlaRakPz mobile air defense missile vehicle during a German Army reactivation ceremony in Lüneburg. Developed under the 1.2 billion euro ARGE NNbS program alongside Diehl Defence and Hensoldt, the Boxer-based vehicle incorporates four IRIS-T SLS missiles capable of firing on the move.",
+      "why_it_matters": "Reduction analysis: The platform demonstrates how European armies are rapidly prioritizing mobile short-range air defense integration on wheeled armored chassis to shield mechanized forces against drone saturation.",
+      "category": "industry",
+      "companies": [
+        "Rheinmetall",
+        "Diehl Defence",
+        "Hensoldt"
+      ],
+      "topics": [
+        "air defense",
+        "short-range air defense",
+        "armored vehicles",
+        "missiles"
+      ],
+      "sources": [
+        {
+          "publisher": "The Defense Post",
+          "url": "https://thedefensepost.com/2026/12/10/germany-gets-first-look-at-armys-future-missile-air-defense-vehicle/",
+          "access": "free",
+          "published_at": "2026-12-10T14:16:11+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "Breaking Defense",
+          "url": "https://breakingdefense.com/2026/12/rheinmetall-unveils-mock-up-of-germanys-future-air-defense-missile-vehicle/",
+          "access": "free",
+          "published_at": "2026-12-10T17:27:16+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 79
+    },
+    {
+      "headline": "Defense Startup Covenant Secures $500 Million to Scale Anthem Missile Manufacturing",
+      "summary": "Defense startup Covenant raised 500 million dollars in a Series C funding round led by Andreessen Horowitz to scale manufacturing of its Anthem long-range precision-strike missile. The company is accelerating production across facilities in the United States, Germany, and Israel toward a planned annual capacity of 10,000 missiles.",
+      "why_it_matters": "Reduction analysis: Private-capital backing of high-rate munitions plants directly targets deep-strike inventory shortages and challenges traditional prime contractors on production velocity and unit cost.",
+      "category": "industry",
+      "companies": [
+        "Covenant",
+        "Andreessen Horowitz"
+      ],
+      "topics": [
+        "missile manufacturing",
+        "defense tech",
+        "precision strike",
+        "venture capital"
+      ],
+      "sources": [
+        {
+          "publisher": "The Jerusalem Post",
+          "url": "https://www.jpost.com/defense-and-tech/article-917772",
+          "access": "free",
+          "published_at": "2026-12-10T12:50:00+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 78
+    }
+  ],
+  "coverage_start": "2026-12-09T18:54:32.637617+00:00",
+  "coverage_end": "2026-12-11T03:26:34.648604+00:00",
+  "today_in_a_sentence": "Major defense procurement and sustainment efforts advanced with the U.S. Navy exercising a $3.95 billion F-35 logistics option with Lockheed Martin and the UK awarding BAE Systems a £3.85 billion Typhoon support deal. Meanwhile, the U.S. Navy officially established U.S. 9th Fleet in Norfolk to oversee strategic deterrence assets. Additionally, flight programs progressed as both the Airbus A330 MRTT+ tanker and the first Everett-assembled Boeing 737 MAX 10 completed maiden flights."
+}
