@@ -1,372 +1,491 @@
 {
-  "date": "2026-12-11",
-  "published_at": "2026-12-12T03:22:38.776566+00:00",
+  "date": "2026-12-15",
+  "published_at": "2026-12-16T04:45:19.057884+00:00",
   "stories": [
     {
-      "headline": "German Parliament Approves Defense Package Featuring Patriot GEM-T Interceptor Buy",
-      "summary": "Germany's parliamentary budget committee has cleared multiple procurement proposals led by a purchase of Patriot GEM-T interceptors to replenish inventories after transfers to Ukraine. Trade publication Hartpunkt reported the broader package is valued at around €3 billion, with approximately €2.4 billion dedicated to the Patriot acquisition.",
-      "why_it_matters": "Reduction analysis: The massive interceptor order reinforces sustained European reliance on the Patriot system, solidifying a multi-year industrial backlog for missile production consortia and partner defense suppliers.",
-      "category": "industry",
-      "companies": [
-        "NATO"
-      ],
-      "topics": [
-        "air defense",
-        "missiles",
-        "procurement",
-        "Germany",
-        "Patriot"
-      ],
-      "sources": [
-        {
-          "publisher": "Defense News",
-          "url": "https://www.defensenews.com/global/europe/2026/12/11/german-parliament-approves-e3-billion-in-military-purchases-mostly-patriot-missiles/",
-          "access": "unknown",
-          "published_at": "2026-12-11T16:07:28+00:00",
-          "kind": "reporting"
-        }
-      ],
-      "score": 86
-    },
-    {
-      "headline": "Leonardo Moves to Raise Stake in Rocket Maker Avio to 29.9% Following Iceye Takeover Bid",
-      "summary": "Italian defense group Leonardo announced plans to increase its equity stake in rocket propulsion firm Avio from 18.04% to 29.9%. The strategic maneuver follows a €2 billion buyout bid for Avio made by Finnish satellite firm Iceye.",
-      "why_it_matters": "Reduction analysis: The defensive transaction preserves sovereign European missile and space propulsion capabilities while signaling to defense primes that cross-border space consolidations will trigger aggressive state-backed shareholder interventions.",
-      "category": "industry",
-      "companies": [
-        "Leonardo",
-        "Avio",
-        "Iceye"
-      ],
-      "topics": [
-        "space",
-        "missiles",
-        "M&A",
-        "sovereignty",
-        "propulsion"
-      ],
-      "sources": [
-        {
-          "publisher": "Defense News",
-          "url": "https://www.defensenews.com/industry/2026/12/11/italy-weighs-sovereignty-fallout-of-iceyes-bid-for-avio-leonardo-to-up-its-stake/",
-          "access": "unknown",
-          "published_at": "2026-12-11T17:16:30+00:00",
-          "kind": "reporting"
-        }
-      ],
-      "score": 86
-    },
-    {
-      "headline": "Lockheed Martin Executes First Guided Flight Test of QuadStar Interceptor",
-      "summary": "Lockheed Martin conducted the first guided flight test of its QuadStar interceptor missile against a target at Dugway Proving Ground in Utah. The test combined launch, target seeker lock-on, and engagement into a single flight as the company competes for the Army's Next-Generation Short-Range Interceptor program.",
-      "why_it_matters": "Reduction analysis: Lockheed's successful end-to-end guided engagement intensifies pressure on incumbent Stinger suppliers ahead of the Army's planned competitive live-fire shoot-off.",
-      "category": "industry",
-      "companies": [
-        "Lockheed Martin",
-        "U.S. Army"
-      ],
-      "topics": [
-        "air defense",
-        "short-range interceptors",
-        "flight test",
-        "counter-UAS"
-      ],
-      "sources": [
-        {
-          "publisher": "Interesting Engineering",
-          "url": "https://interestingengineering.com/military/lockheed-martin-quadstar-beats-stinger-accuracy",
-          "access": "free",
-          "published_at": "2026-12-11T11:47:00+00:00",
-          "kind": "reporting"
-        },
-        {
-          "publisher": "Defense News",
-          "url": "https://www.defensenews.com/industry/techwatch/2026/12/11/lockheed-demonstrates-drone-swarm-autonomy-guided-test-of-potential-stinger-replacement/",
-          "access": "unknown",
-          "published_at": "2026-12-11T15:37:12+00:00",
-          "kind": "reporting"
-        }
-      ],
-      "score": 84
-    },
-    {
-      "headline": "U.S. Senate Passes Supersonic Aviation Modernization Act to Overhaul Overland Flight Rules",
-      "summary": "The U.S. Senate unanimously passed the Supersonic Aviation Modernization Act, sending the legislation back to the House of Representatives to reconcile differences. The bill gives the FAA two years to consult with NASA and establish noise-based civil supersonic certification standards.",
-      "why_it_matters": "Reduction analysis: Overhauling half-century-old overland flight bans clears a critical regulatory obstacle for commercial supersonic airframe designers and engine developers relying on overland flight profiles.",
-      "category": "industry",
-      "companies": [
-        "FAA",
-        "NASA"
-      ],
-      "topics": [
-        "supersonic",
-        "regulation",
-        "civil aviation",
-        "legislation"
-      ],
-      "sources": [
-        {
-          "publisher": "Avi-Go",
-          "url": "https://avi-go.com/news/articles/25fcafcaac0fc7252f8d4205e8262315",
-          "access": "free",
-          "published_at": "2026-12-11T20:45:14+00:00",
-          "kind": "reporting"
-        },
-        {
-          "publisher": "U.S. Senator Ted Budd (.gov)",
-          "url": "https://www.budd.senate.gov/2026/12/11/budd-celebrates-senate-passage-of-supersonic-aviation-modernization-act/",
-          "access": "free",
-          "published_at": "2026-12-11T16:21:52+00:00",
-          "kind": "government announcement"
-        }
-      ],
-      "score": 84
-    },
-    {
-      "headline": "Pentagon Names Anduril, Palantir, and SpaceX Winners of Autonomous Vehicle Orchestrator Contest",
-      "summary": "The Pentagon announced that Anduril Industries, Palantir Technologies, and SpaceX won the Autonomous Vehicle Orchestrator prize competition launched by the Defense Innovation Unit. The challenge evaluated software that enables a single human operator to command diverse, multi-domain fleets of uncrewed autonomous vehicles.",
-      "why_it_matters": "Reduction analysis: The award consolidates non-traditional defense software contractors at the core of Pentagon multi-domain command-and-control architectures, intensifying pressure on legacy defense primes in collaborative combat autonomy.",
+      "headline": "U.S. Air Force Executes First Live-Fire Missile Launch from Anduril Fury CCA Quarterbacked by F-15EX",
+      "summary": "During the Emerald Flag test event, Air Force Chief of Staff Gen. Ken Wilsbach piloted an F-15EX Eagle II that tasked an uncrewed Anduril YFQ-44A Fury drone to fire an AIM-120 AMRAAM at a live target. The test marked the first time a Collaborative Combat Aircraft engaged a physical target in flight while guided by Shield AI's Hivemind autonomy software.",
+      "why_it_matters": "Executing live-fire engagements from autonomous wingmen demonstrates actionable crewed-uncrewed teaming, establishing operational proof for buyers and pressuring competitors in autonomous software and airframe design.",
       "category": "industry",
       "companies": [
         "Anduril",
-        "Palantir",
-        "SpaceX"
+        "Shield AI",
+        "Boeing",
+        "Raytheon",
+        "RTX"
       ],
       "topics": [
+        "drones",
         "autonomy",
-        "command and control",
-        "unmanned systems",
-        "software"
+        "missiles",
+        "flight testing"
       ],
       "sources": [
         {
-          "publisher": "Wisevoter",
-          "url": "https://wisevoter.com/world/us/2026/12/11/anduril-palantir-spacex-avo-prize-winners",
+          "publisher": "Air & Space Forces Magazine",
+          "url": "https://www.airandspaceforces.com/heres-what-collaborative-combat-aircraft-did-at-emerald-flag-exercise-and-how-air-force-chief-wilsbach-played-a-part/",
           "access": "free",
-          "published_at": "2026-12-11T22:25:00+00:00",
+          "published_at": "2026-12-14T20:08:39+00:00",
           "kind": "reporting"
+        },
+        {
+          "publisher": "DefenseScoop",
+          "url": "https://defensescoop.com/2026/12/14/f-15-tasks-anduril-cca-drone-missile-live-fire-program-first/",
+          "access": "free",
+          "published_at": "2026-12-14T21:16:02+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "FlightGlobal",
+          "url": "https://www.flightglobal.com/defence/2026/12/us-air-force-chief-flies-f-15ex-alongside-yfq-44a-fury-uncrewed-fighter/",
+          "access": "free",
+          "published_at": "2026-12-15T15:50:44+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "AeroTime",
+          "url": "https://www.aerotime.aero/articles/us-air-force-f15ex-fury-cca-live-target-missile-test",
+          "access": "free",
+          "published_at": "2026-12-14T11:08:40+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 92
+    },
+    {
+      "headline": "Pentagon Expands Drone Dominance Effort into Eight Autonomous Product Lines under Project Agincourt",
+      "summary": "Defense Secretary Pete Hegseth announced an expansion of the Pentagon's Drone Dominance effort during the Project Agincourt Industry Day, establishing eight standardized autonomous product lines called the Elite Eight. The portfolio covers air, maritime, ground, and counter-UAS platforms, led by a $4.9 billion allocation for counter-drone systems.",
+      "why_it_matters": "The structural shift standardizes multi-domain autonomous product lines for defense buyers while presenting competitors with immediate integration and counter-UAS opportunities across joint forces.",
+      "category": "industry",
+      "companies": [
+        "Department of Defense"
+      ],
+      "topics": [
+        "drones",
+        "autonomy",
+        "counter-UAS",
+        "procurement"
+      ],
+      "sources": [
+        {
+          "publisher": "Air & Space Forces Magazine",
+          "url": "https://www.airandspaceforces.com/hegseth-announces-sweeping-expansion-pentagons-drone-dominance-effort/",
+          "access": "free",
+          "published_at": "2026-12-16T00:34:01+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "DefenseScoop",
+          "url": "https://defensescoop.com/2026/12/15/autonomous-warfare-command-hegseth-industry-day/",
+          "access": "free",
+          "published_at": "2026-12-15T23:55:37+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "Breaking Defense",
+          "url": "https://breakingdefense.com/2026/12/hegseth-announces-eight-drone-dominance-pathways-and-product-lines/",
+          "access": "free",
+          "published_at": "2026-12-15T15:47:46+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 88
+    },
+    {
+      "headline": "NSPA Awards €2.42 Billion Contract to COMLOG for Multi-Nation Patriot GEM-T Production",
+      "summary": "The NATO Support and Procurement Agency executed a concrete €2.42 billion contract with COMLOG, a joint venture between Raytheon and MBDA Deutschland, to produce Patriot GEM-T interceptors for Germany, the Netherlands, Spain, and Sweden. The award is the first contract finalized under NSPA's new five-year framework agreement and will utilize COMLOG's facility in Schrobenhausen, Germany.",
+      "why_it_matters": "The multi-nation framework contract streamlines procurement processes for NATO buyers, ensuring sustained long-term production capacity and solidifying Raytheon's Bavarian manufacturing footprint.",
+      "category": "industry",
+      "companies": [
+        "RTX",
+        "Raytheon",
+        "MBDA",
+        "COMLOG",
+        "NSPA"
+      ],
+      "topics": [
+        "missiles",
+        "air defense",
+        "procurement",
+        "international"
+      ],
+      "sources": [
+        {
+          "publisher": "RTX Corporation",
+          "url": "https://www.rtx.com/news/news-center/2026/12/15/nspa-awards-comlog-a-2-42-billion-contract-for-patriot-gem-t-interceptors",
+          "access": "free",
+          "published_at": "2026-12-15T07:11:13+00:00",
+          "kind": "company announcement"
+        },
+        {
+          "publisher": "Breaking Defense",
+          "url": "https://breakingdefense.com/2026/12/nato-places-2-7-billion-order-for-patriot-interceptors-from-rtx-mbda-joint-venture/",
+          "access": "free",
+          "published_at": "2026-12-15T16:02:46+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "Defense News",
+          "url": "https://www.defensenews.com/global/europe/2026/12/15/four-european-nations-order-patriot-interceptors-worth-2-6-billion-made-in-bavaria/",
+          "access": "unknown",
+          "published_at": "2026-12-15T09:43:30+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "Aviation Week (related reading)",
+          "url": "https://aviationweek.com/defense/missile-defense-weapons/nato-awards-patriot-contract-rtx-mbda-joint-venture",
+          "access": "paywalled",
+          "kind": "supplemental reading; full text not accessed",
+          "published_at": "2026-12-15T14:10:34+00:00",
+          "used_as_evidence": false
+        }
+      ],
+      "score": 86
+    },
+    {
+      "headline": "GE Aerospace Announces $350 Million Ohio Plant for Military Engine Production",
+      "summary": "GE Aerospace will invest nearly $350 million to build a 442,000-square-foot manufacturing facility in Washington Court House, Ohio, operated by its Edison Works division. The secure site will handle component manufacturing and final assembly of propulsion systems for combat aircraft and uncrewed platforms, with operations targeted for the early 2030s.",
+      "why_it_matters": "The massive capital expenditure signals long-term defense engine demand and solidifies GE's position against competitors vying for next-generation military combat and drone propulsion programs.",
+      "category": "industry",
+      "companies": [
+        "GE Aerospace"
+      ],
+      "topics": [
+        "defense",
+        "engines",
+        "manufacturing"
+      ],
+      "sources": [
+        {
+          "publisher": "US Muslims",
+          "url": "https://www.usmuslims.com/ge-aerospace-to-invest-nearly-350-million-to-boost-us-military-engine-production-387502h.htm",
+          "access": "free",
+          "published_at": "2026-12-15T20:21:13+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "AeroTime",
+          "url": "https://www.aerotime.aero/articles/ge-aerospace-ohio-military-engine-plant-350-million",
+          "access": "free",
+          "published_at": "2026-12-15T18:10:15+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "GE Aerospace",
+          "url": "https://www.geaerospace.com/news/press-releases/ge-aerospace-invest-350-million-new-southwest-ohio-facility",
+          "access": "free",
+          "published_at": "2026-12-15T16:02:35+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "TradingView (related reading)",
+          "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L3N47Q1EC:0-ge-aerospace-to-invest-nearly-350-million-to-boost-us-military-engine-production/",
+          "access": "paywalled",
+          "kind": "supplemental reading; full text not accessed",
+          "published_at": "2026-12-15T16:18:57+00:00",
+          "used_as_evidence": false
+        }
+      ],
+      "score": 85
+    },
+    {
+      "headline": "GE9X Seal Redesign Failure Adds Schedule Risk to Boeing 777X 2027 Entry Target",
+      "summary": "GE Aerospace's initial proposed fix for a GE9X engine mid-seal durability issue failed to validate during testing, forcing the engine maker to pursue an alternative solution. Boeing is assessing the test results while continuing 777-9 certification flight testing under existing protocols and recurring engine inspections.",
+      "why_it_matters": "The testing setback introduces renewed timeline risk for Boeing's 777X 2027 delivery target and prevents finalization of ETOPS testing, directly impacting widebody fleet planning and competitive market positioning against Airbus.",
+      "category": "industry",
+      "companies": [
+        "Boeing",
+        "GE Aerospace"
+      ],
+      "topics": [
+        "civil aviation",
+        "engines",
+        "flight testing",
+        "commercial widebody"
+      ],
+      "sources": [
+        {
+          "publisher": "AOL.com",
+          "url": "https://www.aol.com/articles/boeing-stock-down-777x-engine-171214000.html",
+          "access": "free",
+          "published_at": "2026-12-14T17:12:14+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "AeroTime",
+          "url": "https://www.aerotime.aero/articles/boeing-777x-ge9x-engine-mid-seal-fix-fails",
+          "access": "free",
+          "published_at": "2026-12-14T09:44:20+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 85
+    },
+    {
+      "headline": "General Atomics Self-Funds $250M Reopening of MQ-9A Reaper Line to Challenge DoD Replacement Plan",
+      "summary": "General Atomics Aeronautical Systems is investing up to $250 million of its own funds to reopen its MQ-9A Reaper production line and double repair throughput. The company is pitching an upgraded Block 10 configuration as an immediate, lower-cost alternative to the Air Force's proposed Massed Modular Aircraft replacement program.",
+      "why_it_matters": "By funding line restarts independently, General Atomics challenges defense acquisition timelines and creates competitive pricing pressure against experimental drone replacement concepts.",
+      "category": "industry",
+      "companies": [
+        "General Atomics"
+      ],
+      "topics": [
+        "drones",
+        "manufacturing",
+        "defense procurement"
+      ],
+      "sources": [
+        {
+          "publisher": "Breaking Defense",
+          "url": "https://breakingdefense.com/2026/12/general-atomics-reopens-reaper-production-pushing-back-on-dod-replacement-plans/",
+          "access": "free",
+          "published_at": "2026-12-15T17:17:55+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "FlightGlobal",
+          "url": "https://www.flightglobal.com/defence/2026/12/general-atomics-to-restart-production-of-mq-9a-reaper-remotely-piloted-aircraft/",
+          "access": "free",
+          "published_at": "2026-12-15T19:35:33+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 84
+    },
+    {
+      "headline": "Lockheed Martin Achieves Inaugural Flight Test for PrSM Increment 4 Ramjet Candidate",
+      "summary": "Lockheed Martin completed the first flight test of its U.S. Army Precision Strike Missile Increment 4 candidate from a HIMARS launcher. The live-fire event demonstrated launch compatibility and validated the missile's booster-to-ramjet propulsion transition aiming for a 1,000-kilometer operational range.",
+      "why_it_matters": "Demonstrating ramjet transition in flight lowers technical risk for Lockheed Martin ahead of the Army's FY2027 fly-off competition while showcasing extended-range precision strike compatibility with existing HIMARS infrastructure.",
+      "category": "industry",
+      "companies": [
+        "Lockheed Martin",
+        "L3Harris Technologies"
+      ],
+      "topics": [
+        "missiles",
+        "precision strike",
+        "ramjet",
+        "HIMARS"
+      ],
+      "sources": [
+        {
+          "publisher": "defensearabia.com",
+          "url": "https://defensearabia.com/en/lockheed-martin-tests-prsm-increment-4-offering-from-himars-in-first-flight/",
+          "access": "free",
+          "published_at": "2026-12-15T20:08:05+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "Aviation Week (related reading)",
+          "url": "https://aviationweek.com/defense/missile-defense-weapons/lockheed-fires-ramjet-assisted-prsm-variant-first-test",
+          "access": "paywalled",
+          "kind": "supplemental reading; full text not accessed",
+          "published_at": "2026-12-15T18:14:56+00:00",
+          "used_as_evidence": false
+        }
+      ],
+      "score": 84
+    },
+    {
+      "headline": "Netherlands Becomes First International Customer for Collins Aerospace MAPS Gen II",
+      "summary": "The Netherlands Ministry of Defence awarded an $8.3 million Foreign Military Sales contract to Collins Aerospace for its Mounted Assured Positioning, Navigation and Timing System Gen II. The selection follows live-fire evaluation during Jammertest 2026, where MAPS Gen II demonstrated continuous navigation capabilities under complex electronic warfare conditions.",
+      "why_it_matters": "Securing the first export customer for the U.S. Army's APNT program of record validates Collins Aerospace's anti-jamming platform against European electronic warfare requirements and opens international sales channels for resilient navigation systems.",
+      "category": "industry",
+      "companies": [
+        "Collins Aerospace",
+        "RTX"
+      ],
+      "topics": [
+        "APNT",
+        "electronic warfare",
+        "foreign military sales",
+        "navigation"
+      ],
+      "sources": [
+        {
+          "publisher": "RTX Corporation",
+          "url": "https://www.rtx.com/news/news-center/2026/12/14/the-netherlands-becomes-first-international-customer-for-collins-aerospaces-maps",
+          "access": "free",
+          "published_at": "2026-12-14T13:09:49+00:00",
+          "kind": "company announcement"
         }
       ],
       "score": 83
     },
     {
-      "headline": "Northrop Grumman and U.S. Air Force Conduct Developmental Flight Test for SiAW",
-      "summary": "Northrop Grumman and the U.S. Air Force have carried out a developmental flight test for the Stand-In Attack Weapon. The flight validated critical guidance, navigation, and mission execution functions for the air-to-ground strike missile.",
-      "why_it_matters": "Reduction analysis: Demonstrating key guidance milestones moves the digital open-architecture weapon closer to production, setting technical benchmarks for future contested-environment strike programs.",
+      "headline": "Airbus Breaks Ground on $200M North Carolina Expansion for A350 Production Target",
+      "summary": "Airbus broke ground on a 365,000-square-foot expansion of its manufacturing facility in Kinston, North Carolina, investing $200 million to grow the site by over 50 percent. The facility produces composite fuselage sections and wing spars for the A350 as Airbus ramps production toward 12 jets per month by 2028.",
+      "why_it_matters": "Direct control and expansion of major aerostructures manufacturing strengthens Airbus's supply chain stability, creating a competitive hurdle for rivals vying for widebody market share.",
       "category": "industry",
       "companies": [
-        "Northrop Grumman",
-        "U.S. Air Force"
+        "Airbus",
+        "Spirit AeroSystems"
       ],
       "topics": [
-        "strike weapons",
-        "missiles",
-        "flight test",
-        "open architecture"
+        "commercial aviation",
+        "manufacturing",
+        "supply chain"
       ],
       "sources": [
         {
-          "publisher": "Northrop Grumman",
-          "url": "https://news.northropgrumman.com/siaw/northrop-grumman-stand-in-attack-weapon-demonstrates-capability-with-developmental-flight-test",
+          "publisher": "FlightGlobal",
+          "url": "https://www.flightglobal.com/aerospace/2026/12/airbus-to-boost-north-carolina-manufacturing-space-to-support-a350-programme/",
           "access": "free",
-          "published_at": "2026-12-11T13:10:27+00:00",
-          "kind": "company announcement"
-        }
-      ],
-      "score": 82
-    },
-    {
-      "headline": "Archer Secures First UAE Design Organization Approval for Midnight eVTOL Aircraft",
-      "summary": "The UAE General Civil Aviation Authority granted Archer Aviation a Design Organization Approval for its Midnight electric aircraft on December 1. The certification marks the first approval of its kind awarded to an electric vertical takeoff and landing manufacturer in the UAE under its Restricted Type Certificate track.",
-      "why_it_matters": "Reduction analysis: Securing regulatory design autonomy in the Gulf gives Archer an international regulatory head start over competing air taxi developers as it targets commercial launch in Abu Dhabi alongside Abu Dhabi Aviation.",
-      "category": "industry",
-      "companies": [
-        "Archer Aviation",
-        "Abu Dhabi Aviation"
-      ],
-      "topics": [
-        "eVTOL",
-        "certification",
-        "urban air mobility",
-        "Middle East"
-      ],
-      "sources": [
-        {
-          "publisher": "Gulf News",
-          "url": "https://gulfnews.com/business/aviation/uae-air-taxis-archer-secures-first-of-its-kind-gcaa-approval-1.500780817",
-          "access": "free",
-          "published_at": "2026-12-12T02:05:00+00:00",
-          "kind": "reporting"
-        }
-      ],
-      "score": 82
-    },
-    {
-      "headline": "Carnegie Robotics Wins $605.7M Deal for Army Autonomous Vehicle Systems",
-      "summary": "The U.S. Army awarded Carnegie Robotics an indefinite-delivery/indefinite-quantity contract worth up to $605.7 million for the Autonomy Transport Vehicle System. Pittsburgh-based Carnegie Robotics will provide software and robotic applique kits to enable tactical wheeled logistics vehicles to operate autonomously.",
-      "why_it_matters": "Reduction analysis: Securing a ten-year sole-source production award transitions military convoy autonomy from rapid prototyping into a long-term enterprise sustainment program.",
-      "category": "industry",
-      "companies": [
-        "Carnegie Robotics",
-        "U.S. Army"
-      ],
-      "topics": [
-        "ground autonomy",
-        "military logistics",
-        "contracts",
-        "tactical vehicles"
-      ],
-      "sources": [
-        {
-          "publisher": "Breaking Defense",
-          "url": "https://breakingdefense.com/2026/12/army-awards-carnegie-robotics-606m-to-develop-autonomous-logistics-vehicles/",
-          "access": "free",
-          "published_at": "2026-12-11T20:02:52+00:00",
+          "published_at": "2026-12-15T21:36:21+00:00",
           "kind": "reporting"
         },
         {
-          "publisher": "The Defence Blog",
-          "url": "https://defence-blog.com/carnegie-robotics-wins-605-7m-deal-for-u-s-army-autonomous-convoy-trucks/",
+          "publisher": "Air Data News",
+          "url": "https://www.airdatanews.com/airbus-invests-200-million-in-us-plant-to-support-a350-production-ramp-up/",
           "access": "free",
-          "published_at": "2026-12-11T09:15:35+00:00",
+          "published_at": "2026-12-15T18:10:05+00:00",
           "kind": "reporting"
+        },
+        {
+          "publisher": "Airbus",
+          "url": "https://www.airbus.com/en/newsroom/press-releases/2026-12-airbus-expands-operations-at-its-kinston-north-carolina-facility",
+          "access": "free",
+          "published_at": "2026-12-15T18:06:13+00:00",
+          "kind": "company announcement"
+        },
+        {
+          "publisher": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/15/airbus-a350-fuselage-expansion-kinston-north-carolina.html",
+          "access": "free",
+          "published_at": "2026-12-15T16:13:49+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "Aviation Week (related reading)",
+          "url": "https://aviationweek.com/air-transport/aircraft-propulsion/airbus-expanding-north-carolina-a350-production-site",
+          "access": "paywalled",
+          "kind": "supplemental reading; full text not accessed",
+          "published_at": "2026-12-15T21:27:34+00:00",
+          "used_as_evidence": false
         }
       ],
-      "score": 81
+      "score": 82
     },
     {
-      "headline": "U.S. Army Selects Oshkosh Defense for CAML-Medium Autonomous Platform",
-      "summary": "The U.S. Army selected Oshkosh Defense to provide the autonomous mobility platform for the Common Autonomous Multi-Domain Launcher-Medium variant. The company is integrating Forterra's AutoDrive technology, Raytheon's weapons systems manager, and Hiab's autonomous load-handling features onto the vehicle base.",
-      "why_it_matters": "Reduction analysis: The award signals the Army's architectural push to decouple mobile launcher mobility from weapon pallets, requiring subsystem vendors to prove cross-platform modularity.",
+      "headline": "Lockheed Martin and Northrop Grumman Link F-35 Airborne Sensors to Army IBCS in Lab Test",
+      "summary": "Lockheed Martin and Northrop Grumman completed a lab-simulated test event demonstrating secure data synchronization between the F-35 Lightning II aircraft and the U.S. Army's Integrated Battle Command System. The test validated real-time airborne sensor data sharing into the ground-based air defense command architecture ahead of a planned future in-flight demonstration.",
+      "why_it_matters": "Integrating fifth-generation airborne sensors directly into ground-based air and missile defense networks advances Joint All-Domain Command and Control capabilities and strengthens competitive positioning for IBCS multi-domain integration.",
       "category": "industry",
       "companies": [
-        "Oshkosh Defense",
-        "U.S. Army",
-        "Forterra",
-        "Raytheon",
-        "Hiab"
+        "Lockheed Martin",
+        "Northrop Grumman"
       ],
       "topics": [
-        "autonomous vehicles",
-        "ground launchers",
-        "multi-domain operations"
+        "air defense",
+        "JADC2",
+        "sensors",
+        "interoperability"
       ],
       "sources": [
         {
-          "publisher": "Breaking Defense",
-          "url": "https://breakingdefense.com/2026/12/army-taps-oshkosh-defense-to-build-autonomous-vehicle-platform-for-caml-medium-launcher/",
+          "publisher": "The Aviationist",
+          "url": "https://theaviationist.com/2026/12/14/integrated-f-35-and-ibcs-capability-demonstrated/",
           "access": "free",
-          "published_at": "2026-12-11T17:18:48+00:00",
+          "published_at": "2026-12-14T21:20:00+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "Northrop Grumman",
+          "url": "https://news.northropgrumman.com/ibcs/northrop-grumman-and-lockheed-martin-demonstrate-integrated-ibcs-f-35-capability-to-enhance-multi-domain-defense",
+          "access": "free",
+          "published_at": "2026-12-14T14:31:27+00:00",
+          "kind": "company announcement"
+        },
+        {
+          "publisher": "Defence Industry Europe",
+          "url": "https://defence-industry.eu/northrop-grumman-says-lab-test-with-lockheed-martin-linked-f-35-to-u-s-armys-ibcs-missile-defense-system/",
+          "access": "free",
+          "published_at": "2026-12-14T15:26:18+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 82
+    },
+    {
+      "headline": "Boeing Delivers First 737-7 MAX to Southwest Airlines while Issuing 835 Regional Layoff Notices",
+      "summary": "Boeing delivered its first certified 737-7 MAX to launch customer Southwest Airlines, which plans to enter the aircraft into revenue service in early 2027. Concurrently, Boeing issued WARN notices for 835 employee layoffs in Washington State as part of a 5 percent commercial division reduction due to adjusted assembly rates.",
+      "why_it_matters": "Achieving key aircraft delivery milestones while executing structural workforce reductions reflects Boeing's operational balancing act between rate stabilization and financial recovery.",
+      "category": "industry",
+      "companies": [
+        "Boeing",
+        "Southwest Airlines"
+      ],
+      "topics": [
+        "commercial aviation",
+        "deliveries",
+        "employment"
+      ],
+      "sources": [
+        {
+          "publisher": "Boeing",
+          "url": "https://www.boeing.com/features/2026/12/boeing-delivers-first-737-7-to-airline",
+          "access": "free",
+          "published_at": "2026-12-15T23:38:35+00:00",
+          "kind": "company announcement"
+        },
+        {
+          "publisher": "Air Journal",
+          "url": "https://www.air-journal.fr/en/2026-12-15-production-too-slow-workforce-too-large-boeing-confirms-835-job-cuts-near-seattle-despite-the-ramp-up-of-the-737-max-5281458.html",
+          "access": "free",
+          "published_at": "2026-12-15T12:00:06+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "FOX 13 Seattle",
+          "url": "https://www.fox13seattle.com/news/boeing-layoffs-wa-737",
+          "access": "free",
+          "published_at": "2026-12-14T21:38:23+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/14/boeing-to-cut-more-than-800-workers-in-washington-state.html",
+          "access": "free",
+          "published_at": "2026-12-14T18:51:14+00:00",
           "kind": "reporting"
         }
       ],
       "score": 80
     },
     {
-      "headline": "Airbus Helicopters Begins Flight-Test Campaign for Franco-Spanish Tiger MkIII",
-      "summary": "Airbus Helicopters launched the flight-test campaign for the Tiger MkIII attack helicopter upgrade, with the first prototype flying from Marignane, France. Contracted through OCCAR on behalf of France and Spain, the program modernizes 60 helicopters with new avionics, sensors, and crewed-uncrewed teaming capabilities.",
-      "why_it_matters": "Reduction analysis: Progress on the delayed MkIII package is critical to proving that collaborative combat and drone teaming can viably prolong legacy attack helicopter airframes in contested environments.",
+      "headline": "U.S. Army Launches Operational Autonomous Cargo Vessel Trial with Saronic Marauder",
+      "summary": "U.S. Army Western Hemisphere Command began a 90-day operational supply mission utilizing Saronic Technologies' 180-foot autonomous surface vessel Marauder. The voyage represents the first operational cargo mission for Marauder to transport supplies between the U.S. mainland and regional seaports in Central America and the Caribbean.",
+      "why_it_matters": "The trial advances autonomous operational logistics for military supply chains, serving as a real-world testbed to gather data on cost per ton and operator intervention for procurement decisions in fiscal 2027 and 2028.",
       "category": "industry",
       "companies": [
-        "Airbus Helicopters",
-        "Airbus",
-        "OCCAR",
-        "Thales",
-        "Safran",
-        "MBDA"
+        "Saronic Technologies"
       ],
       "topics": [
-        "attack helicopters",
-        "flight test",
-        "crewed-uncrewed teaming",
-        "avionics"
+        "autonomy",
+        "naval logistics",
+        "uncrewed surface vessels",
+        "defense procurement"
       ],
       "sources": [
         {
-          "publisher": "The Defense Post",
-          "url": "https://thedefensepost.com/2026/12/11/airbus-flies-first-upgraded-tiger-mkiii-attack-helicopter-prototype/",
+          "publisher": "WCIV",
+          "url": "https://abcnews4.com/news/local/army-launches-first-autonomous-cargo-ship-test-from-charleston",
           "access": "free",
-          "published_at": "2026-12-11T21:52:02+00:00",
+          "published_at": "2026-12-15T23:31:27+00:00",
           "kind": "reporting"
         },
         {
-          "publisher": "Wisevoter",
-          "url": "https://wisevoter.com/world/2026/12/11/airbus-first-tiger-mkiii-prototype-flight",
+          "publisher": "Defence Industry Europe",
+          "url": "https://defence-industry.eu/u-s-army-western-hemisphere-command-launches-first-autonomous-cargo-mission-with-saronics-marauder/",
           "access": "free",
-          "published_at": "2026-12-11T22:24:00+00:00",
-          "kind": "reporting"
-        },
-        {
-          "publisher": "Aviacionline",
-          "url": "https://www.aviacionline.com/english/defence/europe/airbus-helicopters-kicks-off-tiger-mkiii-flight-test-campaign_a6b1c15071559ad19a361b236",
-          "access": "free",
-          "published_at": "2026-12-11T15:13:58+00:00",
-          "kind": "reporting"
-        },
-        {
-          "publisher": "AeroTime",
-          "url": "https://www.aerotime.aero/articles/airbus-tiger-mk-iii-attack-helicopter-first-flight",
-          "access": "free",
-          "published_at": "2026-12-11T12:37:54+00:00",
+          "published_at": "2026-12-15T22:39:27+00:00",
           "kind": "reporting"
         }
       ],
-      "score": 79
-    },
-    {
-      "headline": "Space Force Creates Dedicated Office for Global Orbital Cargo Logistics Network",
-      "summary": "The U.S. Space Force is establishing a new acquisition office under its Advanced Capabilities portfolio to build an orbital cargo delivery pipeline for military forces. Led by Maj. Gen. Stephen Purdy, the effort seeks to partner with commercial firms to develop capabilities such as orbital warehousing, propellant distribution, and orbital transport vehicles.",
-      "why_it_matters": "Reduction analysis: The initiative signals that the Space Force is actively structuring procurement pathways around commercial space platforms to institutionalize on-orbit logistics and responsive supply chains.",
-      "category": "industry",
-      "companies": [
-        "U.S. Space Force",
-        "SpaceX",
-        "Varda"
-      ],
-      "topics": [
-        "space logistics",
-        "orbital cargo",
-        "acquisition",
-        "commercial space"
-      ],
-      "sources": [
-        {
-          "publisher": "Breaking Defense",
-          "url": "https://breakingdefense.com/2026/12/space-force-standing-up-new-acquisition-shop-for-global-orbital-cargo-delivery-network/",
-          "access": "free",
-          "published_at": "2026-12-11T14:23:07+00:00",
-          "kind": "reporting"
-        }
-      ],
-      "score": 77
-    },
-    {
-      "headline": "South Korea Boosts Haeryong Land-Attack Missile Budget to $560 Million for New Frigates",
-      "summary": "South Korea's Defense Project Promotion Committee approved an expansion of the Haeryong ship-launched tactical land-attack missile program, raising its total budget to 741 billion won ($560.4 million). The additional procurement includes inclined-launcher and vertical-launch batches to arm Ulsan-class Batch III and Batch IV frigates.",
-      "why_it_matters": "Reduction analysis: Seoul's expanded investment in tactical ship-to-shore strike capability reinforces strong regional demand for naval precision-strike munitions and strengthens domestic defense industrial capacity against rival exporters.",
-      "category": "industry",
-      "companies": [
-        "DAPA"
-      ],
-      "topics": [
-        "missiles",
-        "naval defense",
-        "procurement",
-        "munitions"
-      ],
-      "sources": [
-        {
-          "publisher": "The Defense Post",
-          "url": "https://thedefensepost.com/2026/12/11/south-korea-haeryong-naval-missiles/",
-          "access": "free",
-          "published_at": "2026-12-11T13:43:51+00:00",
-          "kind": "reporting"
-        }
-      ],
-      "score": 76
+      "score": 80
     }
   ],
-  "coverage_start": "2026-12-10T21:26:34.648604+00:00",
-  "coverage_end": "2026-12-12T03:22:38.776566+00:00",
-  "today_in_a_sentence": "Defense procurements and autonomy initiatives advanced globally, led by Germany approving a €3 billion defense package highlighted by Patriot GEM-T interceptor purchases and South Korea expanding its Haeryong land-attack missile budget to $560 million. In the U.S., the military awarded Carnegie Robotics a contract worth up to $605.7 million for autonomous vehicle systems, selected Oshkosh Defense for an autonomous launcher platform, and named Anduril, Palantir, and SpaceX winners of an autonomous orchestrator contest."
+  "coverage_start": "2026-12-11T21:22:38.776566+00:00",
+  "coverage_end": "2026-12-16T04:45:19.057884+00:00",
+  "today_in_a_sentence": "Defense contractors and armed forces are expanding autonomous platforms and advanced weapons, highlighted by the U.S. Air Force executing its first live-fire missile launch from an Anduril Fury drone tasked by an F-15EX. Concurrently, the Pentagon expanded its Drone Dominance effort into eight autonomous product lines under Project Agincourt, and the NSPA awarded a €2.42 billion Patriot GEM-T contract to COMLOG."
 }
