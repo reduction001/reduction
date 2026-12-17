@@ -1,0 +1,345 @@
+{
+  "date": "2026-12-17",
+  "published_at": "2026-12-17T16:34:15.180813+00:00",
+  "stories": [
+    {
+      "headline": "Raytheon Wins $1.9 Billion Contract to Produce Truck-Mounted Patriot Fire Units for Germany",
+      "summary": "Raytheon has been awarded a $1.9 billion contract to produce new truck-mounted Patriot air and missile defense system fire units for Germany. Under the contract, Raytheon will modernize the system with next-generation power technology for launchers, radars and engagement control systems.",
+      "why_it_matters": "This major contract award reinforces Raytheon's competitive positioning in European air and missile defense while expanding local manufacturing capacity and partnerships across the continent.",
+      "category": "industry",
+      "companies": [
+        "Raytheon",
+        "RTX"
+      ],
+      "topics": [
+        "Air Defense",
+        "Missiles",
+        "Procurement"
+      ],
+      "sources": [
+        {
+          "publisher": "RTX Corporation",
+          "url": "https://www.rtx.com/news/news-center/2026/12/17/rtxs-raytheon-awarded-1-9-billion-contract-to-produce-truck-mounted-patriot-int",
+          "access": "free",
+          "published_at": "2026-12-17T14:39:02+00:00",
+          "kind": "company announcement"
+        },
+        {
+          "publisher": "StockTitan",
+          "url": "https://www.stocktitan.net/news/RTX/rtx-s-raytheon-awarded-1-9-billion-contract-to-produce-truck-mounted-fydcpzagio25.html",
+          "access": "free",
+          "published_at": "2026-12-17T14:00:00+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 90
+    },
+    {
+      "headline": "U.S. House Overwhelmingly Passes Aviation Safety Bill Mandating ADS-B In Technology",
+      "summary": "The U.S. House of Representatives approved landmark aviation safety legislation requiring aircraft fleets to be equipped with Automatic Dependent Surveillance-Broadcast In technology by the end of 2031. The mandate applies across commercial and military aircraft following a fatal collision near Ronald Reagan Washington National Airport.",
+      "why_it_matters": "This legislative mandate forces both commercial operators and military programs to accelerate avionics retrofits, shifting buyer priorities and engineering investments toward certified surveillance systems over the next five years.",
+      "category": "industry",
+      "companies": [],
+      "topics": [
+        "Avionics",
+        "Regulatory Compliance",
+        "Air Safety"
+      ],
+      "sources": [
+        {
+          "publisher": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/17/us-lawmakers-overwhelmingly-pass-aviation-safety-bill-prompted-by-fatal-collision.html",
+          "access": "free",
+          "published_at": "2026-12-17T12:48:02+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 90
+    },
+    {
+      "headline": "Lockheed Martin Executes First Flight Test of PrSM Increment 4 Ramjet Candidate from HIMARS",
+      "summary": "Lockheed Martin has conducted the first flight test of its offering for the US Army's Precision Strike Missile (PrSM) Increment 4 programme, launching the missile from a High Mobility Artillery Rocket System (HIMARS) vehicle. The test also demonstrated the transition from the missile's booster to its ramjet propulsion system, according to the company.",
+      "why_it_matters": "This successful flight milestone de-risks Lockheed Martin's advanced long-range propulsion approach ahead of the Army's competitive fly-off.",
+      "category": "industry",
+      "companies": [
+        "Lockheed Martin",
+        "L3Harris"
+      ],
+      "topics": [
+        "Missiles",
+        "Propulsion",
+        "Flight Testing"
+      ],
+      "sources": [
+        {
+          "publisher": "Army Technology",
+          "url": "https://www.army-technology.com/news/lockheed-martin-prsm-increment-4/",
+          "access": "free",
+          "published_at": "2026-12-17T14:05:08+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "The National Interest",
+          "url": "https://nationalinterest.org/blog/buzz/lockheed-martin-prsm-increment-4-missile-just-got-first-flight-test-ps-121626",
+          "access": "free",
+          "published_at": "2026-12-16T21:30:33+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 88
+    },
+    {
+      "headline": "Greece Opens First Mass-Production Drone Factory Under Agenda 2030 Defense Plan",
+      "summary": "Greece inaugurated its first domestic mass-production facility for unmanned systems in Malakasa as part of its Agenda 2030 military modernization initiative. Backed by an additional 118 million euro investment, the factory aims to produce at least 10,000 small drones annually alongside counter-drone systems.",
+      "why_it_matters": "Regional investments in domestic uncrewed manufacturing signal a broader shift away from foreign defense suppliers toward sovereign production capacities to meet contemporary conflict demands.",
+      "category": "industry",
+      "companies": [
+        "Hellenic Aerospace Industry"
+      ],
+      "topics": [
+        "Unmanned Systems",
+        "Defense Manufacturing",
+        "Military Restructuring"
+      ],
+      "sources": [
+        {
+          "publisher": "The Defense Post",
+          "url": "https://thedefensepost.com/2026/12/17/greece-mass-production-drone/",
+          "access": "free",
+          "published_at": "2026-12-17T11:47:27+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 88
+    },
+    {
+      "headline": "GE Aerospace Announces $350 Million Ohio Plant for Military Engine Production",
+      "summary": "GE Aerospace announced Dec. 15 that it plans to invest nearly $350 million in a secure, 442,000-square-foot plant in Washington Court House. The facility will handle component and final assembly for propulsion on advanced combat aircraft and uncrewed platforms.",
+      "why_it_matters": "This substantial capital deployment addresses growing military customer demand for next-generation propulsion solutions while scaling domestic manufacturing footprint.",
+      "category": "industry",
+      "companies": [
+        "GE Aerospace"
+      ],
+      "topics": [
+        "Manufacturing",
+        "Aviation",
+        "Engines"
+      ],
+      "sources": [
+        {
+          "publisher": "Ohio Tech News",
+          "url": "https://www.ohiotechnews.com/ge-aerospace-350m-digitally-connected-military-engine-factory/",
+          "access": "free",
+          "published_at": "2026-12-17T13:23:40+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "3d adept",
+          "url": "https://3dadept.com/ge-aerospace-military-engine-plant-ohio/",
+          "access": "free",
+          "published_at": "2026-12-17T12:19:33+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "Arise News",
+          "url": "https://www.arise.tv/ge-aerospace-to-invest-350m-in-new-us-military-engine-facility/",
+          "access": "free",
+          "published_at": "2026-12-17T09:09:00+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "TCT Magazine",
+          "url": "https://www.tctmagazine.com/new-350m-ge-aerospace-site-to-utilise-metal-3d-printing-in-support-of-advanced-engine-production/",
+          "access": "free",
+          "published_at": "2026-12-16T17:23:45+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "Aviation International News (related reading)",
+          "url": "https://www.ainonline.com/aviation-news/defense/2026-12-16/ge-set-expand-military-engine-production-new-plant",
+          "access": "paywalled",
+          "kind": "supplemental reading; full text not accessed",
+          "published_at": "2026-12-17T10:58:45+00:00",
+          "used_as_evidence": false
+        }
+      ],
+      "score": 86
+    },
+    {
+      "headline": "UPS Places First-Time Order for 20 Boeing Widebody Freighters",
+      "summary": "United Parcel Service on Thursday announced it has placed a major order with Boeing for 20 widebody freighter aircraft, adding the 777 model to its fleet for the first time to support its growth strategy. UPS said it plans to add eight legacy 777 production freighters and 12 next-generation 777-8 freighters, with options for eight more 777-8s.",
+      "why_it_matters": "This significant fleet expansion bolsters Boeing's cargo order book and validates its dual-generation widebody freighter strategy for major logistics providers.",
+      "category": "industry",
+      "companies": [
+        "UPS",
+        "Boeing"
+      ],
+      "topics": [
+        "Commercial Aviation",
+        "Procurement",
+        "Freighters"
+      ],
+      "sources": [
+        {
+          "publisher": "FreightWaves",
+          "url": "https://www.freightwaves.com/news/ups-orders-boeing-777-freighter-aircraft-for-first-time",
+          "access": "free",
+          "published_at": "2026-12-17T15:49:46+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "Air Data News",
+          "url": "https://www.airdatanews.com/after-fed-ex-ups-orders-boeing-777-x-freighters/",
+          "access": "free",
+          "published_at": "2026-12-17T14:56:31+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 85
+    },
+    {
+      "headline": "BAE Systems Awarded Quantum Sensing Research Contract for Air Force DRYNET Program",
+      "summary": "BAE Systems' FAST Labs research organization secured a $1.8 million contract from the Air Force Research Laboratory to develop the Distributed RYdberg Network Experimental Testbed program. The DRYNET initiative will utilize quantum sensing to enhance battlefield awareness and pursue cyber superiority for the U.S. Air Force.",
+      "why_it_matters": "Securing early-stage Air Force research awards strengthens BAE Systems' competitive positioning in foundational defense technologies like quantum sensing, influencing future military requirements and prime contractor alignment.",
+      "category": "industry",
+      "companies": [
+        "BAE Systems"
+      ],
+      "topics": [
+        "Quantum Sensing",
+        "Research and Development",
+        "Defense Procurement"
+      ],
+      "sources": [
+        {
+          "publisher": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/technology/ai/articles/bae-systems-awarded-quantum-sensing-160000998.html",
+          "access": "free",
+          "published_at": "2026-12-17T16:00:00+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 85
+    },
+    {
+      "headline": "U.S. Army Launches 90-Day Operational Autonomous Cargo Vessel Trial with Saronic Marauder",
+      "summary": "This Tuesday marked a pioneering moment for the U.S. military as it embarked on its inaugural operational mission utilizing an autonomous surface vessel for military resupply. The vessel, named Marauder and developed by the American company Saronic Technologies, departed from the port of Charleston, South Carolina, on December 15.",
+      "why_it_matters": "Operational evaluations of uncrewed logistics vessels directly inform Department of Defense acquisition priorities and doctrine for contested resupply lines.",
+      "category": "industry",
+      "companies": [
+        "Saronic Technologies"
+      ],
+      "topics": [
+        "Autonomy",
+        "Naval",
+        "Logistics"
+      ],
+      "sources": [
+        {
+          "publisher": "CubaHeadlines",
+          "url": "https://www.cubaheadlines.com/articles/348378",
+          "access": "free",
+          "published_at": "2026-12-17T08:07:20+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "The SOFX Report",
+          "url": "https://www.sofx.com/army-launches-first-autonomous-resupply-mission-with-saronic-marauder-vessel/",
+          "access": "free",
+          "published_at": "2026-12-17T04:36:49+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "SSBCrack",
+          "url": "https://news.ssbcrack.com/army-launches-first-autonomous-overseas-cargo-mission-with-crewless-marauder-ship/",
+          "access": "free",
+          "published_at": "2026-12-16T19:00:19+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "Defense News",
+          "url": "https://www.defensenews.com/industry/techwatch/2026/12/16/army-sends-crewless-cargo-ship-on-90-day-logistics-trial/",
+          "access": "unknown",
+          "published_at": "2026-12-16T18:19:22+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 84
+    },
+    {
+      "headline": "Portugal Confirms Acquisition of Three Dassault Falcon 6X Aircraft",
+      "summary": "The Government of Portugal confirmed the acquisition of three Dassault Falcon 6X aircraft under a EUR208.9 million commitment approved in late November. Deliveries are scheduled to begin in late 2027 to replace aging transport aircraft used for state official travel and medical evacuations.",
+      "why_it_matters": "European government transport modernization programs highlight steady demand for business-jet-derived platforms in specialized military and governmental roles, shaping OEM delivery pipelines and support services.",
+      "category": "industry",
+      "companies": [
+        "Dassault Aviation"
+      ],
+      "topics": [
+        "Government Procurement",
+        "Aircraft Orders",
+        "Defense Modernization"
+      ],
+      "sources": [
+        {
+          "publisher": "ch-aviation",
+          "url": "https://www.ch-aviation.com/news/175074-portugal-acquires-3-falcon-6x-deliveries-begin-in-late-2027",
+          "access": "free",
+          "published_at": "2026-12-17T16:00:44+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 83
+    },
+    {
+      "headline": "D-Wave Acquires Davidson Technologies and Reports Completion of First Gate-Model Quantum Computer",
+      "summary": "D-Wave Quantum agreed to acquire Davidson Technologies to expand its footprint in the defense sector while announcing the completion of its first gate-model quantum computer. QuantumCT signed a purchase agreement for the 17-qubit system priced at $15 million.",
+      "why_it_matters": "Technology providers are actively combining defense-focused acquisitions with hardware commercialization milestones to capture government IT budgets and scale emerging computational architectures.",
+      "category": "industry",
+      "companies": [
+        "D-Wave Quantum"
+      ],
+      "topics": [
+        "Quantum Computing",
+        "Mergers and Acquisitions",
+        "Defense Technology"
+      ],
+      "sources": [
+        {
+          "publisher": "AD HOC NEWS",
+          "url": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/d-wave-pairs-defense-acquisition-with-first-gate-model-delivery-as-shares-advance/70682984",
+          "access": "free",
+          "published_at": "2026-12-17T15:22:50+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 82
+    },
+    {
+      "headline": "Joby Aviation Completes First Piloted Flights Between Two Dubai Vertiports",
+      "summary": "Joby Aviation's eVTOL aircraft has completed the first piloted flights between two newly built urban vertiports in Dubai, connecting Dubai International Airport with Dubai Marina. The 10-minute flights were carried out with Dubai's Roads and Transport Authority (RTA), which in 2024 gave Joby exclusive rights to operate air taxis in Dubai for six years.",
+      "why_it_matters": "Real-world infrastructure and air traffic validation provide crucial operational data for commercial advanced air mobility networks and type certification.",
+      "category": "industry",
+      "companies": [
+        "Joby Aviation"
+      ],
+      "topics": [
+        "Commercial Aviation",
+        "Urban Air Mobility",
+        "eVTOL"
+      ],
+      "sources": [
+        {
+          "publisher": "Aerospace Testing International",
+          "url": "https://www.aerospacetestinginternational.com/news/joby-evtol-completes-first-flights-between-two-dubai-vertiports.html",
+          "access": "free",
+          "published_at": "2026-12-17T15:27:12+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 80
+    }
+  ],
+  "coverage_start": "2026-12-16T13:55:39.488006+00:00",
+  "coverage_end": "2026-12-17T16:34:15.180813+00:00",
+  "today_in_a_sentence": "Recent aerospace and defense developments feature major defense contracts and technological advancements. Raytheon secured a $1.9 billion contract to produce Patriot fire units for Germany, while Lockheed Martin and GE Aerospace advanced military propulsion testing and production. Additionally, the U.S. House passed an aviation safety bill mandating ADS-B In technology across aircraft fleets by 2031."
+}
