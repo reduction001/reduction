@@ -1,345 +1,321 @@
 {
-  "date": "2026-12-17",
-  "published_at": "2026-12-17T16:34:15.180813+00:00",
+  "date": "2026-12-18",
+  "published_at": "2026-12-18T16:14:33.735709+00:00",
   "stories": [
     {
-      "headline": "Raytheon Wins $1.9 Billion Contract to Produce Truck-Mounted Patriot Fire Units for Germany",
-      "summary": "Raytheon has been awarded a $1.9 billion contract to produce new truck-mounted Patriot air and missile defense system fire units for Germany. Under the contract, Raytheon will modernize the system with next-generation power technology for launchers, radars and engagement control systems.",
-      "why_it_matters": "This major contract award reinforces Raytheon's competitive positioning in European air and missile defense while expanding local manufacturing capacity and partnerships across the continent.",
+      "headline": "RTX Subcontracts GM Defense to Build Tomahawk Cruise Missile Components",
+      "summary": "Defense contractor RTX awarded General Motors' defense unit a subcontract to build components for Tomahawk missiles. The subcontract supports a seven-year, $22.9 billion contract awarded to Raytheon by the U.S. Department of Defense in August to accelerate Tomahawk production, RTX said.",
+      "why_it_matters": "By integrating automotive mass-production capabilities into complex missile manufacturing, Raytheon seeks to relieve constrained component supply markets and accelerate production throughput for long-range strike weapons.",
       "category": "industry",
       "companies": [
+        "RTX",
         "Raytheon",
-        "RTX"
+        "GM Defense",
+        "General Motors"
       ],
       "topics": [
-        "Air Defense",
         "Missiles",
+        "Supply Chain",
+        "Procurement",
+        "Manufacturing"
+      ],
+      "sources": [
+        {
+          "publisher": "Defense News",
+          "url": "https://www.defensenews.com/industry/techwatch/2026/12/18/rtx-awards-subcontract-to-gm-for-tomahawk-missile-components/",
+          "access": "unknown",
+          "published_at": "2026-12-18T16:10:00+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "Global Banking & Finance Review",
+          "url": "https://www.globalbankingandfinance.com/rtx-awards-subcontract-gm-tomahawk-missile-components/",
+          "access": "free",
+          "published_at": "2026-12-18T14:00:57+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "StockTitan",
+          "url": "https://www.stocktitan.net/news/RTX/rtx-s-raytheon-awards-gm-defense-contract-for-tomahawk-zkfssvt3gv1y.html",
+          "access": "free",
+          "published_at": "2026-12-18T13:00:00+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "Kalkine Media (related reading)",
+          "url": "https://kalkinemedia.com/us/news/announcements/raytheon-grants-gm-defense-subcontract-for-tomahawk-missile-component-production",
+          "access": "paywalled",
+          "kind": "supplemental reading; full text not accessed",
+          "published_at": "2026-12-18T13:13:38+00:00",
+          "used_as_evidence": false
+        },
+        {
+          "publisher": "TradingView (related reading)",
+          "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47T0G3:0-rtx-s-raytheon-awards-gm-defense-contract-for-tomahawk-components/",
+          "access": "paywalled",
+          "kind": "supplemental reading; full text not accessed",
+          "published_at": "2026-12-18T13:48:14+00:00",
+          "used_as_evidence": false
+        }
+      ],
+      "score": 92
+    },
+    {
+      "headline": "Lockheed Martin Awarded $34M OTA for Guam Defense System Battle Manager Prototype",
+      "summary": "Lockheed Martin has been awarded an Other Transaction Agreement contract by the U.S. Army's Portfolio Acquisition Executive Fires, on behalf of the Guam Defense System Joint Program Office to develop the prototype Battle Manager Suite for the Guam Defense System. The initial contract value is $34M over the course of one year, with a total five year potential value of $135M.",
+      "why_it_matters": "Powered by CommandIQ, the suite establishes an open-architecture integration backbone across 22 disparate joint service weapon systems, setting a scalable benchmark for regional integrated air and missile defense architecture.",
+      "category": "industry",
+      "companies": [
+        "Lockheed Martin",
+        "Raft",
+        "Leonardo DRS"
+      ],
+      "topics": [
+        "Missiles",
+        "Cyber",
         "Procurement"
       ],
       "sources": [
         {
-          "publisher": "RTX Corporation",
-          "url": "https://www.rtx.com/news/news-center/2026/12/17/rtxs-raytheon-awarded-1-9-billion-contract-to-produce-truck-mounted-patriot-int",
+          "publisher": "defensearabia.com",
+          "url": "https://defensearabia.com/en/lockheed-martin-wins-34m-contract-to-build-guam-defense-system-battle-manager-prototype/",
           "access": "free",
-          "published_at": "2026-12-17T14:39:02+00:00",
-          "kind": "company announcement"
-        },
-        {
-          "publisher": "StockTitan",
-          "url": "https://www.stocktitan.net/news/RTX/rtx-s-raytheon-awarded-1-9-billion-contract-to-produce-truck-mounted-fydcpzagio25.html",
-          "access": "free",
-          "published_at": "2026-12-17T14:00:00+00:00",
-          "kind": "reporting"
-        }
-      ],
-      "score": 90
-    },
-    {
-      "headline": "U.S. House Overwhelmingly Passes Aviation Safety Bill Mandating ADS-B In Technology",
-      "summary": "The U.S. House of Representatives approved landmark aviation safety legislation requiring aircraft fleets to be equipped with Automatic Dependent Surveillance-Broadcast In technology by the end of 2031. The mandate applies across commercial and military aircraft following a fatal collision near Ronald Reagan Washington National Airport.",
-      "why_it_matters": "This legislative mandate forces both commercial operators and military programs to accelerate avionics retrofits, shifting buyer priorities and engineering investments toward certified surveillance systems over the next five years.",
-      "category": "industry",
-      "companies": [],
-      "topics": [
-        "Avionics",
-        "Regulatory Compliance",
-        "Air Safety"
-      ],
-      "sources": [
-        {
-          "publisher": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/17/us-lawmakers-overwhelmingly-pass-aviation-safety-bill-prompted-by-fatal-collision.html",
-          "access": "free",
-          "published_at": "2026-12-17T12:48:02+00:00",
-          "kind": "reporting"
-        }
-      ],
-      "score": 90
-    },
-    {
-      "headline": "Lockheed Martin Executes First Flight Test of PrSM Increment 4 Ramjet Candidate from HIMARS",
-      "summary": "Lockheed Martin has conducted the first flight test of its offering for the US Army's Precision Strike Missile (PrSM) Increment 4 programme, launching the missile from a High Mobility Artillery Rocket System (HIMARS) vehicle. The test also demonstrated the transition from the missile's booster to its ramjet propulsion system, according to the company.",
-      "why_it_matters": "This successful flight milestone de-risks Lockheed Martin's advanced long-range propulsion approach ahead of the Army's competitive fly-off.",
-      "category": "industry",
-      "companies": [
-        "Lockheed Martin",
-        "L3Harris"
-      ],
-      "topics": [
-        "Missiles",
-        "Propulsion",
-        "Flight Testing"
-      ],
-      "sources": [
-        {
-          "publisher": "Army Technology",
-          "url": "https://www.army-technology.com/news/lockheed-martin-prsm-increment-4/",
-          "access": "free",
-          "published_at": "2026-12-17T14:05:08+00:00",
+          "published_at": "2026-12-18T11:37:22+00:00",
           "kind": "reporting"
         },
         {
-          "publisher": "The National Interest",
-          "url": "https://nationalinterest.org/blog/buzz/lockheed-martin-prsm-increment-4-missile-just-got-first-flight-test-ps-121626",
+          "publisher": "Asia Pacific Security Magazine",
+          "url": "https://www.asiapacificsecuritymagazine.com/lockheed-martin-awarded-contract-for-guam-defense-system-battle-management-suite-prototype/",
           "access": "free",
-          "published_at": "2026-12-16T21:30:33+00:00",
+          "published_at": "2026-12-17T22:29:35+00:00",
           "kind": "reporting"
-        }
-      ],
-      "score": 88
-    },
-    {
-      "headline": "Greece Opens First Mass-Production Drone Factory Under Agenda 2030 Defense Plan",
-      "summary": "Greece inaugurated its first domestic mass-production facility for unmanned systems in Malakasa as part of its Agenda 2030 military modernization initiative. Backed by an additional 118 million euro investment, the factory aims to produce at least 10,000 small drones annually alongside counter-drone systems.",
-      "why_it_matters": "Regional investments in domestic uncrewed manufacturing signal a broader shift away from foreign defense suppliers toward sovereign production capacities to meet contemporary conflict demands.",
-      "category": "industry",
-      "companies": [
-        "Hellenic Aerospace Industry"
-      ],
-      "topics": [
-        "Unmanned Systems",
-        "Defense Manufacturing",
-        "Military Restructuring"
-      ],
-      "sources": [
+        },
         {
           "publisher": "The Defense Post",
-          "url": "https://thedefensepost.com/2026/12/17/greece-mass-production-drone/",
+          "url": "https://thedefensepost.com/2026/12/18/lockheed-guam-battle-manager/",
           "access": "free",
-          "published_at": "2026-12-17T11:47:27+00:00",
+          "published_at": "2026-12-18T11:02:57+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 90
+    },
+    {
+      "headline": "Cerberus Capital Completes Acquisition of Airbus US Space Systems Business",
+      "summary": "Cerberus Capital Management announced today it has completed acquisition of Airbus US Space & Defense's Space System business. The business will operate as Republic Space, an independent, U.S.-owned mission-critical satellite platform serving national security and commercial missions, Cerberus' press release said.",
+      "why_it_matters": "Spinning off major prime divisions into dedicated domestic entities reshapes the competitive landscape for national security satellite bus procurement and resilient space architectures.",
+      "category": "industry",
+      "companies": [
+        "Cerberus Capital Management",
+        "Airbus",
+        "Northrop Grumman"
+      ],
+      "topics": [
+        "Space",
+        "M&A",
+        "Satellites",
+        "Defense Industrial Base"
+      ],
+      "sources": [
+        {
+          "publisher": "Breaking Defense",
+          "url": "https://breakingdefense.com/2026/12/cerberus-finalizes-buy-of-airbus-us-space-business/",
+          "access": "free",
+          "published_at": "2026-12-17T19:42:03+00:00",
           "kind": "reporting"
         }
       ],
       "score": 88
     },
     {
-      "headline": "GE Aerospace Announces $350 Million Ohio Plant for Military Engine Production",
-      "summary": "GE Aerospace announced Dec. 15 that it plans to invest nearly $350 million in a secure, 442,000-square-foot plant in Washington Court House. The facility will handle component and final assembly for propulsion on advanced combat aircraft and uncrewed platforms.",
-      "why_it_matters": "This substantial capital deployment addresses growing military customer demand for next-generation propulsion solutions while scaling domestic manufacturing footprint.",
+      "headline": "Helsing Secures German-Funded Order to Supply 6,000 HX-2 Strike Drones to Ukraine",
+      "summary": "The Munich-based autonomous systems company has been awarded a German-funded contract to supply the Ukrainian military with 6,000 of its flagship HX-2 loitering munitions, with orders beginning early next year. The drone offers a 62-mile range and a top speed of 137 mph, and is designed to engage artillery, armored, and other hardened targets.",
+      "why_it_matters": "Frequent software iteration cycles and edge AI navigation allow these loitering munitions to achieve high kill rates in electronic warfare-saturated environments, offering a model for rapidly fielding tactical autonomy.",
       "category": "industry",
       "companies": [
-        "GE Aerospace"
+        "Helsing"
       ],
       "topics": [
-        "Manufacturing",
-        "Aviation",
-        "Engines"
+        "Drones",
+        "Autonomy",
+        "Procurement"
       ],
       "sources": [
         {
-          "publisher": "Ohio Tech News",
-          "url": "https://www.ohiotechnews.com/ge-aerospace-350m-digitally-connected-military-engine-factory/",
+          "publisher": "Tectonic Defense",
+          "url": "https://www.tectonicdefense.com/helsing-secures-6000-drone-order-for-ukraine-per-report/",
           "access": "free",
-          "published_at": "2026-12-17T13:23:40+00:00",
+          "published_at": "2026-12-18T15:26:02+00:00",
           "kind": "reporting"
-        },
-        {
-          "publisher": "3d adept",
-          "url": "https://3dadept.com/ge-aerospace-military-engine-plant-ohio/",
-          "access": "free",
-          "published_at": "2026-12-17T12:19:33+00:00",
-          "kind": "reporting"
-        },
-        {
-          "publisher": "Arise News",
-          "url": "https://www.arise.tv/ge-aerospace-to-invest-350m-in-new-us-military-engine-facility/",
-          "access": "free",
-          "published_at": "2026-12-17T09:09:00+00:00",
-          "kind": "reporting"
-        },
-        {
-          "publisher": "TCT Magazine",
-          "url": "https://www.tctmagazine.com/new-350m-ge-aerospace-site-to-utilise-metal-3d-printing-in-support-of-advanced-engine-production/",
-          "access": "free",
-          "published_at": "2026-12-16T17:23:45+00:00",
-          "kind": "reporting"
-        },
-        {
-          "publisher": "Aviation International News (related reading)",
-          "url": "https://www.ainonline.com/aviation-news/defense/2026-12-16/ge-set-expand-military-engine-production-new-plant",
-          "access": "paywalled",
-          "kind": "supplemental reading; full text not accessed",
-          "published_at": "2026-12-17T10:58:45+00:00",
-          "used_as_evidence": false
         }
       ],
-      "score": 86
+      "score": 87
     },
     {
-      "headline": "UPS Places First-Time Order for 20 Boeing Widebody Freighters",
-      "summary": "United Parcel Service on Thursday announced it has placed a major order with Boeing for 20 widebody freighter aircraft, adding the 777 model to its fleet for the first time to support its growth strategy. UPS said it plans to add eight legacy 777 production freighters and 12 next-generation 777-8 freighters, with options for eight more 777-8s.",
-      "why_it_matters": "This significant fleet expansion bolsters Boeing's cargo order book and validates its dual-generation widebody freighter strategy for major logistics providers.",
+      "headline": "U.S. Army Awards DZYNE $500M Contract for Counter-Drone Systems",
+      "summary": "The Pentagon awarded a new contract valued at half a billion dollars amid a broader push to beef up its stable of counter-drone weapons, the Defense Department announced Thursday evening. The firm-fixed-price, indefinite-delivery/indefinite-quantity deal with DZYNE Technologies is for commercial counter unmanned aircraft systems and counter small-unmanned aircraft systems capabilities, according to the announcement.",
+      "why_it_matters": "This high-dollar IDIQ award adds rapid-response portable counter-UAS capabilities like the Dronebuster to the Pentagon's online marketplace, broadening procurement options to address domestic and overseas drone threats.",
       "category": "industry",
       "companies": [
-        "UPS",
-        "Boeing"
+        "DZYNE Technologies"
+      ],
+      "topics": [
+        "Drones",
+        "Autonomy",
+        "Procurement"
+      ],
+      "sources": [
+        {
+          "publisher": "DefenseScoop",
+          "url": "https://defensescoop.com/2026/12/18/army-500m-contract-dzyne-counter-uas-dronebuster/",
+          "access": "free",
+          "published_at": "2026-12-18T16:07:38+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 85
+    },
+    {
+      "headline": "Aircalin Takes Delivery of Its First Airbus A350-900 Widebody",
+      "summary": "New Caledonia's international airline Aircalin has taken delivery of its first A350-900. This milestone marks a key step in the airline's fleet modernisation, introducing the first of two A350-900s ordered by the carrier.",
+      "why_it_matters": "Regional carrier fleet modernization highlights ongoing widebody demand and validates manufacturer claims around operating cost and fuel efficiency advantages for intercontinental routes.",
+      "category": "industry",
+      "companies": [
+        "Airbus"
       ],
       "topics": [
         "Commercial Aviation",
-        "Procurement",
-        "Freighters"
+        "Aircraft Deliveries",
+        "Widebody"
       ],
       "sources": [
         {
-          "publisher": "FreightWaves",
-          "url": "https://www.freightwaves.com/news/ups-orders-boeing-777-freighter-aircraft-for-first-time",
+          "publisher": "Airbus",
+          "url": "https://www.airbus.com/en/newsroom/press-releases/2026-12-aircalin-takes-delivery-of-its-first-airbus-a350-900",
           "access": "free",
-          "published_at": "2026-12-17T15:49:46+00:00",
-          "kind": "reporting"
-        },
-        {
-          "publisher": "Air Data News",
-          "url": "https://www.airdatanews.com/after-fed-ex-ups-orders-boeing-777-x-freighters/",
-          "access": "free",
-          "published_at": "2026-12-17T14:56:31+00:00",
-          "kind": "reporting"
+          "published_at": "2026-12-18T15:06:24+00:00",
+          "kind": "company announcement"
         }
       ],
       "score": 85
     },
     {
-      "headline": "BAE Systems Awarded Quantum Sensing Research Contract for Air Force DRYNET Program",
-      "summary": "BAE Systems' FAST Labs research organization secured a $1.8 million contract from the Air Force Research Laboratory to develop the Distributed RYdberg Network Experimental Testbed program. The DRYNET initiative will utilize quantum sensing to enhance battlefield awareness and pursue cyber superiority for the U.S. Air Force.",
-      "why_it_matters": "Securing early-stage Air Force research awards strengthens BAE Systems' competitive positioning in foundational defense technologies like quantum sensing, influencing future military requirements and prime contractor alignment.",
+      "headline": "Belrise Industries Acquires Spanish Aerospace Firm AE Group for †90.8M",
+      "summary": "Indian aerospace and automotive component maker Belrise Industries has made its largest acquisition to date, purchasing Spanish firm AE Group (Aercal) for 90.82 million euros to significantly expand its European manufacturing capabilities and global aerospace presence. The acquisition is expected to strengthen Belrise's manufacturing capabilities in Europe and support its international expansion, it said.",
+      "why_it_matters": "Cross-border supply chain consolidation enables component suppliers to establish a competitive hub-and-spoke manufacturing model combining European tier-1 positions with low-cost production bases.",
       "category": "industry",
       "companies": [
-        "BAE Systems"
+        "Belrise Industries"
       ],
       "topics": [
-        "Quantum Sensing",
-        "Research and Development",
-        "Defense Procurement"
+        "Supply Chain",
+        "M&A",
+        "Aerostructures",
+        "Manufacturing"
       ],
       "sources": [
         {
-          "publisher": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/technology/ai/articles/bae-systems-awarded-quantum-sensing-160000998.html",
+          "publisher": "Rediff.com",
+          "url": "https://www.rediff.com/business/report/belrise-industries-to-acquire-spanish-aerospace-firm-ae-group/20261218.htm",
           "access": "free",
-          "published_at": "2026-12-17T16:00:00+00:00",
-          "kind": "reporting"
-        }
-      ],
-      "score": 85
-    },
-    {
-      "headline": "U.S. Army Launches 90-Day Operational Autonomous Cargo Vessel Trial with Saronic Marauder",
-      "summary": "This Tuesday marked a pioneering moment for the U.S. military as it embarked on its inaugural operational mission utilizing an autonomous surface vessel for military resupply. The vessel, named Marauder and developed by the American company Saronic Technologies, departed from the port of Charleston, South Carolina, on December 15.",
-      "why_it_matters": "Operational evaluations of uncrewed logistics vessels directly inform Department of Defense acquisition priorities and doctrine for contested resupply lines.",
-      "category": "industry",
-      "companies": [
-        "Saronic Technologies"
-      ],
-      "topics": [
-        "Autonomy",
-        "Naval",
-        "Logistics"
-      ],
-      "sources": [
-        {
-          "publisher": "CubaHeadlines",
-          "url": "https://www.cubaheadlines.com/articles/348378",
-          "access": "free",
-          "published_at": "2026-12-17T08:07:20+00:00",
+          "published_at": "2026-12-18T15:14:17+00:00",
           "kind": "reporting"
         },
         {
-          "publisher": "The SOFX Report",
-          "url": "https://www.sofx.com/army-launches-first-autonomous-resupply-mission-with-saronic-marauder-vessel/",
+          "publisher": "Kotak Neo",
+          "url": "https://www.kotakneo.com/news/stocks/belrise-industries-shares-in-focus-as-uk-arm-signs-almost-rs-899-crore-spanish-aerospace-acquisition-deal/",
           "access": "free",
-          "published_at": "2026-12-17T04:36:49+00:00",
-          "kind": "reporting"
-        },
-        {
-          "publisher": "SSBCrack",
-          "url": "https://news.ssbcrack.com/army-launches-first-autonomous-overseas-cargo-mission-with-crewless-marauder-ship/",
-          "access": "free",
-          "published_at": "2026-12-16T19:00:19+00:00",
-          "kind": "reporting"
-        },
-        {
-          "publisher": "Defense News",
-          "url": "https://www.defensenews.com/industry/techwatch/2026/12/16/army-sends-crewless-cargo-ship-on-90-day-logistics-trial/",
-          "access": "unknown",
-          "published_at": "2026-12-16T18:19:22+00:00",
-          "kind": "reporting"
-        }
-      ],
-      "score": 84
-    },
-    {
-      "headline": "Portugal Confirms Acquisition of Three Dassault Falcon 6X Aircraft",
-      "summary": "The Government of Portugal confirmed the acquisition of three Dassault Falcon 6X aircraft under a EUR208.9 million commitment approved in late November. Deliveries are scheduled to begin in late 2027 to replace aging transport aircraft used for state official travel and medical evacuations.",
-      "why_it_matters": "European government transport modernization programs highlight steady demand for business-jet-derived platforms in specialized military and governmental roles, shaping OEM delivery pipelines and support services.",
-      "category": "industry",
-      "companies": [
-        "Dassault Aviation"
-      ],
-      "topics": [
-        "Government Procurement",
-        "Aircraft Orders",
-        "Defense Modernization"
-      ],
-      "sources": [
-        {
-          "publisher": "ch-aviation",
-          "url": "https://www.ch-aviation.com/news/175074-portugal-acquires-3-falcon-6x-deliveries-begin-in-late-2027",
-          "access": "free",
-          "published_at": "2026-12-17T16:00:44+00:00",
+          "published_at": "2026-12-18T14:17:30+00:00",
           "kind": "reporting"
         }
       ],
       "score": 83
     },
     {
-      "headline": "D-Wave Acquires Davidson Technologies and Reports Completion of First Gate-Model Quantum Computer",
-      "summary": "D-Wave Quantum agreed to acquire Davidson Technologies to expand its footprint in the defense sector while announcing the completion of its first gate-model quantum computer. QuantumCT signed a purchase agreement for the 17-qubit system priced at $15 million.",
-      "why_it_matters": "Technology providers are actively combining defense-focused acquisitions with hardware commercialization milestones to capture government IT budgets and scale emerging computational architectures.",
+      "headline": "Northrop Grumman Selected for U.S. Navy SEWIP Electronic Warfare Contract",
+      "summary": "The U.S. Navy selected Northrop Grumman to support the SEWIP Family of Systems under a new contract vehicle providing additional advanced electronic warfare capabilities to the U.S. Navy. The advanced electronic attack capabilities provided via SEWIP Block 3 are critical to the modernization of the U.S. Navy's destroyer and aircraft carrier fleets.",
+      "why_it_matters": "This contract vehicle secures serial delivery of SEWIP Block 3 and expands scaled onboard electronic attack developments for surface ships operating in contested maritime waters.",
       "category": "industry",
       "companies": [
-        "D-Wave Quantum"
+        "Northrop Grumman"
       ],
       "topics": [
-        "Quantum Computing",
-        "Mergers and Acquisitions",
-        "Defense Technology"
+        "Naval",
+        "Cyber",
+        "Procurement"
       ],
       "sources": [
         {
-          "publisher": "AD HOC NEWS",
-          "url": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/d-wave-pairs-defense-acquisition-with-first-gate-model-delivery-as-shares-advance/70682984",
+          "publisher": "Northrop Grumman",
+          "url": "https://news.northropgrumman.com/electronic-warfare/northrop-grumman-advances-the-us-navys-electronic-warfare-edge",
           "access": "free",
-          "published_at": "2026-12-17T15:22:50+00:00",
-          "kind": "reporting"
+          "published_at": "2026-12-18T13:36:54+00:00",
+          "kind": "company announcement"
         }
       ],
       "score": 82
     },
     {
-      "headline": "Joby Aviation Completes First Piloted Flights Between Two Dubai Vertiports",
-      "summary": "Joby Aviation's eVTOL aircraft has completed the first piloted flights between two newly built urban vertiports in Dubai, connecting Dubai International Airport with Dubai Marina. The 10-minute flights were carried out with Dubai's Roads and Transport Authority (RTA), which in 2024 gave Joby exclusive rights to operate air taxis in Dubai for six years.",
-      "why_it_matters": "Real-world infrastructure and air traffic validation provide crucial operational data for commercial advanced air mobility networks and type certification.",
+      "headline": "Embraer Delivers First Upgraded Praetor 500E Business Jet to Launch Customer Flexjet",
+      "summary": "Embraer announced Dec. 17 that it delivered the first Praetor 500E to Flexjet, the fleet launch customer for the aircraft. The Praetor 500E introduces redesigned seating, an updated cabin management system and improved passenger amenities.",
+      "why_it_matters": "Exclusive cabin feature introductions provide fractional fleet operators with critical competitive differentiation in intensely contested midsize business aviation segments.",
       "category": "industry",
       "companies": [
-        "Joby Aviation"
+        "Embraer",
+        "Collins Aerospace"
       ],
       "topics": [
-        "Commercial Aviation",
-        "Urban Air Mobility",
-        "eVTOL"
+        "Business Aviation",
+        "Aircraft Deliveries",
+        "Avionics"
       ],
       "sources": [
         {
-          "publisher": "Aerospace Testing International",
-          "url": "https://www.aerospacetestinginternational.com/news/joby-evtol-completes-first-flights-between-two-dubai-vertiports.html",
+          "publisher": "GlobalAir.com",
+          "url": "https://www.globalair.com/articles/flexjet-takes-the-first-praetor-500e-the-exclusivity-clock-starts-now/12949",
           "access": "free",
-          "published_at": "2026-12-17T15:27:12+00:00",
+          "published_at": "2026-12-18T14:17:00+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "Aviation International News (related reading)",
+          "url": "https://www.ainonline.com/aviation-news/business-aviation/2026-12-17/embraer-hands-over-first-praetor-500e-flexjet",
+          "access": "paywalled",
+          "kind": "supplemental reading; full text not accessed",
+          "published_at": "2026-12-17T18:53:20+00:00",
+          "used_as_evidence": false
+        }
+      ],
+      "score": 82
+    },
+    {
+      "headline": "LATAM Airlines Inducts 400th Aircraft with Delivery of Embraer E195-E2",
+      "summary": "LATAM Airlines welcomed its 400th aircraft on December 17, 2026. The South American airline reached this symbolic milestone, which puts it among the 15 largest commercial airline fleets in the world, with the delivery of a brand new E195 E2 aircraft from Brazilian aircraft maker Embraer.",
+      "why_it_matters": "Major fleet expansion milestones by dominant regional operators underscore steady multi-platform capacity growth across Airbus, Boeing, and Embraer order books.",
+      "category": "industry",
+      "companies": [
+        "Embraer",
+        "Airbus",
+        "Boeing"
+      ],
+      "topics": [
+        "Commercial Aviation",
+        "Fleet Expansion",
+        "Airlines"
+      ],
+      "sources": [
+        {
+          "publisher": "AeroTime",
+          "url": "https://www.aerotime.aero/articles/latam-receives-400th-aircraft-becomes-one-of-worlds-15-largest-airlines",
+          "access": "free",
+          "published_at": "2026-12-18T11:33:46+00:00",
           "kind": "reporting"
         }
       ],
       "score": 80
     }
   ],
-  "coverage_start": "2026-12-16T13:55:39.488006+00:00",
-  "coverage_end": "2026-12-17T16:34:15.180813+00:00",
-  "today_in_a_sentence": "Recent aerospace and defense developments feature major defense contracts and technological advancements. Raytheon secured a $1.9 billion contract to produce Patriot fire units for Germany, while Lockheed Martin and GE Aerospace advanced military propulsion testing and production. Additionally, the U.S. House passed an aviation safety bill mandating ADS-B In technology across aircraft fleets by 2031."
+  "coverage_start": "2026-12-17T10:34:15.180813+00:00",
+  "coverage_end": "2026-12-18T16:14:33.735709+00:00",
+  "today_in_a_sentence": "Major defense contracts and acquisitions recently shaped the aerospace and defense sector, including RTX subcontracting GM Defense for Tomahawk missile components and Lockheed Martin securing a $34 million prototype agreement for the Guam Defense System. Meanwhile, Cerberus Capital completed its acquisition of Airbus US Space Systems, rebranding it as Republic Space, and DZYNE Technologies landed a $500 million counter-drone contract from the Pentagon."
 }

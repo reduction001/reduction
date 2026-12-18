@@ -1,0 +1,321 @@
+{
+  "date": "2026-12-18",
+  "published_at": "2026-12-18T16:14:33.735709+00:00",
+  "stories": [
+    {
+      "headline": "RTX Subcontracts GM Defense to Build Tomahawk Cruise Missile Components",
+      "summary": "Defense contractor RTX awarded General Motors' defense unit a subcontract to build components for Tomahawk missiles. The subcontract supports a seven-year, $22.9 billion contract awarded to Raytheon by the U.S. Department of Defense in August to accelerate Tomahawk production, RTX said.",
+      "why_it_matters": "By integrating automotive mass-production capabilities into complex missile manufacturing, Raytheon seeks to relieve constrained component supply markets and accelerate production throughput for long-range strike weapons.",
+      "category": "industry",
+      "companies": [
+        "RTX",
+        "Raytheon",
+        "GM Defense",
+        "General Motors"
+      ],
+      "topics": [
+        "Missiles",
+        "Supply Chain",
+        "Procurement",
+        "Manufacturing"
+      ],
+      "sources": [
+        {
+          "publisher": "Defense News",
+          "url": "https://www.defensenews.com/industry/techwatch/2026/12/18/rtx-awards-subcontract-to-gm-for-tomahawk-missile-components/",
+          "access": "unknown",
+          "published_at": "2026-12-18T16:10:00+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "Global Banking & Finance Review",
+          "url": "https://www.globalbankingandfinance.com/rtx-awards-subcontract-gm-tomahawk-missile-components/",
+          "access": "free",
+          "published_at": "2026-12-18T14:00:57+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "StockTitan",
+          "url": "https://www.stocktitan.net/news/RTX/rtx-s-raytheon-awards-gm-defense-contract-for-tomahawk-zkfssvt3gv1y.html",
+          "access": "free",
+          "published_at": "2026-12-18T13:00:00+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "Kalkine Media (related reading)",
+          "url": "https://kalkinemedia.com/us/news/announcements/raytheon-grants-gm-defense-subcontract-for-tomahawk-missile-component-production",
+          "access": "paywalled",
+          "kind": "supplemental reading; full text not accessed",
+          "published_at": "2026-12-18T13:13:38+00:00",
+          "used_as_evidence": false
+        },
+        {
+          "publisher": "TradingView (related reading)",
+          "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47T0G3:0-rtx-s-raytheon-awards-gm-defense-contract-for-tomahawk-components/",
+          "access": "paywalled",
+          "kind": "supplemental reading; full text not accessed",
+          "published_at": "2026-12-18T13:48:14+00:00",
+          "used_as_evidence": false
+        }
+      ],
+      "score": 92
+    },
+    {
+      "headline": "Lockheed Martin Awarded $34M OTA for Guam Defense System Battle Manager Prototype",
+      "summary": "Lockheed Martin has been awarded an Other Transaction Agreement contract by the U.S. Army's Portfolio Acquisition Executive Fires, on behalf of the Guam Defense System Joint Program Office to develop the prototype Battle Manager Suite for the Guam Defense System. The initial contract value is $34M over the course of one year, with a total five year potential value of $135M.",
+      "why_it_matters": "Powered by CommandIQ, the suite establishes an open-architecture integration backbone across 22 disparate joint service weapon systems, setting a scalable benchmark for regional integrated air and missile defense architecture.",
+      "category": "industry",
+      "companies": [
+        "Lockheed Martin",
+        "Raft",
+        "Leonardo DRS"
+      ],
+      "topics": [
+        "Missiles",
+        "Cyber",
+        "Procurement"
+      ],
+      "sources": [
+        {
+          "publisher": "defensearabia.com",
+          "url": "https://defensearabia.com/en/lockheed-martin-wins-34m-contract-to-build-guam-defense-system-battle-manager-prototype/",
+          "access": "free",
+          "published_at": "2026-12-18T11:37:22+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "Asia Pacific Security Magazine",
+          "url": "https://www.asiapacificsecuritymagazine.com/lockheed-martin-awarded-contract-for-guam-defense-system-battle-management-suite-prototype/",
+          "access": "free",
+          "published_at": "2026-12-17T22:29:35+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "The Defense Post",
+          "url": "https://thedefensepost.com/2026/12/18/lockheed-guam-battle-manager/",
+          "access": "free",
+          "published_at": "2026-12-18T11:02:57+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 90
+    },
+    {
+      "headline": "Cerberus Capital Completes Acquisition of Airbus US Space Systems Business",
+      "summary": "Cerberus Capital Management announced today it has completed acquisition of Airbus US Space & Defense's Space System business. The business will operate as Republic Space, an independent, U.S.-owned mission-critical satellite platform serving national security and commercial missions, Cerberus' press release said.",
+      "why_it_matters": "Spinning off major prime divisions into dedicated domestic entities reshapes the competitive landscape for national security satellite bus procurement and resilient space architectures.",
+      "category": "industry",
+      "companies": [
+        "Cerberus Capital Management",
+        "Airbus",
+        "Northrop Grumman"
+      ],
+      "topics": [
+        "Space",
+        "M&A",
+        "Satellites",
+        "Defense Industrial Base"
+      ],
+      "sources": [
+        {
+          "publisher": "Breaking Defense",
+          "url": "https://breakingdefense.com/2026/12/cerberus-finalizes-buy-of-airbus-us-space-business/",
+          "access": "free",
+          "published_at": "2026-12-17T19:42:03+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 88
+    },
+    {
+      "headline": "Helsing Secures German-Funded Order to Supply 6,000 HX-2 Strike Drones to Ukraine",
+      "summary": "The Munich-based autonomous systems company has been awarded a German-funded contract to supply the Ukrainian military with 6,000 of its flagship HX-2 loitering munitions, with orders beginning early next year. The drone offers a 62-mile range and a top speed of 137 mph, and is designed to engage artillery, armored, and other hardened targets.",
+      "why_it_matters": "Frequent software iteration cycles and edge AI navigation allow these loitering munitions to achieve high kill rates in electronic warfare-saturated environments, offering a model for rapidly fielding tactical autonomy.",
+      "category": "industry",
+      "companies": [
+        "Helsing"
+      ],
+      "topics": [
+        "Drones",
+        "Autonomy",
+        "Procurement"
+      ],
+      "sources": [
+        {
+          "publisher": "Tectonic Defense",
+          "url": "https://www.tectonicdefense.com/helsing-secures-6000-drone-order-for-ukraine-per-report/",
+          "access": "free",
+          "published_at": "2026-12-18T15:26:02+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 87
+    },
+    {
+      "headline": "U.S. Army Awards DZYNE $500M Contract for Counter-Drone Systems",
+      "summary": "The Pentagon awarded a new contract valued at half a billion dollars amid a broader push to beef up its stable of counter-drone weapons, the Defense Department announced Thursday evening. The firm-fixed-price, indefinite-delivery/indefinite-quantity deal with DZYNE Technologies is for commercial counter unmanned aircraft systems and counter small-unmanned aircraft systems capabilities, according to the announcement.",
+      "why_it_matters": "This high-dollar IDIQ award adds rapid-response portable counter-UAS capabilities like the Dronebuster to the Pentagon's online marketplace, broadening procurement options to address domestic and overseas drone threats.",
+      "category": "industry",
+      "companies": [
+        "DZYNE Technologies"
+      ],
+      "topics": [
+        "Drones",
+        "Autonomy",
+        "Procurement"
+      ],
+      "sources": [
+        {
+          "publisher": "DefenseScoop",
+          "url": "https://defensescoop.com/2026/12/18/army-500m-contract-dzyne-counter-uas-dronebuster/",
+          "access": "free",
+          "published_at": "2026-12-18T16:07:38+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 85
+    },
+    {
+      "headline": "Aircalin Takes Delivery of Its First Airbus A350-900 Widebody",
+      "summary": "New Caledonia's international airline Aircalin has taken delivery of its first A350-900. This milestone marks a key step in the airline's fleet modernisation, introducing the first of two A350-900s ordered by the carrier.",
+      "why_it_matters": "Regional carrier fleet modernization highlights ongoing widebody demand and validates manufacturer claims around operating cost and fuel efficiency advantages for intercontinental routes.",
+      "category": "industry",
+      "companies": [
+        "Airbus"
+      ],
+      "topics": [
+        "Commercial Aviation",
+        "Aircraft Deliveries",
+        "Widebody"
+      ],
+      "sources": [
+        {
+          "publisher": "Airbus",
+          "url": "https://www.airbus.com/en/newsroom/press-releases/2026-12-aircalin-takes-delivery-of-its-first-airbus-a350-900",
+          "access": "free",
+          "published_at": "2026-12-18T15:06:24+00:00",
+          "kind": "company announcement"
+        }
+      ],
+      "score": 85
+    },
+    {
+      "headline": "Belrise Industries Acquires Spanish Aerospace Firm AE Group for †90.8M",
+      "summary": "Indian aerospace and automotive component maker Belrise Industries has made its largest acquisition to date, purchasing Spanish firm AE Group (Aercal) for 90.82 million euros to significantly expand its European manufacturing capabilities and global aerospace presence. The acquisition is expected to strengthen Belrise's manufacturing capabilities in Europe and support its international expansion, it said.",
+      "why_it_matters": "Cross-border supply chain consolidation enables component suppliers to establish a competitive hub-and-spoke manufacturing model combining European tier-1 positions with low-cost production bases.",
+      "category": "industry",
+      "companies": [
+        "Belrise Industries"
+      ],
+      "topics": [
+        "Supply Chain",
+        "M&A",
+        "Aerostructures",
+        "Manufacturing"
+      ],
+      "sources": [
+        {
+          "publisher": "Rediff.com",
+          "url": "https://www.rediff.com/business/report/belrise-industries-to-acquire-spanish-aerospace-firm-ae-group/20261218.htm",
+          "access": "free",
+          "published_at": "2026-12-18T15:14:17+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "Kotak Neo",
+          "url": "https://www.kotakneo.com/news/stocks/belrise-industries-shares-in-focus-as-uk-arm-signs-almost-rs-899-crore-spanish-aerospace-acquisition-deal/",
+          "access": "free",
+          "published_at": "2026-12-18T14:17:30+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 83
+    },
+    {
+      "headline": "Northrop Grumman Selected for U.S. Navy SEWIP Electronic Warfare Contract",
+      "summary": "The U.S. Navy selected Northrop Grumman to support the SEWIP Family of Systems under a new contract vehicle providing additional advanced electronic warfare capabilities to the U.S. Navy. The advanced electronic attack capabilities provided via SEWIP Block 3 are critical to the modernization of the U.S. Navy's destroyer and aircraft carrier fleets.",
+      "why_it_matters": "This contract vehicle secures serial delivery of SEWIP Block 3 and expands scaled onboard electronic attack developments for surface ships operating in contested maritime waters.",
+      "category": "industry",
+      "companies": [
+        "Northrop Grumman"
+      ],
+      "topics": [
+        "Naval",
+        "Cyber",
+        "Procurement"
+      ],
+      "sources": [
+        {
+          "publisher": "Northrop Grumman",
+          "url": "https://news.northropgrumman.com/electronic-warfare/northrop-grumman-advances-the-us-navys-electronic-warfare-edge",
+          "access": "free",
+          "published_at": "2026-12-18T13:36:54+00:00",
+          "kind": "company announcement"
+        }
+      ],
+      "score": 82
+    },
+    {
+      "headline": "Embraer Delivers First Upgraded Praetor 500E Business Jet to Launch Customer Flexjet",
+      "summary": "Embraer announced Dec. 17 that it delivered the first Praetor 500E to Flexjet, the fleet launch customer for the aircraft. The Praetor 500E introduces redesigned seating, an updated cabin management system and improved passenger amenities.",
+      "why_it_matters": "Exclusive cabin feature introductions provide fractional fleet operators with critical competitive differentiation in intensely contested midsize business aviation segments.",
+      "category": "industry",
+      "companies": [
+        "Embraer",
+        "Collins Aerospace"
+      ],
+      "topics": [
+        "Business Aviation",
+        "Aircraft Deliveries",
+        "Avionics"
+      ],
+      "sources": [
+        {
+          "publisher": "GlobalAir.com",
+          "url": "https://www.globalair.com/articles/flexjet-takes-the-first-praetor-500e-the-exclusivity-clock-starts-now/12949",
+          "access": "free",
+          "published_at": "2026-12-18T14:17:00+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "Aviation International News (related reading)",
+          "url": "https://www.ainonline.com/aviation-news/business-aviation/2026-12-17/embraer-hands-over-first-praetor-500e-flexjet",
+          "access": "paywalled",
+          "kind": "supplemental reading; full text not accessed",
+          "published_at": "2026-12-17T18:53:20+00:00",
+          "used_as_evidence": false
+        }
+      ],
+      "score": 82
+    },
+    {
+      "headline": "LATAM Airlines Inducts 400th Aircraft with Delivery of Embraer E195-E2",
+      "summary": "LATAM Airlines welcomed its 400th aircraft on December 17, 2026. The South American airline reached this symbolic milestone, which puts it among the 15 largest commercial airline fleets in the world, with the delivery of a brand new E195 E2 aircraft from Brazilian aircraft maker Embraer.",
+      "why_it_matters": "Major fleet expansion milestones by dominant regional operators underscore steady multi-platform capacity growth across Airbus, Boeing, and Embraer order books.",
+      "category": "industry",
+      "companies": [
+        "Embraer",
+        "Airbus",
+        "Boeing"
+      ],
+      "topics": [
+        "Commercial Aviation",
+        "Fleet Expansion",
+        "Airlines"
+      ],
+      "sources": [
+        {
+          "publisher": "AeroTime",
+          "url": "https://www.aerotime.aero/articles/latam-receives-400th-aircraft-becomes-one-of-worlds-15-largest-airlines",
+          "access": "free",
+          "published_at": "2026-12-18T11:33:46+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 80
+    }
+  ],
+  "coverage_start": "2026-12-17T10:34:15.180813+00:00",
+  "coverage_end": "2026-12-18T16:14:33.735709+00:00",
+  "today_in_a_sentence": "Major defense contracts and acquisitions recently shaped the aerospace and defense sector, including RTX subcontracting GM Defense for Tomahawk missile components and Lockheed Martin securing a $34 million prototype agreement for the Guam Defense System. Meanwhile, Cerberus Capital completed its acquisition of Airbus US Space Systems, rebranding it as Republic Space, and DZYNE Technologies landed a $500 million counter-drone contract from the Pentagon."
+}
