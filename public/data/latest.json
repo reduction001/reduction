@@ -1,321 +1,246 @@
 {
-  "date": "2026-12-18",
-  "published_at": "2026-12-18T16:14:33.735709+00:00",
+  "date": "2026-12-21",
+  "published_at": "2026-12-21T19:49:18.004129+00:00",
   "stories": [
     {
-      "headline": "RTX Subcontracts GM Defense to Build Tomahawk Cruise Missile Components",
-      "summary": "Defense contractor RTX awarded General Motors' defense unit a subcontract to build components for Tomahawk missiles. The subcontract supports a seven-year, $22.9 billion contract awarded to Raytheon by the U.S. Department of Defense in August to accelerate Tomahawk production, RTX said.",
-      "why_it_matters": "By integrating automotive mass-production capabilities into complex missile manufacturing, Raytheon seeks to relieve constrained component supply markets and accelerate production throughput for long-range strike weapons.",
+      "headline": "U.S. Navy MQ-25A Stingray Completes 875-Mile Maiden Ferry Flight to Pax River",
+      "summary": "Boeing's MQ-25A Stingray carrier-based unmanned tanker flew 875 miles nonstop from Mascoutah, Illinois, to Naval Air Station Patuxent River, Maryland, in 3 hours and 10 minutes. The maiden ferry flight operated in tandem with the MD-5 ground control system ahead of planned carrier at-sea risk reduction trials in spring 2027.",
+      "why_it_matters": "Reduction analysis: Transitioning the unmanned tanker to its primary naval test site marks tangible progress toward freeing strike fighters from aerial tanking missions and reshaping future carrier air wing architecture.",
       "category": "industry",
       "companies": [
-        "RTX",
-        "Raytheon",
-        "GM Defense",
-        "General Motors"
+        "Boeing"
       ],
       "topics": [
-        "Missiles",
-        "Supply Chain",
-        "Procurement",
-        "Manufacturing"
+        "Carrier Aviation",
+        "Unmanned Systems",
+        "Aerial Refueling"
       ],
       "sources": [
         {
           "publisher": "Defense News",
-          "url": "https://www.defensenews.com/industry/techwatch/2026/12/18/rtx-awards-subcontract-to-gm-for-tomahawk-missile-components/",
+          "url": "https://www.defensenews.com/industry/techwatch/2026/12/21/us-navys-mq-25a-stingray-flies-nearly-900-miles-nonstop-for-first-ferry-flight/",
           "access": "unknown",
-          "published_at": "2026-12-18T16:10:00+00:00",
-          "kind": "reporting"
-        },
-        {
-          "publisher": "Global Banking & Finance Review",
-          "url": "https://www.globalbankingandfinance.com/rtx-awards-subcontract-gm-tomahawk-missile-components/",
-          "access": "free",
-          "published_at": "2026-12-18T14:00:57+00:00",
-          "kind": "reporting"
-        },
-        {
-          "publisher": "StockTitan",
-          "url": "https://www.stocktitan.net/news/RTX/rtx-s-raytheon-awards-gm-defense-contract-for-tomahawk-zkfssvt3gv1y.html",
-          "access": "free",
-          "published_at": "2026-12-18T13:00:00+00:00",
-          "kind": "reporting"
-        },
-        {
-          "publisher": "Kalkine Media (related reading)",
-          "url": "https://kalkinemedia.com/us/news/announcements/raytheon-grants-gm-defense-subcontract-for-tomahawk-missile-component-production",
-          "access": "paywalled",
-          "kind": "supplemental reading; full text not accessed",
-          "published_at": "2026-12-18T13:13:38+00:00",
-          "used_as_evidence": false
-        },
-        {
-          "publisher": "TradingView (related reading)",
-          "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47T0G3:0-rtx-s-raytheon-awards-gm-defense-contract-for-tomahawk-components/",
-          "access": "paywalled",
-          "kind": "supplemental reading; full text not accessed",
-          "published_at": "2026-12-18T13:48:14+00:00",
-          "used_as_evidence": false
-        }
-      ],
-      "score": 92
-    },
-    {
-      "headline": "Lockheed Martin Awarded $34M OTA for Guam Defense System Battle Manager Prototype",
-      "summary": "Lockheed Martin has been awarded an Other Transaction Agreement contract by the U.S. Army's Portfolio Acquisition Executive Fires, on behalf of the Guam Defense System Joint Program Office to develop the prototype Battle Manager Suite for the Guam Defense System. The initial contract value is $34M over the course of one year, with a total five year potential value of $135M.",
-      "why_it_matters": "Powered by CommandIQ, the suite establishes an open-architecture integration backbone across 22 disparate joint service weapon systems, setting a scalable benchmark for regional integrated air and missile defense architecture.",
-      "category": "industry",
-      "companies": [
-        "Lockheed Martin",
-        "Raft",
-        "Leonardo DRS"
-      ],
-      "topics": [
-        "Missiles",
-        "Cyber",
-        "Procurement"
-      ],
-      "sources": [
-        {
-          "publisher": "defensearabia.com",
-          "url": "https://defensearabia.com/en/lockheed-martin-wins-34m-contract-to-build-guam-defense-system-battle-manager-prototype/",
-          "access": "free",
-          "published_at": "2026-12-18T11:37:22+00:00",
-          "kind": "reporting"
-        },
-        {
-          "publisher": "Asia Pacific Security Magazine",
-          "url": "https://www.asiapacificsecuritymagazine.com/lockheed-martin-awarded-contract-for-guam-defense-system-battle-management-suite-prototype/",
-          "access": "free",
-          "published_at": "2026-12-17T22:29:35+00:00",
-          "kind": "reporting"
-        },
-        {
-          "publisher": "The Defense Post",
-          "url": "https://thedefensepost.com/2026/12/18/lockheed-guam-battle-manager/",
-          "access": "free",
-          "published_at": "2026-12-18T11:02:57+00:00",
+          "published_at": "2026-12-21T18:02:39+00:00",
           "kind": "reporting"
         }
       ],
-      "score": 90
+      "score": 86
     },
     {
-      "headline": "Cerberus Capital Completes Acquisition of Airbus US Space Systems Business",
-      "summary": "Cerberus Capital Management announced today it has completed acquisition of Airbus US Space & Defense's Space System business. The business will operate as Republic Space, an independent, U.S.-owned mission-critical satellite platform serving national security and commercial missions, Cerberus' press release said.",
-      "why_it_matters": "Spinning off major prime divisions into dedicated domestic entities reshapes the competitive landscape for national security satellite bus procurement and resilient space architectures.",
+      "headline": "IndiGo Board Approves Definitive Contracts for 1,000+ CFM LEAP-1A Engines and MRO Facility",
+      "summary": "The board of InterGlobe Aviation approved the execution of agreements with CFM International covering engine purchases, maintenance services, and the establishment of a dedicated MRO facility. The move advances the preliminary memorandum of understanding signed at Farnborough for over 1,000 LEAP-1A engines.",
+      "why_it_matters": "Reduction analysis: Securing domestic MRO infrastructure alongside a massive powerplant commitment demonstrates how emerging mega-carriers use procurement scale to capture regional aftermarket capability.",
       "category": "industry",
       "companies": [
-        "Cerberus Capital Management",
-        "Airbus",
-        "Northrop Grumman"
+        "IndiGo",
+        "CFM International",
+        "GE Aerospace",
+        "Safran"
       ],
       "topics": [
-        "Space",
-        "M&A",
-        "Satellites",
-        "Defense Industrial Base"
-      ],
-      "sources": [
-        {
-          "publisher": "Breaking Defense",
-          "url": "https://breakingdefense.com/2026/12/cerberus-finalizes-buy-of-airbus-us-space-business/",
-          "access": "free",
-          "published_at": "2026-12-17T19:42:03+00:00",
-          "kind": "reporting"
-        }
-      ],
-      "score": 88
-    },
-    {
-      "headline": "Helsing Secures German-Funded Order to Supply 6,000 HX-2 Strike Drones to Ukraine",
-      "summary": "The Munich-based autonomous systems company has been awarded a German-funded contract to supply the Ukrainian military with 6,000 of its flagship HX-2 loitering munitions, with orders beginning early next year. The drone offers a 62-mile range and a top speed of 137 mph, and is designed to engage artillery, armored, and other hardened targets.",
-      "why_it_matters": "Frequent software iteration cycles and edge AI navigation allow these loitering munitions to achieve high kill rates in electronic warfare-saturated environments, offering a model for rapidly fielding tactical autonomy.",
-      "category": "industry",
-      "companies": [
-        "Helsing"
-      ],
-      "topics": [
-        "Drones",
-        "Autonomy",
-        "Procurement"
-      ],
-      "sources": [
-        {
-          "publisher": "Tectonic Defense",
-          "url": "https://www.tectonicdefense.com/helsing-secures-6000-drone-order-for-ukraine-per-report/",
-          "access": "free",
-          "published_at": "2026-12-18T15:26:02+00:00",
-          "kind": "reporting"
-        }
-      ],
-      "score": 87
-    },
-    {
-      "headline": "U.S. Army Awards DZYNE $500M Contract for Counter-Drone Systems",
-      "summary": "The Pentagon awarded a new contract valued at half a billion dollars amid a broader push to beef up its stable of counter-drone weapons, the Defense Department announced Thursday evening. The firm-fixed-price, indefinite-delivery/indefinite-quantity deal with DZYNE Technologies is for commercial counter unmanned aircraft systems and counter small-unmanned aircraft systems capabilities, according to the announcement.",
-      "why_it_matters": "This high-dollar IDIQ award adds rapid-response portable counter-UAS capabilities like the Dronebuster to the Pentagon's online marketplace, broadening procurement options to address domestic and overseas drone threats.",
-      "category": "industry",
-      "companies": [
-        "DZYNE Technologies"
-      ],
-      "topics": [
-        "Drones",
-        "Autonomy",
-        "Procurement"
-      ],
-      "sources": [
-        {
-          "publisher": "DefenseScoop",
-          "url": "https://defensescoop.com/2026/12/18/army-500m-contract-dzyne-counter-uas-dronebuster/",
-          "access": "free",
-          "published_at": "2026-12-18T16:07:38+00:00",
-          "kind": "reporting"
-        }
-      ],
-      "score": 85
-    },
-    {
-      "headline": "Aircalin Takes Delivery of Its First Airbus A350-900 Widebody",
-      "summary": "New Caledonia's international airline Aircalin has taken delivery of its first A350-900. This milestone marks a key step in the airline's fleet modernisation, introducing the first of two A350-900s ordered by the carrier.",
-      "why_it_matters": "Regional carrier fleet modernization highlights ongoing widebody demand and validates manufacturer claims around operating cost and fuel efficiency advantages for intercontinental routes.",
-      "category": "industry",
-      "companies": [
-        "Airbus"
-      ],
-      "topics": [
-        "Commercial Aviation",
-        "Aircraft Deliveries",
-        "Widebody"
-      ],
-      "sources": [
-        {
-          "publisher": "Airbus",
-          "url": "https://www.airbus.com/en/newsroom/press-releases/2026-12-aircalin-takes-delivery-of-its-first-airbus-a350-900",
-          "access": "free",
-          "published_at": "2026-12-18T15:06:24+00:00",
-          "kind": "company announcement"
-        }
-      ],
-      "score": 85
-    },
-    {
-      "headline": "Belrise Industries Acquires Spanish Aerospace Firm AE Group for †90.8M",
-      "summary": "Indian aerospace and automotive component maker Belrise Industries has made its largest acquisition to date, purchasing Spanish firm AE Group (Aercal) for 90.82 million euros to significantly expand its European manufacturing capabilities and global aerospace presence. The acquisition is expected to strengthen Belrise's manufacturing capabilities in Europe and support its international expansion, it said.",
-      "why_it_matters": "Cross-border supply chain consolidation enables component suppliers to establish a competitive hub-and-spoke manufacturing model combining European tier-1 positions with low-cost production bases.",
-      "category": "industry",
-      "companies": [
-        "Belrise Industries"
-      ],
-      "topics": [
-        "Supply Chain",
-        "M&A",
-        "Aerostructures",
-        "Manufacturing"
-      ],
-      "sources": [
-        {
-          "publisher": "Rediff.com",
-          "url": "https://www.rediff.com/business/report/belrise-industries-to-acquire-spanish-aerospace-firm-ae-group/20261218.htm",
-          "access": "free",
-          "published_at": "2026-12-18T15:14:17+00:00",
-          "kind": "reporting"
-        },
-        {
-          "publisher": "Kotak Neo",
-          "url": "https://www.kotakneo.com/news/stocks/belrise-industries-shares-in-focus-as-uk-arm-signs-almost-rs-899-crore-spanish-aerospace-acquisition-deal/",
-          "access": "free",
-          "published_at": "2026-12-18T14:17:30+00:00",
-          "kind": "reporting"
-        }
-      ],
-      "score": 83
-    },
-    {
-      "headline": "Northrop Grumman Selected for U.S. Navy SEWIP Electronic Warfare Contract",
-      "summary": "The U.S. Navy selected Northrop Grumman to support the SEWIP Family of Systems under a new contract vehicle providing additional advanced electronic warfare capabilities to the U.S. Navy. The advanced electronic attack capabilities provided via SEWIP Block 3 are critical to the modernization of the U.S. Navy's destroyer and aircraft carrier fleets.",
-      "why_it_matters": "This contract vehicle secures serial delivery of SEWIP Block 3 and expands scaled onboard electronic attack developments for surface ships operating in contested maritime waters.",
-      "category": "industry",
-      "companies": [
-        "Northrop Grumman"
-      ],
-      "topics": [
-        "Naval",
-        "Cyber",
-        "Procurement"
-      ],
-      "sources": [
-        {
-          "publisher": "Northrop Grumman",
-          "url": "https://news.northropgrumman.com/electronic-warfare/northrop-grumman-advances-the-us-navys-electronic-warfare-edge",
-          "access": "free",
-          "published_at": "2026-12-18T13:36:54+00:00",
-          "kind": "company announcement"
-        }
-      ],
-      "score": 82
-    },
-    {
-      "headline": "Embraer Delivers First Upgraded Praetor 500E Business Jet to Launch Customer Flexjet",
-      "summary": "Embraer announced Dec. 17 that it delivered the first Praetor 500E to Flexjet, the fleet launch customer for the aircraft. The Praetor 500E introduces redesigned seating, an updated cabin management system and improved passenger amenities.",
-      "why_it_matters": "Exclusive cabin feature introductions provide fractional fleet operators with critical competitive differentiation in intensely contested midsize business aviation segments.",
-      "category": "industry",
-      "companies": [
-        "Embraer",
-        "Collins Aerospace"
-      ],
-      "topics": [
-        "Business Aviation",
-        "Aircraft Deliveries",
-        "Avionics"
-      ],
-      "sources": [
-        {
-          "publisher": "GlobalAir.com",
-          "url": "https://www.globalair.com/articles/flexjet-takes-the-first-praetor-500e-the-exclusivity-clock-starts-now/12949",
-          "access": "free",
-          "published_at": "2026-12-18T14:17:00+00:00",
-          "kind": "reporting"
-        },
-        {
-          "publisher": "Aviation International News (related reading)",
-          "url": "https://www.ainonline.com/aviation-news/business-aviation/2026-12-17/embraer-hands-over-first-praetor-500e-flexjet",
-          "access": "paywalled",
-          "kind": "supplemental reading; full text not accessed",
-          "published_at": "2026-12-17T18:53:20+00:00",
-          "used_as_evidence": false
-        }
-      ],
-      "score": 82
-    },
-    {
-      "headline": "LATAM Airlines Inducts 400th Aircraft with Delivery of Embraer E195-E2",
-      "summary": "LATAM Airlines welcomed its 400th aircraft on December 17, 2026. The South American airline reached this symbolic milestone, which puts it among the 15 largest commercial airline fleets in the world, with the delivery of a brand new E195 E2 aircraft from Brazilian aircraft maker Embraer.",
-      "why_it_matters": "Major fleet expansion milestones by dominant regional operators underscore steady multi-platform capacity growth across Airbus, Boeing, and Embraer order books.",
-      "category": "industry",
-      "companies": [
-        "Embraer",
-        "Airbus",
-        "Boeing"
-      ],
-      "topics": [
-        "Commercial Aviation",
-        "Fleet Expansion",
-        "Airlines"
+        "Commercial Engines",
+        "Aftermarket & MRO",
+        "Airline Fleet Strategy"
       ],
       "sources": [
         {
           "publisher": "AeroTime",
-          "url": "https://www.aerotime.aero/articles/latam-receives-400th-aircraft-becomes-one-of-worlds-15-largest-airlines",
+          "url": "https://www.aerotime.aero/articles/indigo-board-approves-cfm-agreements-linked-to-1000-leap-1a-engine-mou",
           "access": "free",
-          "published_at": "2026-12-18T11:33:46+00:00",
+          "published_at": "2026-12-20T12:39:47+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 85
+    },
+    {
+      "headline": "Rocket Lab Executes Inaugural Suborbital Flight Under $266M Space Force Missile Defense Contract",
+      "summary": "Rocket Lab carried out the opening flight of a $266 million suborbital launch contract for the U.S. Space Force from Launch Complex 2 at Wallops Island, Virginia. The mission met all flight objectives and advanced from contract award to execution in fewer than six months.",
+      "why_it_matters": "Reduction analysis: Rapid execution of high-cadence suborbital launches establishes commercial launch vehicles as agile testbeds for contested missile defense capabilities, creating pressure on legacy sounding-rocket providers.",
+      "category": "industry",
+      "companies": [
+        "Rocket Lab"
+      ],
+      "topics": [
+        "Missile Defense",
+        "Space Launch",
+        "Military Testing"
+      ],
+      "sources": [
+        {
+          "publisher": "Airforce Technology",
+          "url": "https://www.airforce-technology.com/news/rocket-lab-launch-us-space-force-deal/",
+          "access": "free",
+          "published_at": "2026-12-21T15:22:56+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "aviationtoday.in",
+          "url": "https://aviationtoday.in/space/rocket-lab-successfully-launches-first-mission-of-266-million-us-space-force-contract/",
+          "access": "free",
+          "published_at": "2026-12-21T11:32:40+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 84
+    },
+    {
+      "headline": "Fincantieri Marine Group Wins $1.2B Navy Contract to Build Four Landing Ships",
+      "summary": "Fincantieri Marine Group has been chosen as lead shipyard for the U.S. Navy's Landing Ship Medium program, signing an initial $1.2 billion contract to build four McClung-class vessels. The contract incorporates options for three additional ships that could expand total deal value past $2 billion, with construction slated to start in spring 2027 across Wisconsin yards.",
+      "why_it_matters": "The prime award solidifies Fincantieri's critical footprint in the American naval industrial base as the Navy accelerates distributed amphibious warfare capabilities for contested littoral operations.",
+      "category": "industry",
+      "companies": [
+        "Fincantieri",
+        "Fincantieri Marine Group",
+        "TOTE Services"
+      ],
+      "topics": [
+        "Naval Procurement",
+        "Amphibious Warfare",
+        "Shipbuilding",
+        "Defense Contracts"
+      ],
+      "sources": [
+        {
+          "publisher": "Naval News",
+          "url": "https://www.navalnews.com/naval-news/2026/12/fincantieri-us-navy-mcclung-class-landing-ships/",
+          "access": "free",
+          "published_at": "2026-12-18T17:13:32+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 84
+    },
+    {
+      "headline": "Lockheed Martin Unveils Singapore's First F-35B Fighter Ahead of Pilot Training",
+      "summary": "Lockheed Martin rolled out the Republic of Singapore Air Force's first F-35B short takeoff and vertical landing stealth aircraft during a ceremony at Fort Worth, Texas. The fighter is scheduled to head to Ebbing Air National Guard Base in Fort Smith, Arkansas, where U.S. Air Force instructors will train Singapore's initial pilot cohort.",
+      "why_it_matters": "Reduction analysis: Delivery of the STOVL variant to Singapore underscores expanding allied fifth-generation fighter integration in the Indo-Pacific while locking in decades of regional sustainment demand.",
+      "category": "industry",
+      "companies": [
+        "Lockheed Martin"
+      ],
+      "topics": [
+        "Combat Aircraft",
+        "F-35",
+        "Allied Procurement"
+      ],
+      "sources": [
+        {
+          "publisher": "The National Interest",
+          "url": "https://nationalinterest.org/blog/buzz/lockheed-martin-finished-singapores-first-f-35-fighter-jet-ps-122126",
+          "access": "free",
+          "published_at": "2026-12-21T17:40:41+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "AeroTime",
+          "url": "https://www.aerotime.aero/articles/first-f-35b-fighter-singapore-air-force-fifth-gen-fleet-lockheed-martin",
+          "access": "free",
+          "published_at": "2026-12-21T11:59:32+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "Aviation Week (related reading)",
+          "url": "https://aviationweek.com/defense/aircraft-propulsion/lockheed-martin-rolls-out-singapores-first-f-35b",
+          "access": "paywalled",
+          "kind": "supplemental reading; full text not accessed",
+          "published_at": "2026-12-19T02:03:20+00:00",
+          "used_as_evidence": false
+        }
+      ],
+      "score": 82
+    },
+    {
+      "headline": "Vietjet Takes Delivery of First Airbus A330neo Following Lessor Settlement",
+      "summary": "Vietjet received its first Rolls-Royce Trent 7000-powered Airbus A330-900 in Toulouse as part of an active order for 40 of the widebody aircraft. The delivery took place alongside four A321neos after the carrier began payments on a lessor legal settlement valued at under $200 million.",
+      "why_it_matters": "Reduction analysis: Resolving European court-ordered asset encumbrances clears the delivery runway for Vietjet to scale high-density widebody operations into Europe and international long-haul markets.",
+      "category": "industry",
+      "companies": [
+        "Vietjet",
+        "Airbus",
+        "Rolls-Royce"
+      ],
+      "topics": [
+        "Commercial Widebodies",
+        "Aircraft Deliveries",
+        "Aviation Litigation"
+      ],
+      "sources": [
+        {
+          "publisher": "Airline Ratings",
+          "url": "https://www.airlineratings.com/articles/vietjets-first-a330neo-and-14-aircraft-in-14-days",
+          "access": "free",
+          "published_at": "2026-12-21T12:37:03+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "Aviacionline",
+          "url": "https://www.aviacionline.com/english/commercial-aviation/asia-pacific/vietjet-takes-delivery-of-its-first-airbus-a330neo-and-prepares-to-fly-to-europe_a6b29102caac3bf613572e6a8",
+          "access": "free",
+          "published_at": "2026-12-21T11:39:38+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "Air Data News",
+          "url": "https://www.airdatanews.com/vietjet-to-receive-14-new-aircraft-in-14-days-after-reported-settlement-with-lessor/",
+          "access": "free",
+          "published_at": "2026-12-20T10:11:47+00:00",
           "kind": "reporting"
         }
       ],
       "score": 80
+    },
+    {
+      "headline": "Hanwha Aerospace Secures $646M DAPA Award for Third Cheonho Air Defense Gun Batch",
+      "summary": "South Korea's Defense Acquisition Program Administration awarded Hanwha Aerospace an 861.2 billion won contract for the third production run of the Cheonho 30mm wheeled anti-aircraft gun. The contract extends through December 2032 to deliver systems equipped with electro-optical tracking suites to counter low-altitude drone threats.",
+      "why_it_matters": "Reduction analysis: Long-term serial procurement of mobile wheeled anti-aircraft artillery reflects how militaries are integrating dedicated short-range kinetic interceptors into layered counter-UAS doctrines.",
+      "category": "industry",
+      "companies": [
+        "Hanwha Aerospace",
+        "DAPA"
+      ],
+      "topics": [
+        "Air Defense",
+        "Counter-UAS",
+        "Artillery Systems"
+      ],
+      "sources": [
+        {
+          "publisher": "BigGo Finance",
+          "url": "https://finance.biggo.com/news/84349b44-fe6d-48f7-b9aa-d05cbc416126",
+          "access": "free",
+          "published_at": "2026-12-21T06:35:00+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 79
+    },
+    {
+      "headline": "U.S. Air Force Awards GE Aerospace $44.8M Ceiling to Bolster F-15EX F110 Engine Supply Chain",
+      "summary": "The U.S. Air Force awarded GE Aerospace a sole-source, undefinitized contract ceiling of $44.8 million targeting production yield and supply-chain resilience for F110 engines. Work performed under the agreement will run through December 2028 in Cincinnati, Ohio, to eliminate manufacturing bottlenecks and expand line capacity.",
+      "why_it_matters": "Reduction analysis: Direct service investments in engine production line reliability demonstrate that sub-tier supplier resilience remains a binding constraint on fighter delivery schedules.",
+      "category": "industry",
+      "companies": [
+        "GE Aerospace"
+      ],
+      "topics": [
+        "Military Propulsion",
+        "Supply Chain",
+        "F-15EX"
+      ],
+      "sources": [
+        {
+          "publisher": "AD HOC NEWS",
+          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/ge-aerospace-stock-gets-air-force-f-15ex-engine-contract/70692769",
+          "access": "free",
+          "published_at": "2026-12-21T12:33:48+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 75
     }
   ],
-  "coverage_start": "2026-12-17T10:34:15.180813+00:00",
-  "coverage_end": "2026-12-18T16:14:33.735709+00:00",
-  "today_in_a_sentence": "Major defense contracts and acquisitions recently shaped the aerospace and defense sector, including RTX subcontracting GM Defense for Tomahawk missile components and Lockheed Martin securing a $34 million prototype agreement for the Guam Defense System. Meanwhile, Cerberus Capital completed its acquisition of Airbus US Space Systems, rebranding it as Republic Space, and DZYNE Technologies landed a $500 million counter-drone contract from the Pentagon."
+  "coverage_start": "2026-12-18T10:14:33.735709+00:00",
+  "coverage_end": "2026-12-21T19:49:18.004129+00:00",
+  "today_in_a_sentence": "Major aerospace and defense developments include the U.S. Navy MQ-25A Stingray completing an 875-mile maiden ferry flight and Fincantieri Marine Group winning a $1.2 billion contract to build four landing ships. Meanwhile, Rocket Lab executed its inaugural suborbital flight under a Space Force contract, and IndiGo approved definitive contracts for over 1,000 CFM LEAP-1A engines."
 }
