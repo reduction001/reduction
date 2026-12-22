@@ -1,0 +1,316 @@
+{
+  "date": "2026-12-22",
+  "published_at": "2026-12-22T17:33:05.695518+00:00",
+  "stories": [
+    {
+      "headline": "Raytheon Awarded $692M FMS Contract Modification for NASAMS Fire Units for Egypt",
+      "summary": "The U.S. Army awarded Raytheon a $692.4 million contract modification on December 21, 2026, to produce four NASAMS fire units for Egypt. Work on the contract will take place in Tewksbury, Massachusetts, with completion expected by January 31, 2031.",
+      "why_it_matters": "The award marks the first funded equipment procurement under Egypt's $4.67 billion air defense authorization, reopening long-standing American AMRAAM missile export markets.",
+      "category": "industry",
+      "companies": [
+        "Raytheon",
+        "RTX"
+      ],
+      "topics": [
+        "contracts",
+        "air defense",
+        "missiles",
+        "foreign military sales"
+      ],
+      "sources": [
+        {
+          "publisher": "Army Recognition",
+          "url": "https://www.armyrecognition.com/news/army-news/2026/raytheon-wins-692-million-us-contract-to-supply-four-nasams-air-defense-systems-to-egypt",
+          "access": "free",
+          "published_at": "2026-12-22T09:58:19+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 88
+    },
+    {
+      "headline": "Safran Signs $570 Million Deal to Acquire Triumph Geared Solutions",
+      "summary": "Safran signed a definitive agreement on December 22, 2026, to acquire Triumph Geared Solutions for $570 million. The company supplies integrated gearboxes and gearing components used in LEAP engines, helicopter engines, and combat aircraft.",
+      "why_it_matters": "The acquisition expands Safran's U.S. manufacturing footprint while securing key gearbox assembly capabilities to support the LEAP engine production ramp-up.",
+      "category": "industry",
+      "companies": [
+        "Safran",
+        "Triumph Group"
+      ],
+      "topics": [
+        "M&A",
+        "supply chain",
+        "propulsion",
+        "MRO"
+      ],
+      "sources": [
+        {
+          "publisher": "AeroTime",
+          "url": "https://www.aerotime.aero/articles/safran-buy-triumph-geared-solutions",
+          "access": "free",
+          "published_at": "2026-12-22T12:20:02+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "Aviation Week (related reading)",
+          "url": "https://aviationweek.com/aerospace/manufacturing-supply-chain/safran-buy-triumph-group-engine-component-operation",
+          "access": "paywalled",
+          "kind": "supplemental reading; full text not accessed",
+          "published_at": "2026-12-22T11:35:43+00:00",
+          "used_as_evidence": false
+        }
+      ],
+      "score": 85
+    },
+    {
+      "headline": "U.S. Air Force Proposes Expanding F-15EX Procurement Target to 268 Aircraft",
+      "summary": "The U.S. Air Force plans to increase its procurement target for Boeing F-15EX Eagle II fighter jets from 129 to 268 aircraft. The proposed fleet expansion is included in the service's budget request for fiscal year 2027.",
+      "why_it_matters": "Expanding the F-15EX target signals a strategic procurement shift toward lower-operating-cost tactical fighters to maintain force structure alongside existing F-35 delivery timelines.",
+      "category": "industry",
+      "companies": [
+        "Boeing",
+        "Lockheed Martin"
+      ],
+      "topics": [
+        "aviation",
+        "procurement"
+      ],
+      "sources": [
+        {
+          "publisher": "Мілітарний",
+          "url": "https://militarnyi.com/en/news/268-f-15ex-fighters-to-defend-the-usa-pentagon-dramatically-increases-procurement-plans/",
+          "access": "free",
+          "published_at": "2026-12-21T20:56:44+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 85
+    },
+    {
+      "headline": "Shield AI Achieves Initial Vertical Engine Runs on X-BAT Autonomous Fighter Prototype",
+      "summary": "Shield AI completed initial vertical engine runs on its X-BAT autonomous fighter drone using a GE Aerospace F110 turbofan. The test was conducted at the company's flight test facility in Newton, Kansas.",
+      "why_it_matters": "The milestone advances runway-independent autonomous combat aircraft concepts aligned with distributed operational doctrines in contested environments.",
+      "category": "industry",
+      "companies": [
+        "Shield AI",
+        "GE Aerospace"
+      ],
+      "topics": [
+        "drones",
+        "autonomy",
+        "propulsion",
+        "flight testing"
+      ],
+      "sources": [
+        {
+          "publisher": "Army Recognition",
+          "url": "https://www.armyrecognition.com/news/aerospace-news/2026/shield-ai-completes-x-bat-autonomous-fighters-first-vertical-engine-runs-ahead-of-2027-flight-tests",
+          "access": "free",
+          "published_at": "2026-12-22T13:58:31+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 83
+    },
+    {
+      "headline": "NASA Awards $160M Lunar Payload Task Order to Voyager Technologies and Funds Surface-Mating Studies",
+      "summary": "NASA awarded Voyager Technologies a CLPS task order valued at approximately $160 million to integrate, test, and deliver Northrop Grumman's LID-1 payload to the lunar South Pole by 2029. NASA also awarded approximately $13.5 million to Astrolab, Max Space, and Vast for concept development of surface mating systems technologies.",
+      "why_it_matters": "The awards advance commercial payload delivery services and establish key technological groundwork for future integrated lunar surface outposts.",
+      "category": "industry",
+      "companies": [
+        "Voyager Technologies",
+        "Northrop Grumman",
+        "Astrolab",
+        "Max Space",
+        "Vast"
+      ],
+      "topics": [
+        "space",
+        "procurement"
+      ],
+      "sources": [
+        {
+          "publisher": "BigGo Finance",
+          "url": "https://finance.biggo.com/news/55a2d97e-83ce-48e7-bf03-73a5d5f6937c",
+          "access": "free",
+          "published_at": "2026-12-22T13:25:00+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "London Daily News",
+          "url": "https://www.londondaily.news/nasa-awards-lunar-delivery-contract-and-studies-for-future-moon-base-connections/",
+          "access": "free",
+          "published_at": "2026-12-22T10:28:42+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "Financial Times",
+          "url": "https://markets.ft.com/data/announce/detail?dockey=600-202612211755BIZWIRE_USPRX____20261221_BW618307-1",
+          "access": "free",
+          "published_at": "2026-12-21T22:55:00+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "NASA",
+          "url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
+          "access": "unknown",
+          "published_at": "2026-12-21T22:06:50+00:00",
+          "kind": "government announcement"
+        }
+      ],
+      "score": 83
+    },
+    {
+      "headline": "Kraken Technology Group Opens First U.S. Manufacturing Site in Florida for Autonomous Vessels",
+      "summary": "Autonomous maritime defense company Kraken Technology Group has opened its first U.S. manufacturing facility in Flagler Beach, Florida. The 246,000-square-foot facility will be used to build uncrewed surface vessels for U.S. defense and commercial customers.",
+      "why_it_matters": "Kraken's expansion establishes direct domestic manufacturing capabilities to meet growing U.S. defense demand for autonomous maritime surface platforms.",
+      "category": "industry",
+      "companies": [
+        "Kraken Technology Group"
+      ],
+      "topics": [
+        "autonomy",
+        "drones",
+        "naval",
+        "manufacturing"
+      ],
+      "sources": [
+        {
+          "publisher": "Florida’s Voice",
+          "url": "https://flvoicenews.com/maritime-defense-firm-kraken-opens-first-u-s-manufacturing-facility-in-flagler-beach-bringing-200-plus-jobs/",
+          "access": "free",
+          "published_at": "2026-12-22T16:23:00+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 82
+    },
+    {
+      "headline": "Switzerland Orders Eight Rheinmetall Skyranger Air-Defense Fire Units",
+      "summary": "Switzerland agreed to acquire eight fire units of Rheinmetall's Skyranger short-range air-defense system. Each unit comprises four truck-mounted 35 mm cannons alongside a command post to protect military and civilian infrastructure.",
+      "why_it_matters": "The order reinforces European investments in short-range air defense infrastructure to counter low-altitude unmanned aircraft and cruise missile threats.",
+      "category": "industry",
+      "companies": [
+        "Rheinmetall"
+      ],
+      "topics": [
+        "procurement",
+        "air defense",
+        "munitions"
+      ],
+      "sources": [
+        {
+          "publisher": "Defense News",
+          "url": "https://www.defensenews.com/global/europe/2026/12/22/switzerland-buys-skyranger-air-defense-cannons-more-iris-t-slm-units/",
+          "access": "unknown",
+          "published_at": "2026-12-22T15:48:32+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 80
+    },
+    {
+      "headline": "Arcline Investment Management Agrees to Acquire SIFCO Industries for $230M",
+      "summary": "SIFCO Industries agreed to be acquired by private equity firm Arcline Investment Management in an all-cash deal valued at approximately $230 million. SIFCO produces highly engineered forged components for aerospace and defense applications.",
+      "why_it_matters": "The acquisition underscores how private equity firms are investing to secure critical casting and forging capacity amid widespread aerospace supply chain constraints.",
+      "category": "industry",
+      "companies": [
+        "SIFCO Industries",
+        "Arcline Investment Management"
+      ],
+      "topics": [
+        "supply chains",
+        "manufacturing",
+        "M&A"
+      ],
+      "sources": [
+        {
+          "publisher": "TradingView",
+          "url": "https://www.tradingview.com/news/seekingalpha:d2f1bbd7c094b:0-sifco-s-230m-buyout-highlights-race-to-secure-aerospace-factory-capacity/",
+          "access": "free",
+          "published_at": "2026-12-22T14:21:01+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 80
+    },
+    {
+      "headline": "India Weighs $3.6 Billion Incentive Scheme to Support Domestic Regional Jet Manufacturing",
+      "summary": "India's civil aviation ministry proposed a $3.6 billion incentive program to support the domestic acquisition of up to 400 regional passenger aircraft. The plan includes capital subsidies and interest support for airlines and leasing companies ahead of targeted domestic production in 2029.",
+      "why_it_matters": "Government incentives signal a strategic push to incentivize domestic aircraft assembly partnerships and shift regional reliance away from direct imports.",
+      "category": "industry",
+      "companies": [
+        "Embraer",
+        "United Aircraft Corporation",
+        "Hindustan Aeronautics Limited"
+      ],
+      "topics": [
+        "government policy",
+        "commercial aviation",
+        "manufacturing"
+      ],
+      "sources": [
+        {
+          "publisher": "Aerospace Global News",
+          "url": "https://aerospaceglobalnews.com/news/india-3-6bn-incentive-locally-built-regional-aircraft/",
+          "access": "free",
+          "published_at": "2026-12-22T17:04:00+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 78
+    },
+    {
+      "headline": "Germany Procures Six Bombardier Global 8000 Jets for VIP Government Fleet via Lufthansa Technik",
+      "summary": "Lufthansa Technik placed an order with Bombardier Defense for six Global 8000 aircraft for service with the German Air Force. Scheduled for delivery between early 2028 and mid-2029, the aircraft will replace three Global 5000s and three Global 6000s in the government's VIP transport squadron.",
+      "why_it_matters": "The deal represents a key European government fleet renewal contract, while enabling the conversion of retired Global 6000 airframes for surveillance missions under Germany's PEGASUS program.",
+      "category": "industry",
+      "companies": [
+        "Bombardier",
+        "Lufthansa Technik"
+      ],
+      "topics": [
+        "aviation",
+        "procurement"
+      ],
+      "sources": [
+        {
+          "publisher": "ch-aviation",
+          "url": "https://www.ch-aviation.com/news/175247-germany-orders-6-global-8000s-for-vip-fleet",
+          "access": "free",
+          "published_at": "2026-12-22T06:22:17+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 78
+    },
+    {
+      "headline": "DARPA Awards $5M Contract to Altana to Deploy AI Supply-Chain Mapping Software",
+      "summary": "DARPA selected Altana under a $5 million contract to deploy its Network Intelligence platform for mapping Defense Department supply chains. The software uses artificial intelligence to identify sub-tier bottlenecks, foreign dependencies, and single points of failure.",
+      "why_it_matters": "The initiative highlights increasing military adoption of enterprise AI tools to visualize defense supply chains and manage vulnerability risks proactive.",
+      "category": "industry",
+      "companies": [
+        "Altana"
+      ],
+      "topics": [
+        "supply chain",
+        "artificial intelligence",
+        "software",
+        "defense procurement"
+      ],
+      "sources": [
+        {
+          "publisher": "DefenseScoop",
+          "url": "https://defensescoop.com/2026/12/21/darpa-military-supply-chain-mapping-ai/",
+          "access": "free",
+          "published_at": "2026-12-21T22:23:09+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 76
+    }
+  ],
+  "coverage_start": "2026-12-21T13:49:18.004129+00:00",
+  "coverage_end": "2026-12-22T17:33:05.695518+00:00",
+  "today_in_a_sentence": "Defense contracting activity highlights key industrial moves, including Raytheon's $692.4 million contract modification to supply four NASAMS fire units to Egypt and Safran's $570 million agreement to acquire Triumph Geared Solutions. Additionally, the U.S. Air Force proposed expanding its F-15EX procurement target to 268 aircraft, while NASA awarded a $160 million lunar payload task order to Voyager Technologies."
+}
