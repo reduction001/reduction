@@ -1,0 +1,292 @@
+{
+  "date": "2026-12-24",
+  "published_at": "2026-12-24T17:15:48.052842+00:00",
+  "stories": [
+    {
+      "headline": "SpaceX Restricts Ukrainian Satellite Communication Speeds Over Drone Usage Restrictions",
+      "summary": "SpaceX acknowledged imposing speed limits on Starlink satellite internet services in Ukraine after detecting that lines supplied under a U.S. Air Force contract were being used for drone warfare. The company set a default speed limit of 80 mph on Starlink-based communications in Ukraine to prevent unauthorized military drone operations.",
+      "why_it_matters": "The operational restriction underlines the contractual vulnerabilities defense clients face when deploying dual-use commercial satellite services for tactical warfare networks.",
+      "category": "industry",
+      "companies": [
+        "SpaceX"
+      ],
+      "topics": [
+        "Satellite Communications",
+        "Defense Contracts",
+        "Unmanned Aerial Systems",
+        "Military Operations"
+      ],
+      "sources": [
+        {
+          "publisher": "Breaking Defense",
+          "url": "https://breakingdefense.com/2026/12/spacex-admits-to-slowing-ukrainian-starshield-speeds-citing-contract-violations/",
+          "access": "free",
+          "published_at": "2026-12-23T20:46:18+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "Defense News",
+          "url": "https://www.defensenews.com/industry/techwatch/2026/12/23/spacex-says-it-slowed-starlink-in-ukraine-claims-unauthorized-drone-use/",
+          "access": "unknown",
+          "published_at": "2026-12-23T19:12:10+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "Aviation Week (related reading)",
+          "url": "https://aviationweek.com/defense/budget-policy-operations/spacex-admits-limiting-ukraines-starlink-congress-seeks-probe",
+          "access": "paywalled",
+          "kind": "supplemental reading; full text not accessed",
+          "published_at": "2026-12-24T10:09:33+00:00",
+          "used_as_evidence": false
+        }
+      ],
+      "score": 88
+    },
+    {
+      "headline": "EVA Air Approves Up to $6.8 Billion Purchase of 16 Boeing 787-9s and GE Engines",
+      "summary": "EVA Air's board of directors approved the purchase of 16 additional Boeing 787-9 Dreamliner aircraft in a deal valued at up to $6.76 billion. The Taiwanese carrier also authorized a separate purchase of four spare General Electric GEnx-1B74/75 engines worth up to $239 million to support its fleet expansion.",
+      "why_it_matters": "The multi-billion dollar commitment deepens long-haul widebody reliance on Boeing airframes and GE Aerospace propulsion across major transpacific routes.",
+      "category": "industry",
+      "companies": [
+        "EVA Air",
+        "Boeing",
+        "GE Aerospace"
+      ],
+      "topics": [
+        "commercial aviation",
+        "aircraft orders",
+        "engines",
+        "fleet modernization"
+      ],
+      "sources": [
+        {
+          "publisher": "Aerospace Global News",
+          "url": "https://aerospaceglobalnews.com/news/eva-air-signs-6-76bn-order-for-16-boeing-787-9s/",
+          "access": "free",
+          "published_at": "2026-12-24T13:45:00+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "Aero-News Network",
+          "url": "https://www.aero-news.net/index.cfm?do=main.textpost&id=0F2E4CC5-5F79-4FF9-A218-B84220180133",
+          "access": "free",
+          "published_at": "2026-12-24T09:51:51+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "AeroTime",
+          "url": "https://www.aerotime.aero/articles/eva-air-boeing-787-9-dreamliner-order-16-aircraft",
+          "access": "free",
+          "published_at": "2026-12-23T19:51:15+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "Air Data News",
+          "url": "https://www.airdatanews.com/eva-air-approves-purchase-of-16-boeing-787-9s-for-up-to-6-76-billion/",
+          "access": "free",
+          "published_at": "2026-12-23T11:36:10+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "Simple Flying",
+          "url": "https://simpleflying.com/boeing-lands-6-billion-eva-air-order-16-additional-787-9-dreamliners/",
+          "access": "free",
+          "published_at": "2026-12-23T18:33:49+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "Aviation Week (related reading)",
+          "url": "https://aviationweek.com/air-transport/airlines-lessors/eva-air-approves-acquisition-16-boeing-787-9s",
+          "access": "paywalled",
+          "kind": "supplemental reading; full text not accessed",
+          "published_at": "2026-12-23T16:42:59+00:00",
+          "used_as_evidence": false
+        }
+      ],
+      "score": 85
+    },
+    {
+      "headline": "Embraer's Eve eVTOL Prototype Achieves Full Transition to Wing-Borne Flight",
+      "summary": "Eve Air Mobility completed the first full transition to wing-borne flight with its electric vertical takeoff and landing prototype at Embraer's Gavião Peixoto test facility in Brazil. Reaching 85 knots during testing, the aircraft automatically powered down its eight lift rotors during forward flight and re-engaged them for a vertical landing.",
+      "why_it_matters": "Demonstrating full transition flight provides critical aerodynamic and propulsion data required to finalize the design as Eve targets type certification by the end of 2028.",
+      "category": "industry",
+      "companies": [
+        "Embraer"
+      ],
+      "topics": [
+        "eVTOL",
+        "Advanced Air Mobility",
+        "Flight Testing",
+        "Certification"
+      ],
+      "sources": [
+        {
+          "publisher": "AVweb",
+          "url": "https://avweb.com/aviation-news/eve-evtol-first-full-transition-flight/",
+          "access": "free",
+          "published_at": "2026-12-22T20:35:53+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "Avi-Go",
+          "url": "https://avi-go.com/news/articles/350c931f3e1d4c00f070c778a5ce69b6",
+          "access": "free",
+          "published_at": "2026-12-22T16:46:34+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 85
+    },
+    {
+      "headline": "Ukraine Conducts First Successful Operational Strike with Indigenous FP-7 Ballistic Missile",
+      "summary": "Ukraine carried out its first successful military strike against a Russian target using its domestically produced FP-7 short-range ballistic missile. Developed by private firm Fire Point, the ground-launched missile can transport a 441-pound warhead to targets up to 155 miles away.",
+      "why_it_matters": "Fielding an operational short-range ballistic missile highlights Ukraine's growing internal missile manufacturing base, reducing exclusive reliance on Western-supplied tactical weapons.",
+      "category": "industry",
+      "companies": [
+        "Fire Point"
+      ],
+      "topics": [
+        "Ballistic Missiles",
+        "Defense Manufacturing",
+        "Guided Weapons",
+        "Military Operations"
+      ],
+      "sources": [
+        {
+          "publisher": "Defense News",
+          "url": "https://www.defensenews.com/global/europe/2026/12/23/ukraine-takes-out-first-russian-target-with-homegrown-ballistic-missile/",
+          "access": "unknown",
+          "published_at": "2026-12-23T22:54:56+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/24/whats-an-fp-7-ukraines-first-indigenously-produced-ballistic-missile",
+          "access": "free",
+          "published_at": "2026-12-24T10:49:16+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 82
+    },
+    {
+      "headline": "FAA Part 108 BVLOS Drone Regulation Clears White House OIRA Review",
+      "summary": "The White House Office of Information and Regulatory Affairs concluded its review of the FAA's final Part 108 rule governing beyond visual line of sight drone operations. Submitted in July, the performance-based rule cleared review with undisclosed changes, representing a primary regulatory step ahead of Federal Register publication.",
+      "why_it_matters": "Clearing executive review paves the way for standardized commercial BVLOS drone operations, reducing industry reliance on temporary operational waivers.",
+      "category": "industry",
+      "companies": [
+        "Federal Aviation Administration"
+      ],
+      "topics": [
+        "regulation",
+        "drones",
+        "bvlos",
+        "commercial aviation"
+      ],
+      "sources": [
+        {
+          "publisher": "AVweb",
+          "url": "https://avweb.com/aviation-news/part-108-clears-white-house-review/",
+          "access": "free",
+          "published_at": "2026-12-24T16:54:39+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "Dronelife",
+          "url": "https://dronelife.com/2026/12/24/faa-part-108-bvlos-white-house-review/",
+          "access": "free",
+          "published_at": "2026-12-24T14:03:45+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 80
+    },
+    {
+      "headline": "U.S. Air Force Establishes Autonomous Warfare Integration Cell to Centralize Drone Work",
+      "summary": "The U.S. Air Force stood up the Autonomous Warfare Integration Cell to act as a centralized focal point for service-wide autonomous offensive and defensive drone programs. Reporting directly to the vice chief of staff of the Air Force, the organization shapes requirements and budgets while aligning with the Pentagon's Project Agincourt.",
+      "why_it_matters": "Centralizing autonomy initiatives helps streamline service budget allocation and acquisition processes ahead of the planned 2027 Autonomous Warfare Command standup.",
+      "category": "industry",
+      "companies": [
+        "U.S. Air Force",
+        "U.S. Department of Defense"
+      ],
+      "topics": [
+        "autonomy",
+        "drones",
+        "defense procurement",
+        "military organization"
+      ],
+      "sources": [
+        {
+          "publisher": "DefenseScoop",
+          "url": "https://defensescoop.com/2026/12/23/new-air-force-org-aims-to-unify-service-wide-drone-robotics-work/",
+          "access": "free",
+          "published_at": "2026-12-23T22:09:19+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "DefenseScoop",
+          "url": "https://defensescoop.com/2026/12/23/autonomous-warfare-command-project-agincourt-industry-day/",
+          "access": "free",
+          "published_at": "2026-12-23T19:56:45+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 78
+    },
+    {
+      "headline": "Lockheed Martin Wins $192.8M NAVAIR Contract Modification for Fielded F-35 Upgrades",
+      "summary": "Naval Air Systems Command awarded Lockheed Martin a $192.8 million contract modification to expand F-35 Block 4 modernization on fielded aircraft. Approximately 56 percent of the obligated funding is earmarked for international F-35 partners and Foreign Military Sales customers.",
+      "why_it_matters": "Allocating over half of the contract funds to international partners highlights sustained global reliance on unified multi-national retrofit programs for fifth-generation fighters.",
+      "category": "industry",
+      "companies": [
+        "Lockheed Martin",
+        "U.S. Navy"
+      ],
+      "topics": [
+        "defense contracts",
+        "military aircraft",
+        "f-35",
+        "international defense sales"
+      ],
+      "sources": [
+        {
+          "publisher": "Envanter Medya",
+          "url": "https://envantermedya.com/en/en-us-navy-f35-block-4-lockheed-martin-contract-december-2026/",
+          "access": "free",
+          "published_at": "2026-12-24T16:20:00+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 75
+    },
+    {
+      "headline": "Pentagon Restricts Procurement of 3D Printers Linked to Foreign Adversaries",
+      "summary": "The U.S. Department of Defense issued a policy memorandum restricting military procurement of 3D printers and related services from suppliers linked to China, Russia, Iran, and North Korea. Signed by defense acquisition leadership, the rule applies to new contracts while exempting intelligence, electronic warfare, and information warfare operational testing.",
+      "why_it_matters": "Enforcing foreign ownership and data control restrictions reshapes defense supply chain requirements for additive manufacturing hardware and software vendors.",
+      "category": "industry",
+      "companies": [
+        "U.S. Department of Defense"
+      ],
+      "topics": [
+        "defense policy",
+        "cybersecurity",
+        "additive manufacturing",
+        "supply chain"
+      ],
+      "sources": [
+        {
+          "publisher": "KarloBag.eu",
+          "url": "https://karlobag.eu/en/technology/pentagon-restricts-military-purchases-of-3d-printers-linked-to-four-countries-un-lp277/",
+          "access": "free",
+          "published_at": "2026-12-24T16:11:07+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 74
+    }
+  ],
+  "coverage_start": "2026-12-22T11:33:05.695518+00:00",
+  "coverage_end": "2026-12-24T17:15:48.052842+00:00",
+  "today_in_a_sentence": "Defense and aerospace developments saw significant progress across multiple fronts, including Ukraine executing its first operational strike using its domestically produced FP-7 ballistic missile. Simultaneously, Eve Air Mobility's eVTOL prototype completed its first full transition to wing-borne flight, and EVA Air approved a deal valued at up to $6.76 billion to purchase 16 Boeing 787-9 aircraft."
+}

@@ -1,316 +1,292 @@
 {
-  "date": "2026-12-22",
-  "published_at": "2026-12-22T17:33:05.695518+00:00",
+  "date": "2026-12-24",
+  "published_at": "2026-12-24T17:15:48.052842+00:00",
   "stories": [
     {
-      "headline": "Raytheon Awarded $692M FMS Contract Modification for NASAMS Fire Units for Egypt",
-      "summary": "The U.S. Army awarded Raytheon a $692.4 million contract modification on December 21, 2026, to produce four NASAMS fire units for Egypt. Work on the contract will take place in Tewksbury, Massachusetts, with completion expected by January 31, 2031.",
-      "why_it_matters": "The award marks the first funded equipment procurement under Egypt's $4.67 billion air defense authorization, reopening long-standing American AMRAAM missile export markets.",
+      "headline": "SpaceX Restricts Ukrainian Satellite Communication Speeds Over Drone Usage Restrictions",
+      "summary": "SpaceX acknowledged imposing speed limits on Starlink satellite internet services in Ukraine after detecting that lines supplied under a U.S. Air Force contract were being used for drone warfare. The company set a default speed limit of 80 mph on Starlink-based communications in Ukraine to prevent unauthorized military drone operations.",
+      "why_it_matters": "The operational restriction underlines the contractual vulnerabilities defense clients face when deploying dual-use commercial satellite services for tactical warfare networks.",
       "category": "industry",
       "companies": [
-        "Raytheon",
-        "RTX"
+        "SpaceX"
       ],
       "topics": [
-        "contracts",
-        "air defense",
-        "missiles",
-        "foreign military sales"
+        "Satellite Communications",
+        "Defense Contracts",
+        "Unmanned Aerial Systems",
+        "Military Operations"
       ],
       "sources": [
         {
-          "publisher": "Army Recognition",
-          "url": "https://www.armyrecognition.com/news/army-news/2026/raytheon-wins-692-million-us-contract-to-supply-four-nasams-air-defense-systems-to-egypt",
+          "publisher": "Breaking Defense",
+          "url": "https://breakingdefense.com/2026/12/spacex-admits-to-slowing-ukrainian-starshield-speeds-citing-contract-violations/",
           "access": "free",
-          "published_at": "2026-12-22T09:58:19+00:00",
+          "published_at": "2026-12-23T20:46:18+00:00",
           "kind": "reporting"
+        },
+        {
+          "publisher": "Defense News",
+          "url": "https://www.defensenews.com/industry/techwatch/2026/12/23/spacex-says-it-slowed-starlink-in-ukraine-claims-unauthorized-drone-use/",
+          "access": "unknown",
+          "published_at": "2026-12-23T19:12:10+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "Aviation Week (related reading)",
+          "url": "https://aviationweek.com/defense/budget-policy-operations/spacex-admits-limiting-ukraines-starlink-congress-seeks-probe",
+          "access": "paywalled",
+          "kind": "supplemental reading; full text not accessed",
+          "published_at": "2026-12-24T10:09:33+00:00",
+          "used_as_evidence": false
         }
       ],
       "score": 88
     },
     {
-      "headline": "Safran Signs $570 Million Deal to Acquire Triumph Geared Solutions",
-      "summary": "Safran signed a definitive agreement on December 22, 2026, to acquire Triumph Geared Solutions for $570 million. The company supplies integrated gearboxes and gearing components used in LEAP engines, helicopter engines, and combat aircraft.",
-      "why_it_matters": "The acquisition expands Safran's U.S. manufacturing footprint while securing key gearbox assembly capabilities to support the LEAP engine production ramp-up.",
+      "headline": "EVA Air Approves Up to $6.8 Billion Purchase of 16 Boeing 787-9s and GE Engines",
+      "summary": "EVA Air's board of directors approved the purchase of 16 additional Boeing 787-9 Dreamliner aircraft in a deal valued at up to $6.76 billion. The Taiwanese carrier also authorized a separate purchase of four spare General Electric GEnx-1B74/75 engines worth up to $239 million to support its fleet expansion.",
+      "why_it_matters": "The multi-billion dollar commitment deepens long-haul widebody reliance on Boeing airframes and GE Aerospace propulsion across major transpacific routes.",
       "category": "industry",
       "companies": [
-        "Safran",
-        "Triumph Group"
+        "EVA Air",
+        "Boeing",
+        "GE Aerospace"
       ],
       "topics": [
-        "M&A",
-        "supply chain",
-        "propulsion",
-        "MRO"
+        "commercial aviation",
+        "aircraft orders",
+        "engines",
+        "fleet modernization"
       ],
       "sources": [
         {
-          "publisher": "AeroTime",
-          "url": "https://www.aerotime.aero/articles/safran-buy-triumph-geared-solutions",
+          "publisher": "Aerospace Global News",
+          "url": "https://aerospaceglobalnews.com/news/eva-air-signs-6-76bn-order-for-16-boeing-787-9s/",
           "access": "free",
-          "published_at": "2026-12-22T12:20:02+00:00",
+          "published_at": "2026-12-24T13:45:00+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "Aero-News Network",
+          "url": "https://www.aero-news.net/index.cfm?do=main.textpost&id=0F2E4CC5-5F79-4FF9-A218-B84220180133",
+          "access": "free",
+          "published_at": "2026-12-24T09:51:51+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "AeroTime",
+          "url": "https://www.aerotime.aero/articles/eva-air-boeing-787-9-dreamliner-order-16-aircraft",
+          "access": "free",
+          "published_at": "2026-12-23T19:51:15+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "Air Data News",
+          "url": "https://www.airdatanews.com/eva-air-approves-purchase-of-16-boeing-787-9s-for-up-to-6-76-billion/",
+          "access": "free",
+          "published_at": "2026-12-23T11:36:10+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "Simple Flying",
+          "url": "https://simpleflying.com/boeing-lands-6-billion-eva-air-order-16-additional-787-9-dreamliners/",
+          "access": "free",
+          "published_at": "2026-12-23T18:33:49+00:00",
           "kind": "reporting"
         },
         {
           "publisher": "Aviation Week (related reading)",
-          "url": "https://aviationweek.com/aerospace/manufacturing-supply-chain/safran-buy-triumph-group-engine-component-operation",
+          "url": "https://aviationweek.com/air-transport/airlines-lessors/eva-air-approves-acquisition-16-boeing-787-9s",
           "access": "paywalled",
           "kind": "supplemental reading; full text not accessed",
-          "published_at": "2026-12-22T11:35:43+00:00",
+          "published_at": "2026-12-23T16:42:59+00:00",
           "used_as_evidence": false
         }
       ],
       "score": 85
     },
     {
-      "headline": "U.S. Air Force Proposes Expanding F-15EX Procurement Target to 268 Aircraft",
-      "summary": "The U.S. Air Force plans to increase its procurement target for Boeing F-15EX Eagle II fighter jets from 129 to 268 aircraft. The proposed fleet expansion is included in the service's budget request for fiscal year 2027.",
-      "why_it_matters": "Expanding the F-15EX target signals a strategic procurement shift toward lower-operating-cost tactical fighters to maintain force structure alongside existing F-35 delivery timelines.",
+      "headline": "Embraer's Eve eVTOL Prototype Achieves Full Transition to Wing-Borne Flight",
+      "summary": "Eve Air Mobility completed the first full transition to wing-borne flight with its electric vertical takeoff and landing prototype at Embraer's Gavião Peixoto test facility in Brazil. Reaching 85 knots during testing, the aircraft automatically powered down its eight lift rotors during forward flight and re-engaged them for a vertical landing.",
+      "why_it_matters": "Demonstrating full transition flight provides critical aerodynamic and propulsion data required to finalize the design as Eve targets type certification by the end of 2028.",
       "category": "industry",
       "companies": [
-        "Boeing",
-        "Lockheed Martin"
+        "Embraer"
       ],
       "topics": [
-        "aviation",
-        "procurement"
+        "eVTOL",
+        "Advanced Air Mobility",
+        "Flight Testing",
+        "Certification"
       ],
       "sources": [
         {
-          "publisher": "Мілітарний",
-          "url": "https://militarnyi.com/en/news/268-f-15ex-fighters-to-defend-the-usa-pentagon-dramatically-increases-procurement-plans/",
+          "publisher": "AVweb",
+          "url": "https://avweb.com/aviation-news/eve-evtol-first-full-transition-flight/",
           "access": "free",
-          "published_at": "2026-12-21T20:56:44+00:00",
+          "published_at": "2026-12-22T20:35:53+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "Avi-Go",
+          "url": "https://avi-go.com/news/articles/350c931f3e1d4c00f070c778a5ce69b6",
+          "access": "free",
+          "published_at": "2026-12-22T16:46:34+00:00",
           "kind": "reporting"
         }
       ],
       "score": 85
     },
     {
-      "headline": "Shield AI Achieves Initial Vertical Engine Runs on X-BAT Autonomous Fighter Prototype",
-      "summary": "Shield AI completed initial vertical engine runs on its X-BAT autonomous fighter drone using a GE Aerospace F110 turbofan. The test was conducted at the company's flight test facility in Newton, Kansas.",
-      "why_it_matters": "The milestone advances runway-independent autonomous combat aircraft concepts aligned with distributed operational doctrines in contested environments.",
+      "headline": "Ukraine Conducts First Successful Operational Strike with Indigenous FP-7 Ballistic Missile",
+      "summary": "Ukraine carried out its first successful military strike against a Russian target using its domestically produced FP-7 short-range ballistic missile. Developed by private firm Fire Point, the ground-launched missile can transport a 441-pound warhead to targets up to 155 miles away.",
+      "why_it_matters": "Fielding an operational short-range ballistic missile highlights Ukraine's growing internal missile manufacturing base, reducing exclusive reliance on Western-supplied tactical weapons.",
       "category": "industry",
       "companies": [
-        "Shield AI",
-        "GE Aerospace"
+        "Fire Point"
       ],
       "topics": [
-        "drones",
-        "autonomy",
-        "propulsion",
-        "flight testing"
+        "Ballistic Missiles",
+        "Defense Manufacturing",
+        "Guided Weapons",
+        "Military Operations"
       ],
       "sources": [
         {
-          "publisher": "Army Recognition",
-          "url": "https://www.armyrecognition.com/news/aerospace-news/2026/shield-ai-completes-x-bat-autonomous-fighters-first-vertical-engine-runs-ahead-of-2027-flight-tests",
-          "access": "free",
-          "published_at": "2026-12-22T13:58:31+00:00",
-          "kind": "reporting"
-        }
-      ],
-      "score": 83
-    },
-    {
-      "headline": "NASA Awards $160M Lunar Payload Task Order to Voyager Technologies and Funds Surface-Mating Studies",
-      "summary": "NASA awarded Voyager Technologies a CLPS task order valued at approximately $160 million to integrate, test, and deliver Northrop Grumman's LID-1 payload to the lunar South Pole by 2029. NASA also awarded approximately $13.5 million to Astrolab, Max Space, and Vast for concept development of surface mating systems technologies.",
-      "why_it_matters": "The awards advance commercial payload delivery services and establish key technological groundwork for future integrated lunar surface outposts.",
-      "category": "industry",
-      "companies": [
-        "Voyager Technologies",
-        "Northrop Grumman",
-        "Astrolab",
-        "Max Space",
-        "Vast"
-      ],
-      "topics": [
-        "space",
-        "procurement"
-      ],
-      "sources": [
-        {
-          "publisher": "BigGo Finance",
-          "url": "https://finance.biggo.com/news/55a2d97e-83ce-48e7-bf03-73a5d5f6937c",
-          "access": "free",
-          "published_at": "2026-12-22T13:25:00+00:00",
-          "kind": "reporting"
-        },
-        {
-          "publisher": "London Daily News",
-          "url": "https://www.londondaily.news/nasa-awards-lunar-delivery-contract-and-studies-for-future-moon-base-connections/",
-          "access": "free",
-          "published_at": "2026-12-22T10:28:42+00:00",
-          "kind": "reporting"
-        },
-        {
-          "publisher": "Financial Times",
-          "url": "https://markets.ft.com/data/announce/detail?dockey=600-202612211755BIZWIRE_USPRX____20261221_BW618307-1",
-          "access": "free",
-          "published_at": "2026-12-21T22:55:00+00:00",
-          "kind": "reporting"
-        },
-        {
-          "publisher": "NASA",
-          "url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
+          "publisher": "Defense News",
+          "url": "https://www.defensenews.com/global/europe/2026/12/23/ukraine-takes-out-first-russian-target-with-homegrown-ballistic-missile/",
           "access": "unknown",
-          "published_at": "2026-12-21T22:06:50+00:00",
-          "kind": "government announcement"
-        }
-      ],
-      "score": 83
-    },
-    {
-      "headline": "Kraken Technology Group Opens First U.S. Manufacturing Site in Florida for Autonomous Vessels",
-      "summary": "Autonomous maritime defense company Kraken Technology Group has opened its first U.S. manufacturing facility in Flagler Beach, Florida. The 246,000-square-foot facility will be used to build uncrewed surface vessels for U.S. defense and commercial customers.",
-      "why_it_matters": "Kraken's expansion establishes direct domestic manufacturing capabilities to meet growing U.S. defense demand for autonomous maritime surface platforms.",
-      "category": "industry",
-      "companies": [
-        "Kraken Technology Group"
-      ],
-      "topics": [
-        "autonomy",
-        "drones",
-        "naval",
-        "manufacturing"
-      ],
-      "sources": [
+          "published_at": "2026-12-23T22:54:56+00:00",
+          "kind": "reporting"
+        },
         {
-          "publisher": "Florida’s Voice",
-          "url": "https://flvoicenews.com/maritime-defense-firm-kraken-opens-first-u-s-manufacturing-facility-in-flagler-beach-bringing-200-plus-jobs/",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/24/whats-an-fp-7-ukraines-first-indigenously-produced-ballistic-missile",
           "access": "free",
-          "published_at": "2026-12-22T16:23:00+00:00",
+          "published_at": "2026-12-24T10:49:16+00:00",
           "kind": "reporting"
         }
       ],
       "score": 82
     },
     {
-      "headline": "Switzerland Orders Eight Rheinmetall Skyranger Air-Defense Fire Units",
-      "summary": "Switzerland agreed to acquire eight fire units of Rheinmetall's Skyranger short-range air-defense system. Each unit comprises four truck-mounted 35 mm cannons alongside a command post to protect military and civilian infrastructure.",
-      "why_it_matters": "The order reinforces European investments in short-range air defense infrastructure to counter low-altitude unmanned aircraft and cruise missile threats.",
+      "headline": "FAA Part 108 BVLOS Drone Regulation Clears White House OIRA Review",
+      "summary": "The White House Office of Information and Regulatory Affairs concluded its review of the FAA's final Part 108 rule governing beyond visual line of sight drone operations. Submitted in July, the performance-based rule cleared review with undisclosed changes, representing a primary regulatory step ahead of Federal Register publication.",
+      "why_it_matters": "Clearing executive review paves the way for standardized commercial BVLOS drone operations, reducing industry reliance on temporary operational waivers.",
       "category": "industry",
       "companies": [
-        "Rheinmetall"
+        "Federal Aviation Administration"
       ],
       "topics": [
-        "procurement",
-        "air defense",
-        "munitions"
+        "regulation",
+        "drones",
+        "bvlos",
+        "commercial aviation"
       ],
       "sources": [
         {
-          "publisher": "Defense News",
-          "url": "https://www.defensenews.com/global/europe/2026/12/22/switzerland-buys-skyranger-air-defense-cannons-more-iris-t-slm-units/",
-          "access": "unknown",
-          "published_at": "2026-12-22T15:48:32+00:00",
+          "publisher": "AVweb",
+          "url": "https://avweb.com/aviation-news/part-108-clears-white-house-review/",
+          "access": "free",
+          "published_at": "2026-12-24T16:54:39+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "Dronelife",
+          "url": "https://dronelife.com/2026/12/24/faa-part-108-bvlos-white-house-review/",
+          "access": "free",
+          "published_at": "2026-12-24T14:03:45+00:00",
           "kind": "reporting"
         }
       ],
       "score": 80
     },
     {
-      "headline": "Arcline Investment Management Agrees to Acquire SIFCO Industries for $230M",
-      "summary": "SIFCO Industries agreed to be acquired by private equity firm Arcline Investment Management in an all-cash deal valued at approximately $230 million. SIFCO produces highly engineered forged components for aerospace and defense applications.",
-      "why_it_matters": "The acquisition underscores how private equity firms are investing to secure critical casting and forging capacity amid widespread aerospace supply chain constraints.",
+      "headline": "U.S. Air Force Establishes Autonomous Warfare Integration Cell to Centralize Drone Work",
+      "summary": "The U.S. Air Force stood up the Autonomous Warfare Integration Cell to act as a centralized focal point for service-wide autonomous offensive and defensive drone programs. Reporting directly to the vice chief of staff of the Air Force, the organization shapes requirements and budgets while aligning with the Pentagon's Project Agincourt.",
+      "why_it_matters": "Centralizing autonomy initiatives helps streamline service budget allocation and acquisition processes ahead of the planned 2027 Autonomous Warfare Command standup.",
       "category": "industry",
       "companies": [
-        "SIFCO Industries",
-        "Arcline Investment Management"
+        "U.S. Air Force",
+        "U.S. Department of Defense"
       ],
       "topics": [
-        "supply chains",
-        "manufacturing",
-        "M&A"
-      ],
-      "sources": [
-        {
-          "publisher": "TradingView",
-          "url": "https://www.tradingview.com/news/seekingalpha:d2f1bbd7c094b:0-sifco-s-230m-buyout-highlights-race-to-secure-aerospace-factory-capacity/",
-          "access": "free",
-          "published_at": "2026-12-22T14:21:01+00:00",
-          "kind": "reporting"
-        }
-      ],
-      "score": 80
-    },
-    {
-      "headline": "India Weighs $3.6 Billion Incentive Scheme to Support Domestic Regional Jet Manufacturing",
-      "summary": "India's civil aviation ministry proposed a $3.6 billion incentive program to support the domestic acquisition of up to 400 regional passenger aircraft. The plan includes capital subsidies and interest support for airlines and leasing companies ahead of targeted domestic production in 2029.",
-      "why_it_matters": "Government incentives signal a strategic push to incentivize domestic aircraft assembly partnerships and shift regional reliance away from direct imports.",
-      "category": "industry",
-      "companies": [
-        "Embraer",
-        "United Aircraft Corporation",
-        "Hindustan Aeronautics Limited"
-      ],
-      "topics": [
-        "government policy",
-        "commercial aviation",
-        "manufacturing"
-      ],
-      "sources": [
-        {
-          "publisher": "Aerospace Global News",
-          "url": "https://aerospaceglobalnews.com/news/india-3-6bn-incentive-locally-built-regional-aircraft/",
-          "access": "free",
-          "published_at": "2026-12-22T17:04:00+00:00",
-          "kind": "reporting"
-        }
-      ],
-      "score": 78
-    },
-    {
-      "headline": "Germany Procures Six Bombardier Global 8000 Jets for VIP Government Fleet via Lufthansa Technik",
-      "summary": "Lufthansa Technik placed an order with Bombardier Defense for six Global 8000 aircraft for service with the German Air Force. Scheduled for delivery between early 2028 and mid-2029, the aircraft will replace three Global 5000s and three Global 6000s in the government's VIP transport squadron.",
-      "why_it_matters": "The deal represents a key European government fleet renewal contract, while enabling the conversion of retired Global 6000 airframes for surveillance missions under Germany's PEGASUS program.",
-      "category": "industry",
-      "companies": [
-        "Bombardier",
-        "Lufthansa Technik"
-      ],
-      "topics": [
-        "aviation",
-        "procurement"
-      ],
-      "sources": [
-        {
-          "publisher": "ch-aviation",
-          "url": "https://www.ch-aviation.com/news/175247-germany-orders-6-global-8000s-for-vip-fleet",
-          "access": "free",
-          "published_at": "2026-12-22T06:22:17+00:00",
-          "kind": "reporting"
-        }
-      ],
-      "score": 78
-    },
-    {
-      "headline": "DARPA Awards $5M Contract to Altana to Deploy AI Supply-Chain Mapping Software",
-      "summary": "DARPA selected Altana under a $5 million contract to deploy its Network Intelligence platform for mapping Defense Department supply chains. The software uses artificial intelligence to identify sub-tier bottlenecks, foreign dependencies, and single points of failure.",
-      "why_it_matters": "The initiative highlights increasing military adoption of enterprise AI tools to visualize defense supply chains and manage vulnerability risks proactive.",
-      "category": "industry",
-      "companies": [
-        "Altana"
-      ],
-      "topics": [
-        "supply chain",
-        "artificial intelligence",
-        "software",
-        "defense procurement"
+        "autonomy",
+        "drones",
+        "defense procurement",
+        "military organization"
       ],
       "sources": [
         {
           "publisher": "DefenseScoop",
-          "url": "https://defensescoop.com/2026/12/21/darpa-military-supply-chain-mapping-ai/",
+          "url": "https://defensescoop.com/2026/12/23/new-air-force-org-aims-to-unify-service-wide-drone-robotics-work/",
           "access": "free",
-          "published_at": "2026-12-21T22:23:09+00:00",
+          "published_at": "2026-12-23T22:09:19+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "DefenseScoop",
+          "url": "https://defensescoop.com/2026/12/23/autonomous-warfare-command-project-agincourt-industry-day/",
+          "access": "free",
+          "published_at": "2026-12-23T19:56:45+00:00",
           "kind": "reporting"
         }
       ],
-      "score": 76
+      "score": 78
+    },
+    {
+      "headline": "Lockheed Martin Wins $192.8M NAVAIR Contract Modification for Fielded F-35 Upgrades",
+      "summary": "Naval Air Systems Command awarded Lockheed Martin a $192.8 million contract modification to expand F-35 Block 4 modernization on fielded aircraft. Approximately 56 percent of the obligated funding is earmarked for international F-35 partners and Foreign Military Sales customers.",
+      "why_it_matters": "Allocating over half of the contract funds to international partners highlights sustained global reliance on unified multi-national retrofit programs for fifth-generation fighters.",
+      "category": "industry",
+      "companies": [
+        "Lockheed Martin",
+        "U.S. Navy"
+      ],
+      "topics": [
+        "defense contracts",
+        "military aircraft",
+        "f-35",
+        "international defense sales"
+      ],
+      "sources": [
+        {
+          "publisher": "Envanter Medya",
+          "url": "https://envantermedya.com/en/en-us-navy-f35-block-4-lockheed-martin-contract-december-2026/",
+          "access": "free",
+          "published_at": "2026-12-24T16:20:00+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 75
+    },
+    {
+      "headline": "Pentagon Restricts Procurement of 3D Printers Linked to Foreign Adversaries",
+      "summary": "The U.S. Department of Defense issued a policy memorandum restricting military procurement of 3D printers and related services from suppliers linked to China, Russia, Iran, and North Korea. Signed by defense acquisition leadership, the rule applies to new contracts while exempting intelligence, electronic warfare, and information warfare operational testing.",
+      "why_it_matters": "Enforcing foreign ownership and data control restrictions reshapes defense supply chain requirements for additive manufacturing hardware and software vendors.",
+      "category": "industry",
+      "companies": [
+        "U.S. Department of Defense"
+      ],
+      "topics": [
+        "defense policy",
+        "cybersecurity",
+        "additive manufacturing",
+        "supply chain"
+      ],
+      "sources": [
+        {
+          "publisher": "KarloBag.eu",
+          "url": "https://karlobag.eu/en/technology/pentagon-restricts-military-purchases-of-3d-printers-linked-to-four-countries-un-lp277/",
+          "access": "free",
+          "published_at": "2026-12-24T16:11:07+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 74
     }
   ],
-  "coverage_start": "2026-12-21T13:49:18.004129+00:00",
-  "coverage_end": "2026-12-22T17:33:05.695518+00:00",
-  "today_in_a_sentence": "Defense contracting activity highlights key industrial moves, including Raytheon's $692.4 million contract modification to supply four NASAMS fire units to Egypt and Safran's $570 million agreement to acquire Triumph Geared Solutions. Additionally, the U.S. Air Force proposed expanding its F-15EX procurement target to 268 aircraft, while NASA awarded a $160 million lunar payload task order to Voyager Technologies."
+  "coverage_start": "2026-12-22T11:33:05.695518+00:00",
+  "coverage_end": "2026-12-24T17:15:48.052842+00:00",
+  "today_in_a_sentence": "Defense and aerospace developments saw significant progress across multiple fronts, including Ukraine executing its first operational strike using its domestically produced FP-7 ballistic missile. Simultaneously, Eve Air Mobility's eVTOL prototype completed its first full transition to wing-borne flight, and EVA Air approved a deal valued at up to $6.76 billion to purchase 16 Boeing 787-9 aircraft."
 }
