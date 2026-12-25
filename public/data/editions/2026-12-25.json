@@ -1,0 +1,339 @@
+{
+  "date": "2026-12-25",
+  "published_at": "2026-12-25T17:14:36.774950+00:00",
+  "stories": [
+    {
+      "headline": "U.S. Defense Department Unveils 2026 Cyber Strategy Introducing 'Cyber Effects as a Service'",
+      "summary": "The U.S. Department of Defense released the unclassified summary of its 2026 Cyber Strategy, creating a \"Cyber Effects as a Service\" model to purchase offensive and defensive capabilities from commercial firms based on operational outcomes. Under the strategy, the military establishes target criteria while private tech companies supply software, infrastructure, and technical personnel under Defense Department oversight.",
+      "why_it_matters": "By adopting outcome-based service contracts for offensive and defensive operations, defense marketers face a shift from traditional software and hardware procurement toward performance-driven cyber services.",
+      "category": "industry",
+      "companies": [
+        "U.S. Department of Defense",
+        "U.S. Cyber Command"
+      ],
+      "topics": [
+        "cyber",
+        "procurement"
+      ],
+      "sources": [
+        {
+          "publisher": "BigGo Finance",
+          "url": "https://finance.biggo.com/news/b00bfa6b-455c-4e47-bac0-4421d8e6e8f5",
+          "access": "free",
+          "published_at": "2026-12-25T12:55:00+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 88
+    },
+    {
+      "headline": "Turkish Aerospace Flies Production-Standard KAAN P1 Stealth Fighter Prototype",
+      "summary": "Turkish Aerospace Industries flew the KAAN P1 prototype for the first time in Ankara on December 24, 2026. The 15-minute test flight reached an altitude of 10,000 feet and a speed of 230 knots, marking the maiden flight of the first prototype representative of the fighter's intended production configuration.",
+      "why_it_matters": "The transition from early ground-based demonstrators to a production-standard flight-test platform positions Turkish Aerospace to independently offer modern fifth-generation combat aircraft to foreign defense buyers.",
+      "category": "industry",
+      "companies": [
+        "Turkish Aerospace Industries",
+        "ASELSAN"
+      ],
+      "topics": [
+        "aviation",
+        "procurement",
+        "manufacturing"
+      ],
+      "sources": [
+        {
+          "publisher": "Dunya News",
+          "url": "https://www.dunyanews.tv/en/World/990208-turkiyes-fifthgeneration-kaan-fighter-jet-completes-maiden-flight-of",
+          "access": "free",
+          "published_at": "2026-12-25T15:08:01+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "Zona Militar",
+          "url": "https://www.zona-militar.com/en/2026/12/25/kaan-p1-prototype-first-flight-ankara/",
+          "access": "free",
+          "published_at": "2026-12-25T14:15:00+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "Türkiye Today",
+          "url": "https://www.turkiyetoday.com/opinion/from-prototype-to-autonomy-what-comes-next-for-turkiyes-kaan-3235212",
+          "access": "free",
+          "published_at": "2026-12-25T08:20:06+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "Aviation Week (related reading)",
+          "url": "https://aviationweek.com/defense/aircraft-propulsion/new-prototype-kaan-completes-first-flight",
+          "access": "paywalled",
+          "kind": "supplemental reading; full text not accessed",
+          "published_at": "2026-12-24T20:04:11+00:00",
+          "used_as_evidence": false
+        }
+      ],
+      "score": 85
+    },
+    {
+      "headline": "Boeing Reaches 75% Completion on 777X Certification Flight Testing as GE Works on Engine Seal Fix",
+      "summary": "Boeing announced it has completed 75% of certification testing for its 777-9 widebody plane. Flight testing will continue while GE Aerospace works on a new fix after test results failed to validate a proposed solution for an engine mid-seal issue.",
+      "why_it_matters": "Unresolved GE9X engine seal issues represent a critical path bottleneck that threatens regulatory certification flight testing schedule targets for Boeing's flagship widebody.",
+      "category": "industry",
+      "companies": [
+        "Boeing",
+        "GE Aerospace"
+      ],
+      "topics": [
+        "Commercial Aviation",
+        "Flight Testing",
+        "Engine Component Design",
+        "Regulatory Certification"
+      ],
+      "sources": [
+        {
+          "publisher": "Aero-News Network",
+          "url": "https://www.aero-news.net/index.cfm?do=main.textpost&id=78CE587E-14C7-4F5E-A558-517EF5B4128E",
+          "access": "free",
+          "published_at": "2026-12-25T10:52:30+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 85
+    },
+    {
+      "headline": "Japan Targets 44% Defense Budget Increase to 12.7 Trillion Yen for Fiscal 2027",
+      "summary": "Japan's Ministry of Defense plans to expand its next fiscal year budget by 44% to ¥12.7 trillion ($78.5 billion). The spending proposal allocates ¥190 billion to joint U.S.-Japan glide-phase interceptor development and nearly ¥300 billion to hypersonic missile research and acquisition.",
+      "why_it_matters": "The massive funding expansion creates substantial foreign military sales and industrial partnership opportunities for allied defense prime contractors in missile defense and advanced strike technologies.",
+      "category": "industry",
+      "companies": [
+        "Japan Ministry of Defense"
+      ],
+      "topics": [
+        "procurement",
+        "missiles",
+        "space",
+        "cyber"
+      ],
+      "sources": [
+        {
+          "publisher": "SFG Media",
+          "url": "https://sfg.media/en/a/japan-to-increase-defense-budget-by-44-percent/",
+          "access": "free",
+          "published_at": "2026-12-25T13:22:41+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 84
+    },
+    {
+      "headline": "State Department Approves Potential $12 Billion Space-Based Missile Warning Package for Saudi Arabia",
+      "summary": "The U.S. State Department notified Congress of a potential $12 billion Foreign Military Sale to Saudi Arabia covering space-based missile warning satellites and associated ground control stations. The approval follows Saudi Arabia signing a letter of offer and acceptance for up to 48 F-35A fighter jets, with the primary satellite contractor to be selected through a U.S. government competition.",
+      "why_it_matters": "This major foreign sales notification opens potential multi-billion-dollar bids for satellite prime contractors seeking to supply regional space-based early warning architectures.",
+      "category": "industry",
+      "companies": [
+        "Lockheed Martin",
+        "Northrop Grumman",
+        "RTX"
+      ],
+      "topics": [
+        "space",
+        "missiles",
+        "procurement"
+      ],
+      "sources": [
+        {
+          "publisher": "Defence Industry Europe",
+          "url": "https://defence-industry.eu/u-s-state-department-approves-possible-12-billion-sale-of-space-based-missile-warning-system-to-saudi-arabia/",
+          "access": "free",
+          "published_at": "2026-12-24T23:47:53+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 82
+    },
+    {
+      "headline": "Boeing Completes Initial Assembly of South Korea's First CH-47F Block I Chinook",
+      "summary": "Boeing has completed the main assembly stage of the first of 18 CH-47F Chinook heavy-lift helicopters ordered by South Korea. South Korea's Defense Acquisition Program Administration confirmed the completion of the baseline configuration during an inspection at Boeing's Ridley Park facility.",
+      "why_it_matters": "The completion marks progress on the final foreign military sales production batch of CH-47F Block I aircraft before Boeing transitions its production line entirely to Block II variants.",
+      "category": "industry",
+      "companies": [
+        "Boeing",
+        "Defense Acquisition Program Administration"
+      ],
+      "topics": [
+        "Military Rotorcraft",
+        "Foreign Military Sales",
+        "Defense Procurement"
+      ],
+      "sources": [
+        {
+          "publisher": "Air Data News",
+          "url": "https://www.airdatanews.com/boeing-completes-initial-assembly-of-south-koreas-first-ch-47-f-chinook/",
+          "access": "free",
+          "published_at": "2026-12-25T15:28:20+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "The Defense Post",
+          "url": "https://thedefensepost.com/2026/12/25/south-koreas-first-ch-47f-chinook-completed-at-boeing/",
+          "access": "free",
+          "published_at": "2026-12-25T13:07:02+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "Interesting Engineering",
+          "url": "https://interestingengineering.com/military/south-koreas-first-ch-47f-chinook-ready",
+          "access": "free",
+          "published_at": "2026-12-24T21:36:00+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 82
+    },
+    {
+      "headline": "Leidos Secures Order to Supply Over 40 Sea Dart Autonomous Underwater Vehicles to U.S. Navy",
+      "summary": "Leidos will supply more than 40 modular Sea Dart autonomous underwater drones to the U.S. Navy, with initial deliveries expected to start in 2027. Built with commercial off-the-shelf components to lower production costs by 80% to 90%, the platform operates at depths up to 600 meters for search, mine countermeasures, and reconnaissance missions.",
+      "why_it_matters": "The order reflects a growing naval push toward low-cost, mass-manufactured subsea autonomous systems built on commercial architectures.",
+      "category": "industry",
+      "companies": [
+        "Leidos",
+        "U.S. Navy"
+      ],
+      "topics": [
+        "naval",
+        "autonomy",
+        "procurement"
+      ],
+      "sources": [
+        {
+          "publisher": "UkrMedia News",
+          "url": "https://ukrmedia.news/en/science-tech/us-navy-orders-40-leidos-sea-dart-uuvs/",
+          "access": "free",
+          "published_at": "2026-12-25T07:34:45+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 78
+    },
+    {
+      "headline": "All Nippon Airways Selects Starlink Wi-Fi for Boeing 787 Fleet, Retains Viasat on Long-Haul Jets",
+      "summary": "All Nippon Airways selected SpaceX's Starlink satellite internet service for its Boeing 787 fleet, with installations scheduled to begin in 2028. The airline will exclude aircraft already designated to receive high-speed connectivity from rival provider Viasat, including 787-9s configured for long-haul international services.",
+      "why_it_matters": "The multi-vendor strategy highlights how commercial airlines are hedging satellite technology choices between low-Earth-orbit networks and established providers to optimize fleet connectivity.",
+      "category": "industry",
+      "companies": [
+        "All Nippon Airways",
+        "SpaceX",
+        "Viasat",
+        "Boeing"
+      ],
+      "topics": [
+        "Inflight Connectivity",
+        "Commercial Aviation",
+        "Satellite Communications"
+      ],
+      "sources": [
+        {
+          "publisher": "Air Data News",
+          "url": "https://www.airdatanews.com/ana-selects-starlink-for-its-boeing-787-fleet-but-retains-viasat-on-long-haul-jets/",
+          "access": "free",
+          "published_at": "2026-12-25T08:42:26+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 78
+    },
+    {
+      "headline": "U.S. Air Force Accepts Delivery of Fourth T-7A Red Hawk Jet Trainer",
+      "summary": "The U.S. Air Force received its fourth Boeing T-7A Red Hawk advanced jet trainer aircraft at Joint Base San Antonio-Randolph in Texas. Designated APT-6, the aircraft flew to Texas from St. Louis Lambert International Airport on December 16, 2026, to support training procedures ahead of targeted initial operational capability in August 2027.",
+      "why_it_matters": "Ongoing airframe deliveries demonstrate steady progress in replacing legacy T-38 trainers to better prepare pilot instruction for fifth-generation operational aircraft.",
+      "category": "industry",
+      "companies": [
+        "Boeing",
+        "Saab",
+        "U.S. Air Force"
+      ],
+      "topics": [
+        "aviation",
+        "procurement"
+      ],
+      "sources": [
+        {
+          "publisher": "Army Recognition",
+          "url": "https://www.armyrecognition.com/news/aerospace-news/2026/u-s-air-force-receives-fourth-next-gen-t-7a-red-hawk-jet-trainer-to-replace-t-38-fleet",
+          "access": "free",
+          "published_at": "2026-12-25T16:18:59+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 75
+    },
+    {
+      "headline": "Continental Aerospace Technologies Acquires AeroTec Engines in Ongoing Aftermarket Expansion",
+      "summary": "Continental Aerospace Technologies announced the acquisition of Nova Scotia-based AeroTec Engines, marking its fourth purchase of an aircraft engine service business since late November. Financial terms of the transaction were not disclosed.",
+      "why_it_matters": "Continental's aggressive buyout spree demonstrates ongoing supply chain and MRO consolidation following its private equity ownership acquisition by Arcline Investment Management.",
+      "category": "industry",
+      "companies": [
+        "Continental Aerospace Technologies",
+        "AeroTec Engines",
+        "Arcline Investment Management"
+      ],
+      "topics": [
+        "MRO",
+        "Mergers and Acquisitions",
+        "Supply Chain",
+        "General Aviation"
+      ],
+      "sources": [
+        {
+          "publisher": "AVweb",
+          "url": "https://avweb.com/aviation-news/continental-acquires-fourth-engine-busines/",
+          "access": "free",
+          "published_at": "2026-12-25T15:13:00+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 75
+    },
+    {
+      "headline": "Air India Deploys New Boeing 787-9 Dreamliners across All Mumbai-New York Routes",
+      "summary": "Air India is deploying its newly delivered Boeing 787-9 Dreamliners across all 10 weekly flights connecting Mumbai with the New York area beginning January 9, 2027. The fleet transition replaces Boeing 777-300ER aircraft and introduces a dedicated Premium Economy cabin on both routes.",
+      "why_it_matters": "The deployment underscores how widebody deliveries enable major airlines to execute cabin product upgrades and re-align long-haul route strategies.",
+      "category": "industry",
+      "companies": [
+        "Air India",
+        "Boeing"
+      ],
+      "topics": [
+        "Fleet Modernization",
+        "Commercial Aviation",
+        "Cabin Interiors"
+      ],
+      "sources": [
+        {
+          "publisher": "INDIA New England News",
+          "url": "https://indianewengland.com/trump-thanks-air-india-for-boeing-purchases-as-airline-expands-dreamliner-service/",
+          "access": "free",
+          "published_at": "2026-12-24T16:20:57+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "The American Bazaar",
+          "url": "https://americanbazaaronline.com/2026/12/24/air-india-rolls-out-new-boeing-787-9-on-all-mumbai-new-york-flights-495328/",
+          "access": "free",
+          "published_at": "2026-12-24T15:55:41+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "indica News",
+          "url": "https://indicanews.com/president-trump-thanks-air-india-for-buying-boeing-aircraft-as-airline-upgrades-mumbai-new-york-flights/",
+          "access": "free",
+          "published_at": "2026-12-24T13:23:21+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 72
+    }
+  ],
+  "coverage_start": "2026-12-24T11:15:48.052842+00:00",
+  "coverage_end": "2026-12-25T17:14:36.774950+00:00",
+  "today_in_a_sentence": "Defense and aerospace developments saw significant momentum, highlighted by the U.S. Defense Department's new 2026 Cyber Strategy establishing a commercial 'Cyber Effects as a Service' model, and Japan proposing a 44% defense budget increase to ¥12.7 trillion. Major military milestones included Turkish Aerospace flying its production-standard KAAN P1 stealth fighter prototype, alongside a proposed $12 billion U.S. space-based missile warning package for Saudi Arabia. In commercial aviation, Boeing achieved 75% completion on 777X certification testing while GE works on an engine seal fix."
+}
