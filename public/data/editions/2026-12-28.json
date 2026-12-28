@@ -1,0 +1,364 @@
+{
+  "date": "2026-12-28",
+  "published_at": "2026-12-28T20:49:03.942207+00:00",
+  "stories": [
+    {
+      "headline": "U.S. Military Executes F-35 Strikes on Cuban Drone and Missile Facilities",
+      "summary": "The U.S. military launched precision strikes using four F-35A Lightning II fighter jets against targets associated with Cuba's unmanned weapons program in Havana. The operation destroyed a military facility and a naval shipyard allegedly housing aerial, surface, and underwater attack drones.",
+      "why_it_matters": "The operational use of F-35 stealth fighters for precision strikes in the Caribbean demonstrates U.S. military readiness to neutralize regional uncrewed threat capabilities near domestic territory.",
+      "category": "industry",
+      "companies": [
+        "Lockheed Martin"
+      ],
+      "topics": [
+        "military operations",
+        "stealth aircraft",
+        "drones",
+        "caribbean"
+      ],
+      "sources": [
+        {
+          "publisher": "Defense News",
+          "url": "https://www.defensenews.com/air/2026/12/28/us-used-refueling-intelligence-fighter-aircraft-in-cuba-strikes/",
+          "access": "unknown",
+          "published_at": "2026-12-28T19:08:23+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
+          "access": "free",
+          "published_at": "2026-12-28T15:00:52+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "UNITED24 Media",
+          "url": "https://united24media.com/world/us-launches-f-35-strikes-on-cuba-over-alleged-drone-and-missile-threat-25599",
+          "access": "free",
+          "published_at": "2026-12-28T08:25:23+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 90
+    },
+    {
+      "headline": "IDF Establishes Autonomous Directorate Targeting Procurement of One Million Drones",
+      "summary": "The Israel Defense Forces launched a new Robotics, Autonomy and Depth Branch led by Maj.-Gen. Dan Goldfus. The directorate aims to procure one million offensive drones by the end of 2028 along with 10,000 ground robots and 1,000 autonomous naval vessels by late 2027.",
+      "why_it_matters": "This organizational restructuring marks a major institutional shift toward mass-fielding low-cost autonomous weapons across multi-domain combat units.",
+      "category": "industry",
+      "companies": [],
+      "topics": [
+        "autonomy",
+        "drones",
+        "robotics",
+        "defense procurement"
+      ],
+      "sources": [
+        {
+          "publisher": "CTech",
+          "url": "https://www.calcalistech.com/ctechnews/article/hjjvjmlg7e",
+          "access": "free",
+          "published_at": "2026-12-28T17:27:00+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "The Jerusalem Post",
+          "url": "https://www.jpost.com/defense-and-tech/article-919602",
+          "access": "free",
+          "published_at": "2026-12-28T16:29:19+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 88
+    },
+    {
+      "headline": "FAA and EASA Restrict Commercial Aviation Operations in Cuban Airspace",
+      "summary": "The Federal Aviation Administration extended restrictions on U.S. commercial flights in Cuban airspace due to safety risks associated with military activity. Concurrently, the European Union Aviation Safety Agency advised European airlines to avoid Cuban airspace at all altitudes until January 4, 2027.",
+      "why_it_matters": "Widespread airspace restrictions force commercial carriers to execute costly route detours, highlight heighten regional air defense risks, and temporarily disrupt Caribbean airline networks.",
+      "category": "industry",
+      "companies": [
+        "American Airlines",
+        "Air Europa",
+        "Lufthansa"
+      ],
+      "topics": [
+        "civil aviation",
+        "airspace restrictions",
+        "faa",
+        "easa"
+      ],
+      "sources": [
+        {
+          "publisher": "UA.NEWS",
+          "url": "https://ua.news/en/dovkolo-svitu/aviareguliator-ssha-prodovzhiv-obmezhennia-dlia-amerikanskikh-reisiv-nad-kuboiu-do-29-grudnia-aerotime",
+          "access": "free",
+          "published_at": "2026-12-28T18:36:38+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "El Constitucional",
+          "url": "https://www.elconstitucional.es/en/international/europe-issues-an-alert-over-the-risk-of-flying-over-cuba-until-january-4-after-the-united-states-attack_12958_102.html",
+          "access": "free",
+          "published_at": "2026-12-28T17:39:31+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
+          "access": "free",
+          "published_at": "2026-12-28T12:22:41+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 85
+    },
+    {
+      "headline": "Pentagon Contracting Delays Create Financial Cash Bottlenecks for Defense Tech Startups",
+      "summary": "Delayed Pentagon procurement cash flows and stopgap funding measures are creating cash shortages for venture-backed defense tech startups waiting for long-term programs of record. Industry representatives and research reports indicate venture-backed defense firms drew less than half a percent of fiscal 2026 hardware procurement funds, driving market consolidation.",
+      "why_it_matters": "Defense tech B2B marketers must pivot messaging from early-stage product demos toward proving production readiness and prime supplier integration to build credibility while military procurement timelines remain stretched.",
+      "category": "industry",
+      "companies": [
+        "Aerospace Industries Association",
+        "Shield AI",
+        "Lockheed Martin",
+        "Anduril"
+      ],
+      "topics": [
+        "defense procurement",
+        "defense tech startups",
+        "venture capital"
+      ],
+      "sources": [
+        {
+          "publisher": "Startup Fortune",
+          "url": "https://startupfortune.com/defense-tech-startups-face-a-shakeout-as-pentagon-orders-fail-to-arrive/",
+          "access": "free",
+          "published_at": "2026-12-28T20:15:17+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 85
+    },
+    {
+      "headline": "Hanwha Systems Secures $124 Million Follow-On Contract for Cheongwang Laser Defense Weapon",
+      "summary": "Hanwha Systems signed a follow-on production agreement worth approximately $124 million with South Korea's Defense Acquisition Program Administration for the Laser Air Defense Weapon Block-I. The directed-energy system offers low operational costs of about $1.50 per shot to counter small uncrewed aerial vehicles.",
+      "why_it_matters": "Expanding operational laser procurement highlights growing global defense demand for low-cost, sustainable counter-drone solutions over traditional ammunition.",
+      "category": "industry",
+      "companies": [
+        "Hanwha Systems"
+      ],
+      "topics": [
+        "directed energy",
+        "counter-uas",
+        "air defense",
+        "south korea"
+      ],
+      "sources": [
+        {
+          "publisher": "Defence Industry Europe",
+          "url": "https://defence-industry.eu/hanwha-systems-wins-124-million-follow-on-contract-for-cheongwang-laser-air-defence-weapon/",
+          "access": "free",
+          "published_at": "2026-12-28T11:36:49+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "defensearabia.com",
+          "url": "https://defensearabia.com/en/cheongwang-production-contract-hanwha-systems/",
+          "access": "free",
+          "published_at": "2026-12-28T06:13:43+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 82
+    },
+    {
+      "headline": "Artemis III Space Launch System Short Stack Rolls to Pad 39B for Tanking Test",
+      "summary": "NASA rolled the Space Launch System rocket in its short stack configuration to Launch Pad 39B at Kennedy Space Center. The test configuration includes the core stage and solid rocket boosters, which will undergo infrastructure integration ahead of propellant loading tests.",
+      "why_it_matters": "This milestone reinforces the ongoing execution of prime lunar exploration infrastructure, validating ground operations for major space agency and defense industrial suppliers involved in deep-space systems.",
+      "category": "industry",
+      "companies": [
+        "NASA",
+        "European Space Agency",
+        "Blue Origin",
+        "SpaceX"
+      ],
+      "topics": [
+        "space exploration",
+        "SLS",
+        "Artemis"
+      ],
+      "sources": [
+        {
+          "publisher": "NASA (.gov)",
+          "url": "https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-rolls-to-pad-for-tanking-test/",
+          "access": "free",
+          "published_at": "2026-12-28T12:40:55+00:00",
+          "kind": "government announcement"
+        }
+      ],
+      "score": 82
+    },
+    {
+      "headline": "U.S. Air Force Contracts Otto Aerospace for Massed Modular Aircraft Program",
+      "summary": "Otto Aerospace secured a contract with the U.S. Air Force and the Defense Innovation Unit to mature its Invictus aircraft for the Massed Modular Aircraft program. The initiative focuses on fielding affordable, long-range uncrewed platforms built with open modular architecture to support high-rate manufacturing.",
+      "why_it_matters": "The award reinforces the Air Force's strategic move away from expensive exquisite platforms in favor of affordable, mass-produced modular uncrewed systems.",
+      "category": "industry",
+      "companies": [
+        "Otto Aerospace"
+      ],
+      "topics": [
+        "uncrewed systems",
+        "defense innovation unit",
+        "u.s. air force",
+        "modular aircraft"
+      ],
+      "sources": [
+        {
+          "publisher": "Defense and Munitions",
+          "url": "https://www.defenseandmunitions.com/news/otto-aerospace-under-contract-with-us-air-force-on-massed-modular-aircraft/",
+          "access": "free",
+          "published_at": "2026-12-28T13:54:37+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 80
+    },
+    {
+      "headline": "Lufthansa Accepts Delivery of First Airbus A350-1000 Widebody in Munich",
+      "summary": "Lufthansa took delivery of its initial Airbus A350-1000 aircraft, configured to seat 300 passengers across four travel classes. The transaction marks the 700th Airbus aircraft delivered to the Lufthansa Group and represents the first of 15 A350-1000s ordered through 2030.",
+      "why_it_matters": "This delivery reinforces Airbus' position in long-haul fleet modernization for major European flag carriers while introducing updated passenger cabin configurations.",
+      "category": "industry",
+      "companies": [
+        "Lufthansa",
+        "Airbus"
+      ],
+      "topics": [
+        "civil aviation",
+        "fleet renewal",
+        "airbus a350"
+      ],
+      "sources": [
+        {
+          "publisher": "https://safariindia.com/",
+          "url": "https://safariindia.com/lufthansas-first-airbus-a350-1000-lands-in-munich/",
+          "access": "free",
+          "published_at": "2026-12-28T08:27:56+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 78
+    },
+    {
+      "headline": "Lufthansa Group Considers Reallocating Airbus A350 Delivery Slots to ITA Airways",
+      "summary": "Lufthansa Group is evaluating a request from portfolio carrier ITA Airways to transfer brand-new Airbus A350-900 delivery slots from its own backlog to support the Italian airline's long-haul growth. The potential reallocation comes as aircraft market availability remains constrained, with new widebody delivery slots largely unavailable until the 2030s.",
+      "why_it_matters": "For commercial aviation marketers, this reallocation strategy highlights how major airline groups leverage existing orderbooks to overcome severe OEM delivery bottlenecks and rapidly scale international route networks for subsidiary brands.",
+      "category": "industry",
+      "companies": [
+        "Lufthansa Group",
+        "ITA Airways",
+        "Airbus"
+      ],
+      "topics": [
+        "widebody delivery slots",
+        "fleet management",
+        "airline integration"
+      ],
+      "sources": [
+        {
+          "publisher": "Dj's Aviation",
+          "url": "https://djsaviation.net/lufthansa-may-remove-more-airbus-a350s/",
+          "access": "free",
+          "published_at": "2026-12-28T02:51:21+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 78
+    },
+    {
+      "headline": "Vietjet Australia Receives First Boeing 737-8 Aircraft Ahead of Commercial Launch",
+      "summary": "Newly established carrier Vietjet Australia received its initial Boeing 737-8 aircraft in Brisbane following a delivery flight from Seattle. Local operator Cherrie Aviation holds a brand licensing agreement to use the Vietnamese airline's name as it prepares for regulatory assessment by Australia's aviation safety authority.",
+      "why_it_matters": "The entry of a brand-licensed operator into Australia's highly concentrated domestic airline market tests whether established global aviation brand equity can lower customer acquisition barriers for new regional entrants.",
+      "category": "industry",
+      "companies": [
+        "Boeing",
+        "Vietjet Australia",
+        "Cherrie Aviation"
+      ],
+      "topics": [
+        "fleet delivery",
+        "brand licensing",
+        "commercial aviation"
+      ],
+      "sources": [
+        {
+          "publisher": "Airline Ratings",
+          "url": "https://www.airlineratings.com/articles/vietjet-australia-name-confirmed-as-first-737-aircraft-arrives-confirming-its-vietjet-livery-and-name",
+          "access": "free",
+          "published_at": "2026-12-28T09:52:02+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 75
+    },
+    {
+      "headline": "Forafric Global Completes All-Share Acquisition of Moroccan Defense Platform AL NASR",
+      "summary": "Forafric Global finalized its acquisition of AL NASR Industries & Systems through an all-share transaction, establishing a domestic defense platform in Morocco. AL NASR currently holds minority interests in two licensed Moroccan defense manufacturing companies.",
+      "why_it_matters": "The deal reflects international industrial consolidation aimed at building localized military manufacturing infrastructure aligned with national defense production targets.",
+      "category": "industry",
+      "companies": [
+        "Forafric Global",
+        "AL NASR"
+      ],
+      "topics": [
+        "m&a",
+        "morocco",
+        "defense manufacturing"
+      ],
+      "sources": [
+        {
+          "publisher": "Quantisnow",
+          "url": "https://www.quantisnow.com/insight/forafric-global-completes-acquisition-of-al-nasr-putting-defense-at-6840784",
+          "access": "free",
+          "published_at": "2026-12-28T12:08:32+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "grafa.com (related reading)",
+          "url": "https://grafa.com/en/news/united-states/forafric-global-completes-al-nasr-defense-acquisition-morocco",
+          "access": "paywalled",
+          "kind": "supplemental reading; full text not accessed",
+          "published_at": "2026-12-28T17:26:00+00:00",
+          "used_as_evidence": false
+        }
+      ],
+      "score": 72
+    },
+    {
+      "headline": "IAQG Releases Updated IA9100:2026 Management Standard for Aerospace and Defense",
+      "summary": "The International Aerospace Quality Group published IA9100:2026, marking the first standard developed entirely using its internal digital processes and writing ecosystem. The updated baseline prepares global aviation, space, and defense suppliers for an anticipated system transition plan releasing in 2027.",
+      "why_it_matters": "Supply chain quality certifications serve as critical qualification hurdles; suppliers must realign their operational positioning to demonstrate early compliance with the updated baseline across international A&D procurement channels.",
+      "category": "industry",
+      "companies": [
+        "IAQG"
+      ],
+      "topics": [
+        "quality standards",
+        "supply chain",
+        "aerospace manufacturing"
+      ],
+      "sources": [
+        {
+          "publisher": "Aerospace Manufacturing and Design",
+          "url": "https://www.aerospacemanufacturinganddesign.com/news/iaqg-publishes-ia9100-2026-standard/",
+          "access": "free",
+          "published_at": "2026-12-28T07:00:00+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 72
+    }
+  ],
+  "coverage_start": "2026-12-25T11:14:36.774950+00:00",
+  "coverage_end": "2026-12-28T20:49:03.942207+00:00",
+  "today_in_a_sentence": "Military operations and defense procurement saw major developments as U.S. F-35s struck Cuban drone facilities, leading aviation regulators like the FAA and EASA to restrict commercial flights in Cuban airspace. Concurrently, the IDF established a new autonomy directorate to procure one million offensive drones by 2028. Meanwhile, defense tech startups face cash bottlenecks from Pentagon procurement delays, even as companies like Hanwha Systems and Otto Aerospace secured significant hardware contracts."
+}
