@@ -1,0 +1,325 @@
+{
+  "date": "2026-12-29",
+  "published_at": "2026-12-29T17:59:54.500177+00:00",
+  "stories": [
+    {
+      "headline": "RTX's Raytheon Completes $53 Million Expansion of Andover Radar Manufacturing Facility",
+      "summary": "Raytheon, an RTX business, has completed a 23,000ft2 expansion of its Andover, Massachusetts, facility. Supported by a $53 million capital investment, the project accelerates production of the Lower Tier Air and Missile Sensor, or LTAMDS, to meet growing global demand.",
+      "why_it_matters": "The expanded manufacturing capacity strengthens industrial base scaling for the LTAMDS radar program, providing a critical operational milestone for defense buyers managing integrated air and missile defense deployment schedules.",
+      "category": "industry",
+      "companies": [
+        "Raytheon",
+        "RTX"
+      ],
+      "topics": [
+        "Manufacturing",
+        "Defense Procurement",
+        "Radar Systems"
+      ],
+      "sources": [
+        {
+          "publisher": "Defense and Munitions",
+          "url": "https://www.defenseandmunitions.com/news/rtx-raytheon-completes-53-million-dollar-expansion-of-massachusetts-radar-manufacturing-facility/",
+          "access": "free",
+          "published_at": "2026-12-29T13:52:30+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 85
+    },
+    {
+      "headline": "U.S. Army Issues Solicitation for Maneuver-Short Range Air Defense Increment 4 Mobile Capabilities",
+      "summary": "The Army has issued a solicitation for its Maneuver-Short Range Air Defense Increment 4 program that seeks technologies that can shoot down enemy drones and other aircraft. Mounted and dismounted light maneuver forces currently lack a dedicated, mobile air defense capability to counter modern aerial threats, creating a significant survivability gap on the battlefield.",
+      "why_it_matters": "This formal solicitation signals light maneuver priorities and pallet-based system requirements that alter procurement opportunities for mobile counter-drone technologies.",
+      "category": "industry",
+      "companies": [],
+      "topics": [
+        "Procurement",
+        "Drones",
+        "Air Defense"
+      ],
+      "sources": [
+        {
+          "publisher": "DefenseScoop",
+          "url": "https://defensescoop.com/2026/12/29/army-solicitation-mshorad-increment-4-air-defense-system/",
+          "access": "free",
+          "published_at": "2026-12-29T16:47:26+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 85
+    },
+    {
+      "headline": "NASA Rolls Artemis III SLS Short Stack to Launch Complex 39B for Hydrogen Umbilical Tanking Test",
+      "summary": "NASA rolled the Artemis III Space Launch System rocket to Launch Complex 39B at Kennedy Space Center on Monday, Dec. 28, arriving at the pad at approximately 4 p.m. EST. Next week, launch teams will conduct a pad fueling test to verify the performance of redesigned quick-disconnect interfaces for the liquid hydrogen umbilical line.",
+      "why_it_matters": "This cryogenic propellant test marks a vital hardware validation milestone for resolving legacy hydrogen leaks ahead of full vehicle integration.",
+      "category": "industry",
+      "companies": [
+        "NASA"
+      ],
+      "topics": [
+        "Space",
+        "Launch Vehicles",
+        "Artemis"
+      ],
+      "sources": [
+        {
+          "publisher": "SatNews Publishers",
+          "url": "https://satnews.com/2026/12/29/nasa-rolls-out-artemis-iii-sls-short-stack-to-launch-complex-39b-for-fueling-test/",
+          "access": "free",
+          "published_at": "2026-12-29T17:20:49+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "NASA (.gov)",
+          "url": "https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-arrives-at-pad-for-tanking-test/",
+          "access": "free",
+          "published_at": "2026-12-28T23:09:48+00:00",
+          "kind": "government announcement"
+        }
+      ],
+      "score": 83
+    },
+    {
+      "headline": "China Southern Shareholders Approve Landmark Order for 137 Airbus A320neo Jets",
+      "summary": "China Southern Airlines shareholders have formally approved a massive purchase of 137 Airbus A320neo-family aircraft, clearing the final corporate hurdle for one of the largest narrowbody fleet expansions in Asian aviation history. Under the approved agreement, initially signed in April 2026 with a combined catalog value of approximately $21.4 billion, the mainline carrier will receive 102 aircraft between 2028 and 2032.",
+      "why_it_matters": "The shareholder approval locks in massive multi-year narrowbody production commitments for Airbus across Asian markets, shaping customer fleet diversification strategies and long-term delivery backlogs.",
+      "category": "industry",
+      "companies": [
+        "Airbus",
+        "China Southern Airlines",
+        "Xiamen Airlines"
+      ],
+      "topics": [
+        "Commercial Aviation",
+        "Aircraft Orders",
+        "Supply Chain"
+      ],
+      "sources": [
+        {
+          "publisher": "Aviation News.eu",
+          "url": "https://aviationnews.eu/news/2026/12/china-southern-shareholders-approve-landmark-order-for-137-airbus-a320neo-jets/",
+          "access": "free",
+          "published_at": "2026-12-29T08:56:27+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "Dj's Aviation",
+          "url": "https://djsaviation.net/order-for-137-airbus-a320neos-has-been-approved/",
+          "access": "free",
+          "published_at": "2026-12-29T05:00:38+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 82
+    },
+    {
+      "headline": "Second KAAN-1 Stealth Fighter Prototype Completes Maiden Flight in Serial Production Tests",
+      "summary": "The second prototype of Turkey's stealth fighter jet took off near Ankara for a 15-minute flight as part of serial production tests. The successful maiden flight of the second KAAN-1 stealth fighter prototype, manufactured by Turkish Aerospace, marks a significant and important step toward transitioning the aircraft into serial production.",
+      "why_it_matters": "Demonstrating consecutive prototype flights highlights the accelerating maturity of fifth-generation fighter manufacturing initiatives outside traditional Western supplier bases.",
+      "category": "industry",
+      "companies": [
+        "Turkish Aerospace"
+      ],
+      "topics": [
+        "Aviation",
+        "Fighter Jets",
+        "Manufacturing"
+      ],
+      "sources": [
+        {
+          "publisher": "Israel Defense",
+          "url": "https://www.israeldefense.co.il/en/node/74712",
+          "access": "free",
+          "published_at": "2026-12-29T12:00:10+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "ssbulten.com.tr",
+          "url": "https://ssbulten.com.tr/en/gundem/detay/kaan-fighter-jet-p1-prototype-flight-draws-international-media-attention--34180",
+          "access": "free",
+          "published_at": "2026-12-29T10:51:46+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 82
+    },
+    {
+      "headline": "Israel's Military Initiates Major Procurement Push for 10,000 Ground Robots and 1,000 Autonomous Naval Vessels",
+      "summary": "Israel's military is beginning a robotics procurement push aimed at acquiring approximately 10,000 ground robots and 1,000 autonomous naval vessels, according to a December 28 report by CTech. Procurement would emphasize relatively simple, low-cost systems, most manufactured in Israel and others produced abroad through partnerships with Israeli companies.",
+      "why_it_matters": "The aggressive acquisition targets outline concrete operational scale and autonomy requirements for unmanned systems suppliers targeting defense modernization programs in the region.",
+      "category": "industry",
+      "companies": [],
+      "topics": [
+        "Autonomous Systems",
+        "Robotics",
+        "Defense Procurement"
+      ],
+      "sources": [
+        {
+          "publisher": "Digg",
+          "url": "https://digg.com/tech/q7255qo9",
+          "access": "free",
+          "published_at": "2026-12-29T17:14:27+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 80
+    },
+    {
+      "headline": "FAA Mandates Wing Inspections for Boeing 757 Aircraft Following Fastener Cracking Reports",
+      "summary": "The FAA published a new airworthiness directive Monday requiring wing inspections on certain Boeing 757-200 aircraft modified to accommodate scimitar blended winglets. Since September, the FAA has received 13 reports of cracks around fastener holes near wing access panels installed as part of a winglet modification developed by Aviation Partners Boeing.",
+      "why_it_matters": "This airworthiness directive establishes immediate compliance obligations and MRO scheduling impacts for operators running modified 757-200 airframes.",
+      "category": "industry",
+      "companies": [
+        "Boeing",
+        "Aviation Partners Boeing"
+      ],
+      "topics": [
+        "Aviation",
+        "Regulatory",
+        "Maintenance"
+      ],
+      "sources": [
+        {
+          "publisher": "AVweb",
+          "url": "https://avweb.com/aviation-news/faa-boeing-757-wing-inspections/",
+          "access": "free",
+          "published_at": "2026-12-29T17:29:00+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 80
+    },
+    {
+      "headline": "US Department of Defense Removes Memory Maker CXMT from Chinese Military Companies List",
+      "summary": "The Department of Defense removed Chinese memory maker CXMT from its list of Chinese military companies on Dec. 28, 2026. The move could ease one hurdle for Apple, which has sought Chinese memory suppliers during an ongoing memory shortage.",
+      "why_it_matters": "Removing the memory maker from the blocklist alters regulatory compliance and procurement restrictions, though upcoming statutory prohibitions will continue to restrict federal sourcing of electronic products containing covered semiconductors.",
+      "category": "industry",
+      "companies": [],
+      "topics": [
+        "Semiconductors",
+        "Regulatory Compliance",
+        "Supply Chain"
+      ],
+      "sources": [
+        {
+          "publisher": "news.lavx.hu",
+          "url": "https://news.lavx.hu/article/dod-removes-potential-apple-memory-supplier-cxmt-from-military-blocklist",
+          "access": "free",
+          "published_at": "2026-12-28T22:45:58+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "XenoSpectrum",
+          "url": "https://xenospectrum.com/en/cxmt-1260h-list-removal-procurement/",
+          "access": "free",
+          "published_at": "2026-12-28T20:40:52+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 79
+    },
+    {
+      "headline": "SpaceX Falcon 9 to Launch U.S. Space Force USSF-494 Mission for Space Data Network Backbone",
+      "summary": "A West Coast Falcon 9 launch for the U.S. Space force scheduled for Tuesday will close out SpaceX's year in orbital spaceflight. The USSF-494 mission will carry a series of satellites into low Earth orbit as part of the U.S. Space Force's Space Data Network Backbone.",
+      "why_it_matters": "This mission demonstrates ongoing military optical communication deployment schedules and closes out a high-cadence operational year for national security payloads.",
+      "category": "industry",
+      "companies": [
+        "SpaceX"
+      ],
+      "topics": [
+        "Space",
+        "Launch Services",
+        "Satellites"
+      ],
+      "sources": [
+        {
+          "publisher": "Spaceflight Now",
+          "url": "https://spaceflightnow.com/2026/12/29/live-coverage-spacex-falcon-9-to-launch-data-satellite-for-u-s-space-force/",
+          "access": "free",
+          "published_at": "2026-12-29T17:56:06+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 79
+    },
+    {
+      "headline": "ASELSAN Signs $549.3 Million in Serial Production Contracts with TUSAŞ",
+      "summary": "Turkish defense electronics company ASELSAN has signed contracts worth a combined $549,294,621 with Turkish Aerospace Industries (TUSAŞ) for serial production. The contracts cover avionics, communications, radar, electro-optical, electronic warfare, navigation and guidance systems, with TUSAŞ as the customer.",
+      "why_it_matters": "The large serial production commitment deepens defense electronics supply integration for domestic platforms, though the lack of disclosed schedules complicates revenue timing for market analysts.",
+      "category": "industry",
+      "companies": [
+        "ASELSAN",
+        "TUSAŞ"
+      ],
+      "topics": [
+        "Defense Electronics",
+        "Avionics",
+        "Supply Chain"
+      ],
+      "sources": [
+        {
+          "publisher": "ClashReport",
+          "url": "https://clashreport.com/defense/articles/aselsan-signs-549-3-million-serial-production-contracts-with-tusas-n6is9kjf0mk",
+          "access": "free",
+          "published_at": "2026-12-29T10:37:00+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 78
+    },
+    {
+      "headline": "U.S. Air Force Awards $83.4 Million Contract for Lightweight Next-Generation Fighter Pilot Helmets",
+      "summary": "The U.S. Air Force has awarded an $83.4 million contract to LIFT Airborne Technologies to build its AV2.2 Next Generation Fixed Wing Helmet, beginning the replacement of the legacy HGU-55/P flight helmet worn by aviators for more than four decades. Over the 10-year contract window, the company will continue refining the helmet while producing up to 16,000 units for fixed-wing aircrews.",
+      "why_it_matters": "The contract establishes long-term modernization timelines and aircrew equipment supply requirements aimed at alleviating chronic neck strain and addressing anthropometric sizing gaps for fighter pilots.",
+      "category": "industry",
+      "companies": [
+        "LIFT Airborne Technologies"
+      ],
+      "topics": [
+        "Defense Procurement",
+        "Aircrew Equipment",
+        "Modernization"
+      ],
+      "sources": [
+        {
+          "publisher": "Military.com",
+          "url": "https://www.military.com/air-force-awards-83-4-million-contract-for-lightweight-next-generation-fighter-pilot-helmets",
+          "access": "free",
+          "published_at": "2026-12-29T17:33:54+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 76
+    },
+    {
+      "headline": "U.S. Air Force Extends Production of BQM-167A Target Drones in $84.6 Million Contract Modification",
+      "summary": "The U.S. Air Force has raised the ceiling on a contract with Kratos by $84.6 million, allowing the company to keep building the BQM-167A, a jet-powered drone that serves as a live target when American pilots and engineers test air-to-air missiles. The modification brings the total potential value of the contract to about $458.7 million, up from $374 million, according to a U.S. Department of War announcement published Monday.",
+      "why_it_matters": "The contract modification sustains long-term production and support lines for critical live-fire test targets through 2032, securing supplier positioning for ongoing missile evaluation programs.",
+      "category": "industry",
+      "companies": [
+        "Kratos",
+        "Kratos Unmanned Aerial Systems"
+      ],
+      "topics": [
+        "Drones",
+        "Defense Procurement",
+        "Missile Testing"
+      ],
+      "sources": [
+        {
+          "publisher": "The Defence Blog",
+          "url": "https://defence-blog.com/u-s-air-force-extends-production-of-bqm-167a-target-drones/",
+          "access": "free",
+          "published_at": "2026-12-29T08:41:23+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 75
+    }
+  ],
+  "coverage_start": "2026-12-28T14:49:03.942207+00:00",
+  "coverage_end": "2026-12-29T17:59:54.500177+00:00",
+  "today_in_a_sentence": "Defense and aerospace updates feature Raytheon completing a $53 million radar facility expansion in Massachusetts and the U.S. Army issuing a solicitation for Maneuver-Short Range Air Defense Increment 4 mobile capabilities. Meanwhile, China Southern Airlines shareholders approved a landmark order for 137 Airbus A320neo jets."
+}
