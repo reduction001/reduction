@@ -1,0 +1,339 @@
+{
+  "date": "2026-12-30",
+  "published_at": "2026-12-30T22:30:23.706740+00:00",
+  "stories": [
+    {
+      "headline": "Turkey Removes S-400 Systems and Formally Notifies Pentagon to Reopen F-35 Access",
+      "summary": "Turkey's Russian-made S-400 long-range air and missile defense systems have left the country, according to an announcement from the Turkish Defense Ministry. A letter regarding the departure of the systems was sent by Turkish Defense Minister Yasar Guler to U.S. Secretary of Defense Pete Hegseth.",
+      "why_it_matters": "The physical departure of the Russian hardware satisfies a key U.S. statutory condition to potentially lift CAATSA sanctions and clear the path for Turkey to rejoin the F-35 fighter jet program.",
+      "category": "industry",
+      "companies": [
+        "Lockheed Martin"
+      ],
+      "topics": [
+        "F-35",
+        "air defense",
+        "sanctions",
+        "Turkey",
+        "international defense procurement"
+      ],
+      "sources": [
+        {
+          "publisher": "Türkiye Today",
+          "url": "https://www.turkiyetoday.com/nation/turkiye-removes-s-400-systems-notifies-us-in-writing-3235546",
+          "access": "free",
+          "published_at": "2026-12-30T07:53:38+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "AeroTime",
+          "url": "https://www.aerotime.aero/articles/turkey-russian-s-400-defense-systems-f-35-access",
+          "access": "free",
+          "published_at": "2026-12-30T14:38:19+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "Defense News",
+          "url": "https://www.defensenews.com/global/europe/2026/12/30/turkey-confirms-departure-of-russian-air-defense-system-at-heart-of-f-35-dispute/",
+          "access": "unknown",
+          "published_at": "2026-12-30T12:01:16+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 88
+    },
+    {
+      "headline": "Archer Aviation Completes Acquisition of Boeing Units Insitu, Wisk, and SkyGrid",
+      "summary": "Archer Aviation closed an all-stock transaction in December to acquire Boeing subsidiaries Insitu, Wisk Aero, and SkyGrid. The deal issued 155 million Class A shares and 64 million warrants, adding over $200 million in annual defense revenue from Insitu to Archer's pre-revenue air-taxi business.",
+      "why_it_matters": "The acquisition gives an electric air-taxi developer immediate defense contract cash flow and autonomous software capabilities while civil air-taxi certification remains pending.",
+      "category": "industry",
+      "companies": [
+        "Archer Aviation",
+        "Boeing",
+        "Insitu",
+        "Wisk Aero",
+        "SkyGrid"
+      ],
+      "topics": [
+        "M&A",
+        "autonomy",
+        "defense industry",
+        "eVTOL"
+      ],
+      "sources": [
+        {
+          "publisher": "Avi-Go",
+          "url": "https://avi-go.com/news/articles/be3d3a5d3814296bbe5bb4b83038e495",
+          "access": "free",
+          "published_at": "2026-12-30T08:46:43+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 85
+    },
+    {
+      "headline": "Neros Deploys Bandit Counter-Shahed Interceptor Drone to SOCOM, Marine Corps, and Ukraine",
+      "summary": "Robotic defense company Neros announced that it has begun shipping its new Bandit interceptor drone to warfighters in Ukraine, U.S. Special Operations Command, and the U.S. Marine Corps. The company brought the product from a blank sheet exercise to end-user delivery in less than nine months.",
+      "why_it_matters": "The operational delivery highlights rapid development timelines for low-cost, high-speed autonomous counter-UAS systems engineered to defeat threat drones via direct collision.",
+      "category": "industry",
+      "companies": [
+        "Neros"
+      ],
+      "topics": [
+        "counter-UAS",
+        "drones",
+        "autonomous systems",
+        "SOCOM",
+        "Marine Corps"
+      ],
+      "sources": [
+        {
+          "publisher": "Defense News",
+          "url": "https://www.defensenews.com/industry/techwatch/2026/12/30/socom-marines-get-autonomous-drone-killer-that-can-take-out-shaheds/",
+          "access": "unknown",
+          "published_at": "2026-12-30T19:36:07+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "Military Times",
+          "url": "https://www.militarytimes.com/industry/techwatch/2026/12/30/socom-marines-get-autonomous-drone-killer-that-can-take-out-shaheds/",
+          "access": "free",
+          "published_at": "2026-12-30T19:36:07+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 82
+    },
+    {
+      "headline": "Airbus Plans Operational Restructuring to End Annual Year-End Delivery Surges",
+      "summary": "Commercial business CEO Lars Wagner intends to rework Airbus's production schedule over the next two years to smooth out aircraft deliveries across quarters. The plane maker is aiming to deliver around 870 commercial jets this year despite persistent industrial supply chain bottlenecks.",
+      "why_it_matters": "A smoothed production cadence aims to stabilize factory operations and cash flow while mitigating persistent supply chain disruptions for major aerospace suppliers.",
+      "category": "industry",
+      "companies": [
+        "Airbus"
+      ],
+      "topics": [
+        "manufacturing",
+        "supply chain",
+        "commercial aviation"
+      ],
+      "sources": [
+        {
+          "publisher": "The Air Current",
+          "url": "https://theaircurrent.com/aircraft-production/airbus-boeing-embraer-end-2026-december-delivery-crush/",
+          "access": "free",
+          "published_at": "2026-12-30T16:09:08+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 82
+    },
+    {
+      "headline": "Raytheon Wins $137.4M U.S. Navy Contract for F/A-18 Radar Warning Receiver Support",
+      "summary": "Raytheon has received a U.S. Navy contract worth up to $137.44 million to provide long-term logistics and sustainment support for the AN/ALR-67(V)3 radar warning receiver installed on F/A-18 aircraft. The firm-fixed-price requirements supply contract establishes a performance period running through December 2031.",
+      "why_it_matters": "The sole-source award secures long-term performance-based logistics and obsolescence management for RTX's Raytheon business across the Navy's frontline carrier-based electronic warfare fleet.",
+      "category": "industry",
+      "companies": [
+        "Raytheon",
+        "RTX"
+      ],
+      "topics": [
+        "sustainment",
+        "radar warning receiver",
+        "electronic warfare",
+        "naval aviation",
+        "defense contracts"
+      ],
+      "sources": [
+        {
+          "publisher": "The Defense Watch",
+          "url": "https://thedefensewatch.com/aerospace-aviation/raytheon-137m-navy-alr-67v3-contract/",
+          "access": "free",
+          "published_at": "2026-12-30T05:26:58+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 78
+    },
+    {
+      "headline": "AerCap and Air Europa Form Joint Venture to Finance Up to 17 Airbus A350s",
+      "summary": "AerCap and Air Europa signed an agreement to establish a 50:50 joint venture to finance up to 17 new Airbus A350-900 aircraft. The structure covers up to 15 A350s from Air Europa's orderbook delivering between 2032 and 2034, plus options for two aircraft delivering in 2028.",
+      "why_it_matters": "The equity venture illustrates novel financing models allowing carriers to retain long-term asset ownership while securing lessor capital for widebody fleet additions.",
+      "category": "industry",
+      "companies": [
+        "AerCap",
+        "Air Europa",
+        "Airbus"
+      ],
+      "topics": [
+        "aircraft finance",
+        "commercial aviation",
+        "widebody jets"
+      ],
+      "sources": [
+        {
+          "publisher": "PR Newswire",
+          "url": "https://www.prnewswire.com/news-releases/aercap-and-air-europa-to-establish-joint-venture-to-finance-up-to-17-airbus-a350-aircraft-302976505.html",
+          "access": "free",
+          "published_at": "2026-12-30T21:00:00+00:00",
+          "kind": "distributed press release"
+        }
+      ],
+      "score": 78
+    },
+    {
+      "headline": "Hanwha Aerospace Ships First Production Batch of Indigenous Cheongeom Anti-Tank Missiles",
+      "summary": "Hanwha Aerospace held a shipment ceremony to mark the delivery of the first production batch of the indigenous Cheongeom anti-tank guided missile to the South Korean military. The missile features a wired fiber-optic data link designed to resist electronic jamming and is built for deployment on the Light Armed Helicopter.",
+      "why_it_matters": "The delivery signifies the start of operational deployment for South Korea's self-developed air-to-ground guided missile program, supporting the nation's defense technology self-reliance strategy.",
+      "category": "industry",
+      "companies": [
+        "Hanwha Aerospace"
+      ],
+      "topics": [
+        "anti-tank missiles",
+        "guided weapons",
+        "South Korea",
+        "defense manufacturing",
+        "fiber-optic guidance"
+      ],
+      "sources": [
+        {
+          "publisher": "finance.biggo.com",
+          "url": "https://finance.biggo.com/news/ddad7238-ade0-4cdd-ae08-4fe6b04a85fb",
+          "access": "free",
+          "published_at": "2026-12-30T01:55:00+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "Businesskorea",
+          "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284937",
+          "access": "free",
+          "published_at": "2026-12-30T01:02:49+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 77
+    },
+    {
+      "headline": "Icelandair Exercises Options for Four Additional Airbus A321XLRs",
+      "summary": "Icelandair has exercised purchase rights for four additional Airbus A321XLR jets, expanding its firm order backlog for the long-range narrowbody model to 17. The four newly added aircraft are scheduled for delivery in 2031 and 2032 as part of the airline's long-term fleet modernization strategy.",
+      "why_it_matters": "The expanded commitment highlights continued transatlantic airline demand for long-range single-aisle aircraft to access expanded international routes efficiently.",
+      "category": "industry",
+      "companies": [
+        "Airbus",
+        "Icelandair"
+      ],
+      "topics": [
+        "commercial aviation",
+        "aircraft orders",
+        "fleet modernization"
+      ],
+      "sources": [
+        {
+          "publisher": "Dj's Aviation",
+          "url": "https://djsaviation.net/icelandair-buys-more-airbus-a321xlrs/",
+          "access": "free",
+          "published_at": "2026-12-30T18:20:59+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "Aviation24.be",
+          "url": "https://www.aviation24.be/airlines/icelandair/icelandair-orders-four-additional-airbus-a321xlr-aircraft/",
+          "access": "free",
+          "published_at": "2026-12-30T17:21:47+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "AeroTime",
+          "url": "https://www.aerotime.aero/articles/icelandair-airbus-a321xlr-order-purchase-rights",
+          "access": "free",
+          "published_at": "2026-12-30T15:36:23+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 75
+    },
+    {
+      "headline": "U.S. Navy Executes 201st Successful Test Launch of Trident II D5 Ballistic Missile",
+      "summary": "A U.S. Navy Ohio-class ballistic-missile submarine test-launched an unarmed Trident II D5 missile, marking 201 successful test launches for the weapon system. The flight was managed by the Navy's Strategic Systems Programs office as part of a recurring schedule to verify system reliability.",
+      "why_it_matters": "The routine operational test validates the sea-based leg of the U.S. nuclear triad as the Navy plans to sustain the Trident II D5 aboard existing Ohio-class and upcoming Columbia-class submarines.",
+      "category": "industry",
+      "companies": [
+        "Lockheed Martin"
+      ],
+      "topics": [
+        "ballistic missiles",
+        "Trident II D5",
+        "sea-based deterrent",
+        "U.S. Navy",
+        "strategic readiness"
+      ],
+      "sources": [
+        {
+          "publisher": "Overt Defense -",
+          "url": "https://www.overtdefense.com/2026/12/30/u-s-navy-completes-201st-successful-trident-ii-d5-ballistic-missile-launch/",
+          "access": "free",
+          "published_at": "2026-12-30T15:00:59+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 74
+    },
+    {
+      "headline": "Lufthansa Schedules 2027 Phase-Out for Boeing 747-400 and Airbus A340-300 Fleets",
+      "summary": "Lufthansa plans to retire its Boeing 747-400 and Airbus A340-300 passenger aircraft in 2027 to lower operating costs and fuel burn. The four-engine aircraft retirements are part of a broader fleet modernization transitioning long-haul operations to modern twin-engine jets.",
+      "why_it_matters": "The accelerated exit of legacy four-engine widebodies impacts engine aftermarket MRO demand while accelerating airline adoption of twin-engine alternatives.",
+      "category": "industry",
+      "companies": [
+        "Lufthansa",
+        "Boeing",
+        "Airbus"
+      ],
+      "topics": [
+        "commercial aviation",
+        "fleet modernization",
+        "sustainability"
+      ],
+      "sources": [
+        {
+          "publisher": "Aerospace Global News",
+          "url": "https://aerospaceglobalnews.com/news/lufthansa-retires-boeing-747-400-airbus-a340-300/",
+          "access": "free",
+          "published_at": "2026-12-30T15:06:00+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 74
+    },
+    {
+      "headline": "U.S. Navy Awards Triumph Gear Systems $33.5M Sole-Source Order for V-22 Actuator Repairs",
+      "summary": "Triumph Gear Systems Inc. received a $33.56 million firm-fixed-price delivery order from the U.S. Navy to repair mechanical actuators for the V-22 Osprey tiltrotor fleet. Work under the sole-source award will be performed at the company's facility in Park City, Utah, with completion targeted by April 2027.",
+      "why_it_matters": "The contract demonstrates ongoing requirements for specialized mechanical component maintenance to maintain operational readiness across the joint-service V-22 fleet.",
+      "category": "industry",
+      "companies": [
+        "Triumph Group",
+        "Triumph Gear Systems"
+      ],
+      "topics": [
+        "sustainment",
+        "V-22 Osprey",
+        "actuators",
+        "naval aviation",
+        "sole-source procurement"
+      ],
+      "sources": [
+        {
+          "publisher": "The Defense Watch",
+          "url": "https://thedefensewatch.com/aerospace-aviation/navy-triumph-gear-systems-v22-osprey-actuator-repair/",
+          "access": "free",
+          "published_at": "2026-12-30T05:38:05+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 72
+    }
+  ],
+  "coverage_start": "2026-12-29T11:59:54.500177+00:00",
+  "coverage_end": "2026-12-30T22:30:23.706740+00:00",
+  "today_in_a_sentence": "Defense developments take center stage as Turkey has removed its S-400 defense systems and notified the Pentagon to reopen F-35 access. Meanwhile, Neros began shipping its new Bandit interceptor drone to Ukraine, SOCOM, and the Marine Corps. Additionally, Archer Aviation closed an all-stock deal to acquire Boeing units Insitu, Wisk, and SkyGrid."
+}
