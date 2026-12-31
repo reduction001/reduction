@@ -1,0 +1,331 @@
+{
+  "date": "2026-12-31",
+  "published_at": "2026-12-31T17:54:11.697529+00:00",
+  "stories": [
+    {
+      "headline": "Russian Electronic Warfare Jams Ukrainian Starshield Links Amid Satellite Constellation Shortfalls",
+      "summary": "Ukrainian officials reported that new Russian electronic warfare systems have severed front-line satellite links used by Ukrainian drones, rendering military Starshield terminals unstable. The disruptions and recent Starlink speed caps have amplified European efforts to develop autonomous low Earth orbit constellations independent of U.S. control.",
+      "why_it_matters": "The operational vulnerability of commercial mega-constellations highlights pressing defense requirements for resilient, jam-resistant satellite communications architectures across contested battlespaces.",
+      "category": "industry",
+      "companies": [
+        "SpaceX",
+        "Eutelsat"
+      ],
+      "topics": [
+        "electronic warfare",
+        "satellite communications",
+        "space systems",
+        "unmanned systems"
+      ],
+      "sources": [
+        {
+          "publisher": "Defense News",
+          "url": "https://www.defensenews.com/global/europe/2026/12/31/slowed-by-spacex-jammed-by-russia-ukraine-and-allies-need-a-starlink-satellite-substitute-fast/",
+          "access": "unknown",
+          "published_at": "2026-12-31T17:45:10+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 86
+    },
+    {
+      "headline": "Raytheon Wins $548.5M Navy Contract for 12 Growler Next Generation Jammer Shipsets",
+      "summary": "The U.S. Navy has awarded Raytheon a $548.5 million full-rate production Lot 6 contract for 12 Next Generation Jammer Mid-Band Extended shipsets, covering 10 for the service and two for the Royal Australian Air Force. Work on the electronic attack pods will take place primarily in Forest, Mississippi, and McKinney, Texas, with completion expected in July 2031.",
+      "why_it_matters": "Reduction analysis: The award cements Raytheon's long-term production stream on the EA-18G electronic warfare upgrade while underscoring sustained allied co-procurement demand from Australia.",
+      "category": "industry",
+      "companies": [
+        "Raytheon",
+        "RTX"
+      ],
+      "topics": [
+        "contracts",
+        "electronic warfare",
+        "naval aviation"
+      ],
+      "sources": [
+        {
+          "publisher": "The Defense Post",
+          "url": "https://thedefensepost.com/2026/12/31/raytheon-navy-growler-jammer/",
+          "access": "free",
+          "published_at": "2026-12-31T10:08:03+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 85
+    },
+    {
+      "headline": "DARPA Seeks Concepts for In-Situ Asteroid Mining to Produce Storable Rocket Propellant",
+      "summary": "DARPA has initiated a call for concepts to harvest carbonaceous near-Earth asteroids and manufacture storable rocket propellant at orbital depots. Proposed extraction architectures must demonstrate a credible path toward producing fuel at the point of need for less than $10,000 per kilogram.",
+      "why_it_matters": "Demonstrating cost-effective in-space propellant extraction would fundamentally transform cislunar logistics and long-duration space mission economics by drastically reducing terrestrial launch mass requirements.",
+      "category": "industry",
+      "companies": [
+        "DARPA",
+        "AstroForge"
+      ],
+      "topics": [
+        "space exploration",
+        "propellant",
+        "in-situ resource utilization",
+        "defense research"
+      ],
+      "sources": [
+        {
+          "publisher": "Defense News",
+          "url": "https://www.defensenews.com/space/2026/12/31/darpa-explores-mining-asteroids-for-rocket-propellant/",
+          "access": "unknown",
+          "published_at": "2026-12-31T16:40:53+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 82
+    },
+    {
+      "headline": "President Signs Supersonic Aviation Modernization Act Setting Two-Year FAA Rule Deadline",
+      "summary": "President Donald Trump has signed the Supersonic Aviation Modernization Act into law, directing the FAA to issue a final rule establishing a noise-based certification standard for civil supersonic flight over land within two years. However, the 1973 ban on civil supersonic operations over the country remains in effect until the agency completes the rule by the December 30, 2028 statutory deadline.",
+      "why_it_matters": "Reduction analysis: The enacted legislation establishes a formal regulatory timeline that civil airframe and propulsion manufacturers must design against to legalize overland supersonic routes.",
+      "category": "industry",
+      "companies": [
+        "FAA",
+        "NASA"
+      ],
+      "topics": [
+        "commercial aviation",
+        "regulation",
+        "supersonic flight"
+      ],
+      "sources": [
+        {
+          "publisher": "AVweb",
+          "url": "https://avweb.com/aviation-news/trump-signs-supersonic-flight-legislation/",
+          "access": "free",
+          "published_at": "2026-12-31T15:13:46+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "Legis1",
+          "url": "https://legis1.com/news/supersonic-flight-ban-law-signed-but-the-1973",
+          "access": "free",
+          "published_at": "2026-12-31T16:10:32+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "AeroTime",
+          "url": "https://www.aerotime.aero/articles/trump-passes-supersonic-flight-law",
+          "access": "free",
+          "published_at": "2026-12-31T11:27:52+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 80
+    },
+    {
+      "headline": "Skyband M100 Iridium PNT Unit Receives FAA Approval for Embraer Praetor and Legacy Jets",
+      "summary": "Skyband Systems has secured an initial FAA supplemental type certificate for its receive-only M100 unit on Embraer Legacy 450/500 and Praetor 500/600 business jets. The device leverages the Iridium low Earth orbit constellation to cross-check aircraft positioning and alert crews to GPS interference, though it remains limited to situational awareness rather than en-route navigation.",
+      "why_it_matters": "As global GPS jamming and spoofing incidents escalate across business aviation routes, certified non-GNSS positioning hardware offers an immediate cross-check layer using existing onboard satellite antennas.",
+      "category": "industry",
+      "companies": [
+        "Skyband Systems",
+        "Iridium",
+        "Embraer"
+      ],
+      "topics": [
+        "avionics",
+        "business aviation",
+        "FAA certification",
+        "electronic warfare",
+        "navigation"
+      ],
+      "sources": [
+        {
+          "publisher": "Avi-Go",
+          "url": "https://avi-go.com/news/articles/5c7cfed253344a1a5185a5d0fedaa5de",
+          "access": "free",
+          "published_at": "2026-12-31T04:54:45+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 79
+    },
+    {
+      "headline": "Turkish Airlines Restructures Fleet Plan with 25 A350-1000s and 10 Additional A350F Freighters",
+      "summary": "Turkish Airlines has publicly disclosed a board decision to convert 25 Airbus A350-900 orders into larger A350-1000s, bringing its commitment for the flagship passenger variant to 40 jets. The airline also exercised purchase options to add 10 A350F dedicated freighters, expanding its firm order backlog for the cargo model from five to 15.",
+      "why_it_matters": "Reduction analysis: The order adjustment shows long-haul network carriers prioritizing maximum twin-aisle gauge and dedicated freight capacity over medium-widebody airframes in response to delivery constraints.",
+      "category": "industry",
+      "companies": [
+        "Airbus",
+        "Turkish Airlines"
+      ],
+      "topics": [
+        "commercial aviation",
+        "aircraft orders",
+        "widebody aircraft"
+      ],
+      "sources": [
+        {
+          "publisher": "Dj's Aviation",
+          "url": "https://djsaviation.net/turkish-airlines-buys-a350-1000s-a350fs/",
+          "access": "free",
+          "published_at": "2026-12-31T06:24:42+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "AeroTime",
+          "url": "https://www.aerotime.aero/articles/turkish-airlines-reshapes-airbus-order-switches-25-a350-900s-to-a350-1000s",
+          "access": "free",
+          "published_at": "2026-12-31T13:22:48+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "Air Data News",
+          "url": "https://www.airdatanews.com/turkish-airlines-triples-a350-f-order-and-increases-a350-1000-commitment-to-40-jets/",
+          "access": "free",
+          "published_at": "2026-12-31T08:20:58+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 78
+    },
+    {
+      "headline": "KAI Delivers Eighth KF-21 Fighter to Meet First-Year Production Target for South Korea",
+      "summary": "Korea Aerospace Industries delivered its eighth production KF-21 Boramae fighter jet to the Republic of Korea Air Force, fulfilling its planned 2026 delivery volume within 99 days of its initial handover. Concurrently, KAI formalized a revised contract setting system development costs at roughly $5.0 billion, reflecting a 15.7 percent reduction below the original figure.",
+      "why_it_matters": "Reduction analysis: Achieving on-schedule delivery while cutting development expenditures strengthens KAI's competitive positioning against Western primes for upcoming international 4.5-generation fighter export campaigns.",
+      "category": "industry",
+      "companies": [
+        "Korea Aerospace Industries",
+        "Republic of Korea Air Force"
+      ],
+      "topics": [
+        "military aviation",
+        "procurement",
+        "fighter jets"
+      ],
+      "sources": [
+        {
+          "publisher": "The Defense Post",
+          "url": "https://thedefensepost.com/2026/12/31/south-korea-kf-21-delivery/",
+          "access": "free",
+          "published_at": "2026-12-31T15:05:59+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "BigGo Finance",
+          "url": "https://finance.biggo.com/news/cfdde2e5-915c-4a84-8645-8d757f86276e",
+          "access": "free",
+          "published_at": "2026-12-31T06:55:00+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 75
+    },
+    {
+      "headline": "Aviation Medication Transparency Act Mandates Public FAA Drug Registry by December 2027",
+      "summary": "The President has signed the Aviation Medication Transparency Act of 2026, requiring the Federal Aviation Administration to publish a public list of certified medications for pilots and air traffic controllers by December 30, 2027. The law directs the agency to catalog approved, conditional, and disallowed treatments on its MedXPress platform to streamline medical certifications while shielding the FAA from reliance liability.",
+      "why_it_matters": "Establishing transparent medical clearance standards directly addresses persistent regulatory certification backlogs that delay commercial pilot and controller pipelines.",
+      "category": "industry",
+      "companies": [
+        "FAA",
+        "AOPA",
+        "ALPA"
+      ],
+      "topics": [
+        "civil aviation",
+        "FAA regulation",
+        "aerospace workforce",
+        "pilot training"
+      ],
+      "sources": [
+        {
+          "publisher": "Legis1",
+          "url": "https://legis1.com/news/pilot-medication-list-faa-given-one-year-to",
+          "access": "free",
+          "published_at": "2026-12-31T16:50:32+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 75
+    },
+    {
+      "headline": "JetZero Applies for FAA Type Certification for Z4 Blended-Wing Commercial Airliner",
+      "summary": "JetZero has submitted its formal type certification application to the Federal Aviation Administration for its planned 250-seat Z4 blended-wing airliner. The submission locks in baseline safety standards for a multi-year engineering review as the manufacturer targets a 50 percent cut in fuel burn and entry into service by 2030.",
+      "why_it_matters": "Reduction analysis: The regulatory filing shifts blended-wing transport configurations from conceptual wind-tunnel studies into active FAA compliance scrutiny, presenting a disruptive platform challenge to traditional tube-and-wing OEMs.",
+      "category": "industry",
+      "companies": [
+        "JetZero",
+        "FAA"
+      ],
+      "topics": [
+        "commercial aviation",
+        "certification",
+        "sustainable aviation"
+      ],
+      "sources": [
+        {
+          "publisher": "Avi-Go",
+          "url": "https://avi-go.com/news/articles/bb2ee60a571ba25dbe12ef7cc81d9c50",
+          "access": "free",
+          "published_at": "2026-12-31T06:15:11+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 74
+    },
+    {
+      "headline": "AFWERX Awards Overwatch Imaging $1.9M to Integrate Autonomous Sensor Software on Special Ops Aircraft",
+      "summary": "The U.S. Air Force innovation unit AFWERX has awarded Overwatch Imaging a $1.9 million SBIR Direct-to-Phase II contract to deploy its Automated Sensor Operator software onto fixed-wing Special Operations Forces aircraft. The platform-agnostic software suite automates electro-optical and infrared search, detection, tracking, and target recognition to reduce airborne crew workloads.",
+      "why_it_matters": "The program reflects growing Air Force investments into edge AI autonomy that can convert legacy aerial optical sensors into self-operating tracking systems without major hardware redesigns.",
+      "category": "industry",
+      "companies": [
+        "Overwatch Imaging",
+        "AFWERX",
+        "U.S. Air Force"
+      ],
+      "topics": [
+        "artificial intelligence",
+        "electro-optical sensors",
+        "special operations",
+        "contracts"
+      ],
+      "sources": [
+        {
+          "publisher": "Unmanned Systems Technology",
+          "url": "https://www.unmannedsystemstechnology.com/2026/12/overwatch-imaging-awarded-1-9-million-contract-to-integrate-autonomous-sensor-software-on-special-operations-aircraft/",
+          "access": "free",
+          "published_at": "2026-12-31T05:47:44+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 74
+    },
+    {
+      "headline": "Textron Aviation Receives EASA Validation for Cessna Citation Ascend Business Jet",
+      "summary": "Textron Aviation has achieved European Union Aviation Safety Agency validation for the Cessna Citation Ascend, clearing the midsize business jet for customer deliveries across Europe. The latest evolution of the Citation 560XL platform incorporates Garmin G5000 avionics with autothrottles and Pratt & Whitney Canada PW545D engines.",
+      "why_it_matters": "Reduction analysis: Securing European certification unlocks access to a key corporate and charter market for Textron's updated midsize airframe while driving engine deliveries for Pratt & Whitney Canada.",
+      "category": "industry",
+      "companies": [
+        "Textron",
+        "Textron Aviation",
+        "EASA",
+        "Garmin",
+        "Pratt & Whitney"
+      ],
+      "topics": [
+        "business aviation",
+        "certification",
+        "propulsion"
+      ],
+      "sources": [
+        {
+          "publisher": "Aerospace Manufacturing and Design",
+          "url": "https://www.aerospacemanufacturinganddesign.com/news/cessna-citation-ascend-achieves-easa-validation/",
+          "access": "free",
+          "published_at": "2026-12-31T07:00:00+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 70
+    }
+  ],
+  "coverage_start": "2026-12-30T16:30:23.706740+00:00",
+  "coverage_end": "2026-12-31T17:54:11.697529+00:00",
+  "today_in_a_sentence": "Major defense and aerospace developments span critical front-line technology and long-term regulatory frameworks. While Russian electronic warfare severed Ukrainian Starshield links, the U.S. Navy awarded Raytheon $548.5 million for Next Generation Jammer shipsets. Concurrently, new legislation directs the FAA to set noise-based standards for overland civil supersonic flight and mandate a certified medication registry for aviation personnel."
+}

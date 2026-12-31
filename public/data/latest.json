@@ -1,339 +1,331 @@
 {
-  "date": "2026-12-30",
-  "published_at": "2026-12-30T22:30:23.706740+00:00",
+  "date": "2026-12-31",
+  "published_at": "2026-12-31T17:54:11.697529+00:00",
   "stories": [
     {
-      "headline": "Turkey Removes S-400 Systems and Formally Notifies Pentagon to Reopen F-35 Access",
-      "summary": "Turkey's Russian-made S-400 long-range air and missile defense systems have left the country, according to an announcement from the Turkish Defense Ministry. A letter regarding the departure of the systems was sent by Turkish Defense Minister Yasar Guler to U.S. Secretary of Defense Pete Hegseth.",
-      "why_it_matters": "The physical departure of the Russian hardware satisfies a key U.S. statutory condition to potentially lift CAATSA sanctions and clear the path for Turkey to rejoin the F-35 fighter jet program.",
+      "headline": "Russian Electronic Warfare Jams Ukrainian Starshield Links Amid Satellite Constellation Shortfalls",
+      "summary": "Ukrainian officials reported that new Russian electronic warfare systems have severed front-line satellite links used by Ukrainian drones, rendering military Starshield terminals unstable. The disruptions and recent Starlink speed caps have amplified European efforts to develop autonomous low Earth orbit constellations independent of U.S. control.",
+      "why_it_matters": "The operational vulnerability of commercial mega-constellations highlights pressing defense requirements for resilient, jam-resistant satellite communications architectures across contested battlespaces.",
       "category": "industry",
       "companies": [
-        "Lockheed Martin"
+        "SpaceX",
+        "Eutelsat"
       ],
       "topics": [
-        "F-35",
-        "air defense",
-        "sanctions",
-        "Turkey",
-        "international defense procurement"
-      ],
-      "sources": [
-        {
-          "publisher": "Türkiye Today",
-          "url": "https://www.turkiyetoday.com/nation/turkiye-removes-s-400-systems-notifies-us-in-writing-3235546",
-          "access": "free",
-          "published_at": "2026-12-30T07:53:38+00:00",
-          "kind": "reporting"
-        },
-        {
-          "publisher": "AeroTime",
-          "url": "https://www.aerotime.aero/articles/turkey-russian-s-400-defense-systems-f-35-access",
-          "access": "free",
-          "published_at": "2026-12-30T14:38:19+00:00",
-          "kind": "reporting"
-        },
-        {
-          "publisher": "Defense News",
-          "url": "https://www.defensenews.com/global/europe/2026/12/30/turkey-confirms-departure-of-russian-air-defense-system-at-heart-of-f-35-dispute/",
-          "access": "unknown",
-          "published_at": "2026-12-30T12:01:16+00:00",
-          "kind": "reporting"
-        }
-      ],
-      "score": 88
-    },
-    {
-      "headline": "Archer Aviation Completes Acquisition of Boeing Units Insitu, Wisk, and SkyGrid",
-      "summary": "Archer Aviation closed an all-stock transaction in December to acquire Boeing subsidiaries Insitu, Wisk Aero, and SkyGrid. The deal issued 155 million Class A shares and 64 million warrants, adding over $200 million in annual defense revenue from Insitu to Archer's pre-revenue air-taxi business.",
-      "why_it_matters": "The acquisition gives an electric air-taxi developer immediate defense contract cash flow and autonomous software capabilities while civil air-taxi certification remains pending.",
-      "category": "industry",
-      "companies": [
-        "Archer Aviation",
-        "Boeing",
-        "Insitu",
-        "Wisk Aero",
-        "SkyGrid"
-      ],
-      "topics": [
-        "M&A",
-        "autonomy",
-        "defense industry",
-        "eVTOL"
-      ],
-      "sources": [
-        {
-          "publisher": "Avi-Go",
-          "url": "https://avi-go.com/news/articles/be3d3a5d3814296bbe5bb4b83038e495",
-          "access": "free",
-          "published_at": "2026-12-30T08:46:43+00:00",
-          "kind": "reporting"
-        }
-      ],
-      "score": 85
-    },
-    {
-      "headline": "Neros Deploys Bandit Counter-Shahed Interceptor Drone to SOCOM, Marine Corps, and Ukraine",
-      "summary": "Robotic defense company Neros announced that it has begun shipping its new Bandit interceptor drone to warfighters in Ukraine, U.S. Special Operations Command, and the U.S. Marine Corps. The company brought the product from a blank sheet exercise to end-user delivery in less than nine months.",
-      "why_it_matters": "The operational delivery highlights rapid development timelines for low-cost, high-speed autonomous counter-UAS systems engineered to defeat threat drones via direct collision.",
-      "category": "industry",
-      "companies": [
-        "Neros"
-      ],
-      "topics": [
-        "counter-UAS",
-        "drones",
-        "autonomous systems",
-        "SOCOM",
-        "Marine Corps"
+        "electronic warfare",
+        "satellite communications",
+        "space systems",
+        "unmanned systems"
       ],
       "sources": [
         {
           "publisher": "Defense News",
-          "url": "https://www.defensenews.com/industry/techwatch/2026/12/30/socom-marines-get-autonomous-drone-killer-that-can-take-out-shaheds/",
+          "url": "https://www.defensenews.com/global/europe/2026/12/31/slowed-by-spacex-jammed-by-russia-ukraine-and-allies-need-a-starlink-satellite-substitute-fast/",
           "access": "unknown",
-          "published_at": "2026-12-30T19:36:07+00:00",
-          "kind": "reporting"
-        },
-        {
-          "publisher": "Military Times",
-          "url": "https://www.militarytimes.com/industry/techwatch/2026/12/30/socom-marines-get-autonomous-drone-killer-that-can-take-out-shaheds/",
-          "access": "free",
-          "published_at": "2026-12-30T19:36:07+00:00",
+          "published_at": "2026-12-31T17:45:10+00:00",
           "kind": "reporting"
         }
       ],
-      "score": 82
+      "score": 86
     },
     {
-      "headline": "Airbus Plans Operational Restructuring to End Annual Year-End Delivery Surges",
-      "summary": "Commercial business CEO Lars Wagner intends to rework Airbus's production schedule over the next two years to smooth out aircraft deliveries across quarters. The plane maker is aiming to deliver around 870 commercial jets this year despite persistent industrial supply chain bottlenecks.",
-      "why_it_matters": "A smoothed production cadence aims to stabilize factory operations and cash flow while mitigating persistent supply chain disruptions for major aerospace suppliers.",
-      "category": "industry",
-      "companies": [
-        "Airbus"
-      ],
-      "topics": [
-        "manufacturing",
-        "supply chain",
-        "commercial aviation"
-      ],
-      "sources": [
-        {
-          "publisher": "The Air Current",
-          "url": "https://theaircurrent.com/aircraft-production/airbus-boeing-embraer-end-2026-december-delivery-crush/",
-          "access": "free",
-          "published_at": "2026-12-30T16:09:08+00:00",
-          "kind": "reporting"
-        }
-      ],
-      "score": 82
-    },
-    {
-      "headline": "Raytheon Wins $137.4M U.S. Navy Contract for F/A-18 Radar Warning Receiver Support",
-      "summary": "Raytheon has received a U.S. Navy contract worth up to $137.44 million to provide long-term logistics and sustainment support for the AN/ALR-67(V)3 radar warning receiver installed on F/A-18 aircraft. The firm-fixed-price requirements supply contract establishes a performance period running through December 2031.",
-      "why_it_matters": "The sole-source award secures long-term performance-based logistics and obsolescence management for RTX's Raytheon business across the Navy's frontline carrier-based electronic warfare fleet.",
+      "headline": "Raytheon Wins $548.5M Navy Contract for 12 Growler Next Generation Jammer Shipsets",
+      "summary": "The U.S. Navy has awarded Raytheon a $548.5 million full-rate production Lot 6 contract for 12 Next Generation Jammer Mid-Band Extended shipsets, covering 10 for the service and two for the Royal Australian Air Force. Work on the electronic attack pods will take place primarily in Forest, Mississippi, and McKinney, Texas, with completion expected in July 2031.",
+      "why_it_matters": "Reduction analysis: The award cements Raytheon's long-term production stream on the EA-18G electronic warfare upgrade while underscoring sustained allied co-procurement demand from Australia.",
       "category": "industry",
       "companies": [
         "Raytheon",
         "RTX"
       ],
       "topics": [
-        "sustainment",
-        "radar warning receiver",
+        "contracts",
         "electronic warfare",
-        "naval aviation",
-        "defense contracts"
+        "naval aviation"
       ],
       "sources": [
         {
-          "publisher": "The Defense Watch",
-          "url": "https://thedefensewatch.com/aerospace-aviation/raytheon-137m-navy-alr-67v3-contract/",
+          "publisher": "The Defense Post",
+          "url": "https://thedefensepost.com/2026/12/31/raytheon-navy-growler-jammer/",
           "access": "free",
-          "published_at": "2026-12-30T05:26:58+00:00",
+          "published_at": "2026-12-31T10:08:03+00:00",
           "kind": "reporting"
         }
       ],
-      "score": 78
+      "score": 85
     },
     {
-      "headline": "AerCap and Air Europa Form Joint Venture to Finance Up to 17 Airbus A350s",
-      "summary": "AerCap and Air Europa signed an agreement to establish a 50:50 joint venture to finance up to 17 new Airbus A350-900 aircraft. The structure covers up to 15 A350s from Air Europa's orderbook delivering between 2032 and 2034, plus options for two aircraft delivering in 2028.",
-      "why_it_matters": "The equity venture illustrates novel financing models allowing carriers to retain long-term asset ownership while securing lessor capital for widebody fleet additions.",
+      "headline": "DARPA Seeks Concepts for In-Situ Asteroid Mining to Produce Storable Rocket Propellant",
+      "summary": "DARPA has initiated a call for concepts to harvest carbonaceous near-Earth asteroids and manufacture storable rocket propellant at orbital depots. Proposed extraction architectures must demonstrate a credible path toward producing fuel at the point of need for less than $10,000 per kilogram.",
+      "why_it_matters": "Demonstrating cost-effective in-space propellant extraction would fundamentally transform cislunar logistics and long-duration space mission economics by drastically reducing terrestrial launch mass requirements.",
       "category": "industry",
       "companies": [
-        "AerCap",
-        "Air Europa",
-        "Airbus"
+        "DARPA",
+        "AstroForge"
       ],
       "topics": [
-        "aircraft finance",
-        "commercial aviation",
-        "widebody jets"
+        "space exploration",
+        "propellant",
+        "in-situ resource utilization",
+        "defense research"
       ],
       "sources": [
         {
-          "publisher": "PR Newswire",
-          "url": "https://www.prnewswire.com/news-releases/aercap-and-air-europa-to-establish-joint-venture-to-finance-up-to-17-airbus-a350-aircraft-302976505.html",
-          "access": "free",
-          "published_at": "2026-12-30T21:00:00+00:00",
-          "kind": "distributed press release"
-        }
-      ],
-      "score": 78
-    },
-    {
-      "headline": "Hanwha Aerospace Ships First Production Batch of Indigenous Cheongeom Anti-Tank Missiles",
-      "summary": "Hanwha Aerospace held a shipment ceremony to mark the delivery of the first production batch of the indigenous Cheongeom anti-tank guided missile to the South Korean military. The missile features a wired fiber-optic data link designed to resist electronic jamming and is built for deployment on the Light Armed Helicopter.",
-      "why_it_matters": "The delivery signifies the start of operational deployment for South Korea's self-developed air-to-ground guided missile program, supporting the nation's defense technology self-reliance strategy.",
-      "category": "industry",
-      "companies": [
-        "Hanwha Aerospace"
-      ],
-      "topics": [
-        "anti-tank missiles",
-        "guided weapons",
-        "South Korea",
-        "defense manufacturing",
-        "fiber-optic guidance"
-      ],
-      "sources": [
-        {
-          "publisher": "finance.biggo.com",
-          "url": "https://finance.biggo.com/news/ddad7238-ade0-4cdd-ae08-4fe6b04a85fb",
-          "access": "free",
-          "published_at": "2026-12-30T01:55:00+00:00",
-          "kind": "reporting"
-        },
-        {
-          "publisher": "Businesskorea",
-          "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284937",
-          "access": "free",
-          "published_at": "2026-12-30T01:02:49+00:00",
+          "publisher": "Defense News",
+          "url": "https://www.defensenews.com/space/2026/12/31/darpa-explores-mining-asteroids-for-rocket-propellant/",
+          "access": "unknown",
+          "published_at": "2026-12-31T16:40:53+00:00",
           "kind": "reporting"
         }
       ],
-      "score": 77
+      "score": 82
     },
     {
-      "headline": "Icelandair Exercises Options for Four Additional Airbus A321XLRs",
-      "summary": "Icelandair has exercised purchase rights for four additional Airbus A321XLR jets, expanding its firm order backlog for the long-range narrowbody model to 17. The four newly added aircraft are scheduled for delivery in 2031 and 2032 as part of the airline's long-term fleet modernization strategy.",
-      "why_it_matters": "The expanded commitment highlights continued transatlantic airline demand for long-range single-aisle aircraft to access expanded international routes efficiently.",
+      "headline": "President Signs Supersonic Aviation Modernization Act Setting Two-Year FAA Rule Deadline",
+      "summary": "President Donald Trump has signed the Supersonic Aviation Modernization Act into law, directing the FAA to issue a final rule establishing a noise-based certification standard for civil supersonic flight over land within two years. However, the 1973 ban on civil supersonic operations over the country remains in effect until the agency completes the rule by the December 30, 2028 statutory deadline.",
+      "why_it_matters": "Reduction analysis: The enacted legislation establishes a formal regulatory timeline that civil airframe and propulsion manufacturers must design against to legalize overland supersonic routes.",
       "category": "industry",
       "companies": [
-        "Airbus",
-        "Icelandair"
+        "FAA",
+        "NASA"
       ],
       "topics": [
         "commercial aviation",
-        "aircraft orders",
-        "fleet modernization"
+        "regulation",
+        "supersonic flight"
       ],
       "sources": [
         {
-          "publisher": "Dj's Aviation",
-          "url": "https://djsaviation.net/icelandair-buys-more-airbus-a321xlrs/",
+          "publisher": "AVweb",
+          "url": "https://avweb.com/aviation-news/trump-signs-supersonic-flight-legislation/",
           "access": "free",
-          "published_at": "2026-12-30T18:20:59+00:00",
+          "published_at": "2026-12-31T15:13:46+00:00",
           "kind": "reporting"
         },
         {
-          "publisher": "Aviation24.be",
-          "url": "https://www.aviation24.be/airlines/icelandair/icelandair-orders-four-additional-airbus-a321xlr-aircraft/",
+          "publisher": "Legis1",
+          "url": "https://legis1.com/news/supersonic-flight-ban-law-signed-but-the-1973",
           "access": "free",
-          "published_at": "2026-12-30T17:21:47+00:00",
+          "published_at": "2026-12-31T16:10:32+00:00",
           "kind": "reporting"
         },
         {
           "publisher": "AeroTime",
-          "url": "https://www.aerotime.aero/articles/icelandair-airbus-a321xlr-order-purchase-rights",
+          "url": "https://www.aerotime.aero/articles/trump-passes-supersonic-flight-law",
           "access": "free",
-          "published_at": "2026-12-30T15:36:23+00:00",
+          "published_at": "2026-12-31T11:27:52+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 80
+    },
+    {
+      "headline": "Skyband M100 Iridium PNT Unit Receives FAA Approval for Embraer Praetor and Legacy Jets",
+      "summary": "Skyband Systems has secured an initial FAA supplemental type certificate for its receive-only M100 unit on Embraer Legacy 450/500 and Praetor 500/600 business jets. The device leverages the Iridium low Earth orbit constellation to cross-check aircraft positioning and alert crews to GPS interference, though it remains limited to situational awareness rather than en-route navigation.",
+      "why_it_matters": "As global GPS jamming and spoofing incidents escalate across business aviation routes, certified non-GNSS positioning hardware offers an immediate cross-check layer using existing onboard satellite antennas.",
+      "category": "industry",
+      "companies": [
+        "Skyband Systems",
+        "Iridium",
+        "Embraer"
+      ],
+      "topics": [
+        "avionics",
+        "business aviation",
+        "FAA certification",
+        "electronic warfare",
+        "navigation"
+      ],
+      "sources": [
+        {
+          "publisher": "Avi-Go",
+          "url": "https://avi-go.com/news/articles/5c7cfed253344a1a5185a5d0fedaa5de",
+          "access": "free",
+          "published_at": "2026-12-31T04:54:45+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 79
+    },
+    {
+      "headline": "Turkish Airlines Restructures Fleet Plan with 25 A350-1000s and 10 Additional A350F Freighters",
+      "summary": "Turkish Airlines has publicly disclosed a board decision to convert 25 Airbus A350-900 orders into larger A350-1000s, bringing its commitment for the flagship passenger variant to 40 jets. The airline also exercised purchase options to add 10 A350F dedicated freighters, expanding its firm order backlog for the cargo model from five to 15.",
+      "why_it_matters": "Reduction analysis: The order adjustment shows long-haul network carriers prioritizing maximum twin-aisle gauge and dedicated freight capacity over medium-widebody airframes in response to delivery constraints.",
+      "category": "industry",
+      "companies": [
+        "Airbus",
+        "Turkish Airlines"
+      ],
+      "topics": [
+        "commercial aviation",
+        "aircraft orders",
+        "widebody aircraft"
+      ],
+      "sources": [
+        {
+          "publisher": "Dj's Aviation",
+          "url": "https://djsaviation.net/turkish-airlines-buys-a350-1000s-a350fs/",
+          "access": "free",
+          "published_at": "2026-12-31T06:24:42+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "AeroTime",
+          "url": "https://www.aerotime.aero/articles/turkish-airlines-reshapes-airbus-order-switches-25-a350-900s-to-a350-1000s",
+          "access": "free",
+          "published_at": "2026-12-31T13:22:48+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "Air Data News",
+          "url": "https://www.airdatanews.com/turkish-airlines-triples-a350-f-order-and-increases-a350-1000-commitment-to-40-jets/",
+          "access": "free",
+          "published_at": "2026-12-31T08:20:58+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 78
+    },
+    {
+      "headline": "KAI Delivers Eighth KF-21 Fighter to Meet First-Year Production Target for South Korea",
+      "summary": "Korea Aerospace Industries delivered its eighth production KF-21 Boramae fighter jet to the Republic of Korea Air Force, fulfilling its planned 2026 delivery volume within 99 days of its initial handover. Concurrently, KAI formalized a revised contract setting system development costs at roughly $5.0 billion, reflecting a 15.7 percent reduction below the original figure.",
+      "why_it_matters": "Reduction analysis: Achieving on-schedule delivery while cutting development expenditures strengthens KAI's competitive positioning against Western primes for upcoming international 4.5-generation fighter export campaigns.",
+      "category": "industry",
+      "companies": [
+        "Korea Aerospace Industries",
+        "Republic of Korea Air Force"
+      ],
+      "topics": [
+        "military aviation",
+        "procurement",
+        "fighter jets"
+      ],
+      "sources": [
+        {
+          "publisher": "The Defense Post",
+          "url": "https://thedefensepost.com/2026/12/31/south-korea-kf-21-delivery/",
+          "access": "free",
+          "published_at": "2026-12-31T15:05:59+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "BigGo Finance",
+          "url": "https://finance.biggo.com/news/cfdde2e5-915c-4a84-8645-8d757f86276e",
+          "access": "free",
+          "published_at": "2026-12-31T06:55:00+00:00",
           "kind": "reporting"
         }
       ],
       "score": 75
     },
     {
-      "headline": "U.S. Navy Executes 201st Successful Test Launch of Trident II D5 Ballistic Missile",
-      "summary": "A U.S. Navy Ohio-class ballistic-missile submarine test-launched an unarmed Trident II D5 missile, marking 201 successful test launches for the weapon system. The flight was managed by the Navy's Strategic Systems Programs office as part of a recurring schedule to verify system reliability.",
-      "why_it_matters": "The routine operational test validates the sea-based leg of the U.S. nuclear triad as the Navy plans to sustain the Trident II D5 aboard existing Ohio-class and upcoming Columbia-class submarines.",
+      "headline": "Aviation Medication Transparency Act Mandates Public FAA Drug Registry by December 2027",
+      "summary": "The President has signed the Aviation Medication Transparency Act of 2026, requiring the Federal Aviation Administration to publish a public list of certified medications for pilots and air traffic controllers by December 30, 2027. The law directs the agency to catalog approved, conditional, and disallowed treatments on its MedXPress platform to streamline medical certifications while shielding the FAA from reliance liability.",
+      "why_it_matters": "Establishing transparent medical clearance standards directly addresses persistent regulatory certification backlogs that delay commercial pilot and controller pipelines.",
       "category": "industry",
       "companies": [
-        "Lockheed Martin"
+        "FAA",
+        "AOPA",
+        "ALPA"
       ],
       "topics": [
-        "ballistic missiles",
-        "Trident II D5",
-        "sea-based deterrent",
-        "U.S. Navy",
-        "strategic readiness"
+        "civil aviation",
+        "FAA regulation",
+        "aerospace workforce",
+        "pilot training"
       ],
       "sources": [
         {
-          "publisher": "Overt Defense -",
-          "url": "https://www.overtdefense.com/2026/12/30/u-s-navy-completes-201st-successful-trident-ii-d5-ballistic-missile-launch/",
+          "publisher": "Legis1",
+          "url": "https://legis1.com/news/pilot-medication-list-faa-given-one-year-to",
           "access": "free",
-          "published_at": "2026-12-30T15:00:59+00:00",
+          "published_at": "2026-12-31T16:50:32+00:00",
           "kind": "reporting"
         }
       ],
-      "score": 74
+      "score": 75
     },
     {
-      "headline": "Lufthansa Schedules 2027 Phase-Out for Boeing 747-400 and Airbus A340-300 Fleets",
-      "summary": "Lufthansa plans to retire its Boeing 747-400 and Airbus A340-300 passenger aircraft in 2027 to lower operating costs and fuel burn. The four-engine aircraft retirements are part of a broader fleet modernization transitioning long-haul operations to modern twin-engine jets.",
-      "why_it_matters": "The accelerated exit of legacy four-engine widebodies impacts engine aftermarket MRO demand while accelerating airline adoption of twin-engine alternatives.",
+      "headline": "JetZero Applies for FAA Type Certification for Z4 Blended-Wing Commercial Airliner",
+      "summary": "JetZero has submitted its formal type certification application to the Federal Aviation Administration for its planned 250-seat Z4 blended-wing airliner. The submission locks in baseline safety standards for a multi-year engineering review as the manufacturer targets a 50 percent cut in fuel burn and entry into service by 2030.",
+      "why_it_matters": "Reduction analysis: The regulatory filing shifts blended-wing transport configurations from conceptual wind-tunnel studies into active FAA compliance scrutiny, presenting a disruptive platform challenge to traditional tube-and-wing OEMs.",
       "category": "industry",
       "companies": [
-        "Lufthansa",
-        "Boeing",
-        "Airbus"
+        "JetZero",
+        "FAA"
       ],
       "topics": [
         "commercial aviation",
-        "fleet modernization",
-        "sustainability"
+        "certification",
+        "sustainable aviation"
       ],
       "sources": [
         {
-          "publisher": "Aerospace Global News",
-          "url": "https://aerospaceglobalnews.com/news/lufthansa-retires-boeing-747-400-airbus-a340-300/",
+          "publisher": "Avi-Go",
+          "url": "https://avi-go.com/news/articles/bb2ee60a571ba25dbe12ef7cc81d9c50",
           "access": "free",
-          "published_at": "2026-12-30T15:06:00+00:00",
+          "published_at": "2026-12-31T06:15:11+00:00",
           "kind": "reporting"
         }
       ],
       "score": 74
     },
     {
-      "headline": "U.S. Navy Awards Triumph Gear Systems $33.5M Sole-Source Order for V-22 Actuator Repairs",
-      "summary": "Triumph Gear Systems Inc. received a $33.56 million firm-fixed-price delivery order from the U.S. Navy to repair mechanical actuators for the V-22 Osprey tiltrotor fleet. Work under the sole-source award will be performed at the company's facility in Park City, Utah, with completion targeted by April 2027.",
-      "why_it_matters": "The contract demonstrates ongoing requirements for specialized mechanical component maintenance to maintain operational readiness across the joint-service V-22 fleet.",
+      "headline": "AFWERX Awards Overwatch Imaging $1.9M to Integrate Autonomous Sensor Software on Special Ops Aircraft",
+      "summary": "The U.S. Air Force innovation unit AFWERX has awarded Overwatch Imaging a $1.9 million SBIR Direct-to-Phase II contract to deploy its Automated Sensor Operator software onto fixed-wing Special Operations Forces aircraft. The platform-agnostic software suite automates electro-optical and infrared search, detection, tracking, and target recognition to reduce airborne crew workloads.",
+      "why_it_matters": "The program reflects growing Air Force investments into edge AI autonomy that can convert legacy aerial optical sensors into self-operating tracking systems without major hardware redesigns.",
       "category": "industry",
       "companies": [
-        "Triumph Group",
-        "Triumph Gear Systems"
+        "Overwatch Imaging",
+        "AFWERX",
+        "U.S. Air Force"
       ],
       "topics": [
-        "sustainment",
-        "V-22 Osprey",
-        "actuators",
-        "naval aviation",
-        "sole-source procurement"
+        "artificial intelligence",
+        "electro-optical sensors",
+        "special operations",
+        "contracts"
       ],
       "sources": [
         {
-          "publisher": "The Defense Watch",
-          "url": "https://thedefensewatch.com/aerospace-aviation/navy-triumph-gear-systems-v22-osprey-actuator-repair/",
+          "publisher": "Unmanned Systems Technology",
+          "url": "https://www.unmannedsystemstechnology.com/2026/12/overwatch-imaging-awarded-1-9-million-contract-to-integrate-autonomous-sensor-software-on-special-operations-aircraft/",
           "access": "free",
-          "published_at": "2026-12-30T05:38:05+00:00",
+          "published_at": "2026-12-31T05:47:44+00:00",
           "kind": "reporting"
         }
       ],
-      "score": 72
+      "score": 74
+    },
+    {
+      "headline": "Textron Aviation Receives EASA Validation for Cessna Citation Ascend Business Jet",
+      "summary": "Textron Aviation has achieved European Union Aviation Safety Agency validation for the Cessna Citation Ascend, clearing the midsize business jet for customer deliveries across Europe. The latest evolution of the Citation 560XL platform incorporates Garmin G5000 avionics with autothrottles and Pratt & Whitney Canada PW545D engines.",
+      "why_it_matters": "Reduction analysis: Securing European certification unlocks access to a key corporate and charter market for Textron's updated midsize airframe while driving engine deliveries for Pratt & Whitney Canada.",
+      "category": "industry",
+      "companies": [
+        "Textron",
+        "Textron Aviation",
+        "EASA",
+        "Garmin",
+        "Pratt & Whitney"
+      ],
+      "topics": [
+        "business aviation",
+        "certification",
+        "propulsion"
+      ],
+      "sources": [
+        {
+          "publisher": "Aerospace Manufacturing and Design",
+          "url": "https://www.aerospacemanufacturinganddesign.com/news/cessna-citation-ascend-achieves-easa-validation/",
+          "access": "free",
+          "published_at": "2026-12-31T07:00:00+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 70
     }
   ],
-  "coverage_start": "2026-12-29T11:59:54.500177+00:00",
-  "coverage_end": "2026-12-30T22:30:23.706740+00:00",
-  "today_in_a_sentence": "Defense developments take center stage as Turkey has removed its S-400 defense systems and notified the Pentagon to reopen F-35 access. Meanwhile, Neros began shipping its new Bandit interceptor drone to Ukraine, SOCOM, and the Marine Corps. Additionally, Archer Aviation closed an all-stock deal to acquire Boeing units Insitu, Wisk, and SkyGrid."
+  "coverage_start": "2026-12-30T16:30:23.706740+00:00",
+  "coverage_end": "2026-12-31T17:54:11.697529+00:00",
+  "today_in_a_sentence": "Major defense and aerospace developments span critical front-line technology and long-term regulatory frameworks. While Russian electronic warfare severed Ukrainian Starshield links, the U.S. Navy awarded Raytheon $548.5 million for Next Generation Jammer shipsets. Concurrently, new legislation directs the FAA to set noise-based standards for overland civil supersonic flight and mandate a certified medication registry for aviation personnel."
 }
