@@ -1,0 +1,260 @@
+{
+  "date": "2027-01-01",
+  "published_at": "2027-01-01T18:12:39.469365+00:00",
+  "stories": [
+    {
+      "headline": "U.S. Army Awards $1.8B NGC2 Support Task to Anduril and $926M Delivery Task to Palantir",
+      "summary": "The U.S. Army's Program Executive Office for Command, Control, and Communications has awarded a $1.82 billion five-year task order to Anduril Industries to provide Next Generation Command and Control product support. Concurrently, Palantir USG secured a five-year task order valued at $926.1 million under its enterprise service agreement to provide NGC2 product delivery.",
+      "why_it_matters": "These multi-billion-dollar awards reflect the Pentagon's accelerating transition toward modern software architecture and non-traditional defense primes for core tactical command-and-control infrastructure.",
+      "category": "industry",
+      "companies": [
+        "Anduril Industries",
+        "Palantir",
+        "U.S. Army"
+      ],
+      "topics": [
+        "command and control",
+        "defense procurement",
+        "software",
+        "defense contracts"
+      ],
+      "sources": [
+        {
+          "publisher": "OrangeSlices AI",
+          "url": "https://orangeslices.ai/anduril-awarded-1-8b-u-s-army-ngc2-product-support-task/",
+          "access": "free",
+          "published_at": "2027-01-01T17:56:34+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "OrangeSlices AI",
+          "url": "https://orangeslices.ai/palantir-awarded-926m-u-s-army-ngc2-product-delivery-task/",
+          "access": "free",
+          "published_at": "2027-01-01T17:37:59+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 88
+    },
+    {
+      "headline": "ROTOR Act Signed Into Law, Mandating ADS-B In Cockpit Systems by 2031",
+      "summary": "President Donald Trump signed the Rotorcraft Operations Transparency and Oversight Reform Act into law, requiring aircraft subject to ADS-B Out rules to install ADS-B In situational awareness systems by December 31, 2031. The legislation specifically requires civil turbine-powered aeroplanes over 12,500 pounds maximum takeoff weight to incorporate integrated ADS-B In equipment that displays traffic directly on existing cockpit displays.",
+      "why_it_matters": "Enactment of the ROTOR Act triggers a major, mandatory multi-year avionics retrofit cycle across commercial, business, and military fleets while opening widespread opportunities for avionics manufacturers and display integrators.",
+      "category": "industry",
+      "companies": [
+        "FAA",
+        "NTSB",
+        "U.S. Army"
+      ],
+      "topics": [
+        "avionics",
+        "ADS-B",
+        "air safety",
+        "cockpit systems",
+        "legislation"
+      ],
+      "sources": [
+        {
+          "publisher": "Aviation Nepal",
+          "url": "https://aviationnepal.com/rotor-act-signed-into-law/",
+          "access": "free",
+          "published_at": "2027-01-01T08:39:43+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "FlightGlobal",
+          "url": "https://www.flightglobal.com/airlines/2026/12/ads-b-in-requirement-signed-into-us-law-nearly-two-years-after-deadly-potomac-river-crash/",
+          "access": "free",
+          "published_at": "2026-12-31T16:12:06+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 86
+    },
+    {
+      "headline": "U.S. Airlines and Industry Coalition Challenge Proposed 10% Tariff on Brazilian Aircraft",
+      "summary": "A coalition of 23 U.S. airlines and aviation industry organizations submitted formal comments opposing a proposed 10% tariff on Brazilian-built aircraft, warning it would increase fleet acquisition costs and disrupt deliveries. The joint filing emphasizes that U.S. carriers account for 155 of the 163 Embraer E175 regional jets currently on firm order with no alternative domestic supplier available.",
+      "why_it_matters": "Imposing tariffs on Brazilian commercial jets directly threatens U.S. regional airline operating economics and creates substantial fleet planning friction for major carriers reliant on Embraer supply lines.",
+      "category": "industry",
+      "companies": [
+        "Airlines for America",
+        "Regional Airline Association",
+        "National Business Aviation Association",
+        "American Airlines",
+        "Delta Air Lines",
+        "Embraer"
+      ],
+      "topics": [
+        "tariffs",
+        "trade policy",
+        "regional jets",
+        "commercial aviation",
+        "aircraft deliveries"
+      ],
+      "sources": [
+        {
+          "publisher": "AVweb",
+          "url": "https://avweb.com/aviation-news/airlines-push-back-brazilian-tariffs/",
+          "access": "free",
+          "published_at": "2027-01-01T16:52:28+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "FlightGlobal",
+          "url": "https://www.flightglobal.com/airlines/2026/12/us-airlines-push-back-against-proposed-10-brazilian-aircraft-tariff/",
+          "access": "free",
+          "published_at": "2026-12-31T19:24:53+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 85
+    },
+    {
+      "headline": "ITA Airways Files Lawsuit Against RTX Alleging Engine Metal Powder Defects",
+      "summary": "ITA Airways has filed a lawsuit in Hartford Superior Court against RTX and its affiliate International Aero Engines, alleging the manufacturers concealed serious powder metal defects in PW1100 and PW1500 geared turbofan engines. The Italian airline claims the resulting inspection disruptions grounded 39 aircraft, caused more than 6,600 cumulative out-of-service days, and inflicted hundreds of millions of dollars in damages.",
+      "why_it_matters": "This lawsuit escalates legal and financial exposure for RTX beyond established airline compensation packages, intensifying customer scrutiny over geared turbofan fleet reliability and maintenance scheduling.",
+      "category": "industry",
+      "companies": [
+        "ITA Airways",
+        "RTX",
+        "Pratt & Whitney",
+        "IAE"
+      ],
+      "topics": [
+        "commercial aviation",
+        "aircraft engines",
+        "litigation",
+        "geared turbofan",
+        "MRO"
+      ],
+      "sources": [
+        {
+          "publisher": "Hartford Business Journal",
+          "url": "https://hartfordbusiness.com/article/italian-airline-sues-pratt-whitney-parent-rtx-alleging-engine-defects-cost-hundreds-of-millions/",
+          "access": "free",
+          "published_at": "2026-12-31T21:38:52+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 84
+    },
+    {
+      "headline": "President Signs NASA Authorization Act of 2026 Directing Moon Base and Exploration Strategy",
+      "summary": "President Donald Trump signed the bipartisan NASA Authorization Act of 2026 into law on December 30, formalizing legislative priorities and authorizing agency funding levels for fiscal year 2027. The statute endorses establishing initial elements of a lunar surface Moon Base by December 31, 2030, extends policy to utilize the International Space Station through 2032, and supports the Commercial Lunar Payload Services program.",
+      "why_it_matters": "Statutory codification of lunar base timelines and commercial payload procurement offers long-term contractual certainty for commercial lunar lander providers and orbital habitat developers.",
+      "category": "industry",
+      "companies": [
+        "NASA"
+      ],
+      "topics": [
+        "space exploration",
+        "NASA",
+        "lunar base",
+        "space policy",
+        "CLPS"
+      ],
+      "sources": [
+        {
+          "publisher": "NASA",
+          "url": "https://www.nasa.gov/news-release/nasa/",
+          "access": "unknown",
+          "published_at": "2027-01-01T03:02:03+00:00",
+          "kind": "government announcement"
+        }
+      ],
+      "score": 82
+    },
+    {
+      "headline": "U.S. Navy Nears Handover of Carrier USS John F. Kennedy Following Aircraft Compatibility Testing",
+      "summary": "The U.S. Navy is progressing toward taking delivery of its second Gerald R. Ford-class aircraft carrier, the future USS John F. Kennedy, following Aircraft Compatibility Testing in the Atlantic Ocean. The test campaign assessed the ship's Electromagnetic Aircraft Launch System and Advanced Arresting Gear with fleet aircraft including the F-35C Lightning II, Super Hornet, and Advanced Hawkeye ahead of scheduled delivery in spring 2027.",
+      "why_it_matters": "Successful validation of electromagnetic launch and arresting gear aboard CVN 79 confirms critical operational readiness milestones for deploying fifth-generation naval strike wings and future uncrewed carrier aircraft.",
+      "category": "industry",
+      "companies": [
+        "U.S. Navy"
+      ],
+      "topics": [
+        "aircraft carriers",
+        "naval aviation",
+        "EMALS",
+        "F-35C",
+        "shipbuilding"
+      ],
+      "sources": [
+        {
+          "publisher": "Army Recognition",
+          "url": "https://www.armyrecognition.com/news/navy-news/2026/u-s-navy-nears-2nd-ford-class-carrier-uss-john-f-kennedy-after-aircraft-compatibility-testing",
+          "access": "free",
+          "published_at": "2027-01-01T17:14:32+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 79
+    },
+    {
+      "headline": "U.S. Declassifies Intelligence on Cuban Drone Capabilities and Foreign Technology Ties",
+      "summary": "Top U.S. intelligence officials notified congressional leaders that Cuba has been rapidly developing unmanned aerial and underwater vehicle programs with support from China, Russia, and Iran. The declassified assessment noted that Cuban officials began urgently seeking foreign drones in early 2026 and have tested unmanned systems capable of modification for one-way attack missions.",
+      "why_it_matters": "Declassified warnings over adversarial drone proliferation in the Caribbean reinforce regional air and coastal defense demands and justify expanding counter-UAS sensor and interceptor deployments.",
+      "category": "industry",
+      "companies": [
+        "CIA",
+        "Defense Intelligence Agency",
+        "National Security Agency"
+      ],
+      "topics": [
+        "unmanned systems",
+        "intelligence",
+        "Cuba",
+        "drones",
+        "homeland defense"
+      ],
+      "sources": [
+        {
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/intelligence-officials-declassify-cuba-drone-program-details-congress/",
+          "access": "free",
+          "published_at": "2027-01-01T16:03:59+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "CubaHeadlines",
+          "url": "https://www.cubaheadlines.com/articles/349862",
+          "access": "free",
+          "published_at": "2027-01-01T14:00:49+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 77
+    },
+    {
+      "headline": "Congressional Legislation Proposes Hourly Caps and Slot Cuts at Reagan National",
+      "summary": "Representative Donald S. Beyer Jr. introduced H.R. 11624, the DCA Air Safety Act, to address congestion and safety by altering flight management at Ronald Reagan Washington National Airport. The proposed measure mandates that the FAA cut the airport arrival rate to no more than 28 aircraft per hour and permanently phase out 30 existing slot exemptions between 2028 and 2032.",
+      "why_it_matters": "Enforced slot reductions and flight caps at capacity-constrained hub airports pose direct schedule disruptions and revenue impacts for major commercial carriers like American and United.",
+      "category": "industry",
+      "companies": [
+        "American Airlines",
+        "United Airlines",
+        "Delta Air Lines",
+        "Southwest Airlines"
+      ],
+      "topics": [
+        "aviation policy",
+        "air traffic control",
+        "airport capacity",
+        "FAA"
+      ],
+      "sources": [
+        {
+          "publisher": "Quiver Quantitative",
+          "url": "https://www.quiverquant.com/news/Representative+Donald+S.+Beyer%2C+Jr.+introduces+H.R.+11624%3A+DCA+Air+Safety+Act",
+          "access": "free",
+          "published_at": "2027-01-01T15:45:00+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 75
+    }
+  ],
+  "coverage_start": "2026-12-31T11:54:11.697529+00:00",
+  "coverage_end": "2027-01-01T18:12:39.469365+00:00",
+  "today_in_a_sentence": "Major federal defense awards saw Anduril and Palantir secure contracts totaling over $2.7 billion for the U.S. Army's Next Generation Command and Control program. Meanwhile, newly signed federal legislation mandates ADS-B In cockpit systems by 2031 and directs NASA to establish initial Moon base elements by 2030. In commercial aviation, ITA Airways sued RTX over engine powder metal defects, and airlines challenged proposed tariffs on Brazilian aircraft."
+}

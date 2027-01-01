@@ -1,331 +1,260 @@
 {
-  "date": "2026-12-31",
-  "published_at": "2026-12-31T17:54:11.697529+00:00",
+  "date": "2027-01-01",
+  "published_at": "2027-01-01T18:12:39.469365+00:00",
   "stories": [
     {
-      "headline": "Russian Electronic Warfare Jams Ukrainian Starshield Links Amid Satellite Constellation Shortfalls",
-      "summary": "Ukrainian officials reported that new Russian electronic warfare systems have severed front-line satellite links used by Ukrainian drones, rendering military Starshield terminals unstable. The disruptions and recent Starlink speed caps have amplified European efforts to develop autonomous low Earth orbit constellations independent of U.S. control.",
-      "why_it_matters": "The operational vulnerability of commercial mega-constellations highlights pressing defense requirements for resilient, jam-resistant satellite communications architectures across contested battlespaces.",
+      "headline": "U.S. Army Awards $1.8B NGC2 Support Task to Anduril and $926M Delivery Task to Palantir",
+      "summary": "The U.S. Army's Program Executive Office for Command, Control, and Communications has awarded a $1.82 billion five-year task order to Anduril Industries to provide Next Generation Command and Control product support. Concurrently, Palantir USG secured a five-year task order valued at $926.1 million under its enterprise service agreement to provide NGC2 product delivery.",
+      "why_it_matters": "These multi-billion-dollar awards reflect the Pentagon's accelerating transition toward modern software architecture and non-traditional defense primes for core tactical command-and-control infrastructure.",
       "category": "industry",
       "companies": [
-        "SpaceX",
-        "Eutelsat"
+        "Anduril Industries",
+        "Palantir",
+        "U.S. Army"
       ],
       "topics": [
-        "electronic warfare",
-        "satellite communications",
-        "space systems",
-        "unmanned systems"
+        "command and control",
+        "defense procurement",
+        "software",
+        "defense contracts"
       ],
       "sources": [
         {
-          "publisher": "Defense News",
-          "url": "https://www.defensenews.com/global/europe/2026/12/31/slowed-by-spacex-jammed-by-russia-ukraine-and-allies-need-a-starlink-satellite-substitute-fast/",
-          "access": "unknown",
-          "published_at": "2026-12-31T17:45:10+00:00",
+          "publisher": "OrangeSlices AI",
+          "url": "https://orangeslices.ai/anduril-awarded-1-8b-u-s-army-ngc2-product-support-task/",
+          "access": "free",
+          "published_at": "2027-01-01T17:56:34+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "OrangeSlices AI",
+          "url": "https://orangeslices.ai/palantir-awarded-926m-u-s-army-ngc2-product-delivery-task/",
+          "access": "free",
+          "published_at": "2027-01-01T17:37:59+00:00",
+          "kind": "reporting"
+        }
+      ],
+      "score": 88
+    },
+    {
+      "headline": "ROTOR Act Signed Into Law, Mandating ADS-B In Cockpit Systems by 2031",
+      "summary": "President Donald Trump signed the Rotorcraft Operations Transparency and Oversight Reform Act into law, requiring aircraft subject to ADS-B Out rules to install ADS-B In situational awareness systems by December 31, 2031. The legislation specifically requires civil turbine-powered aeroplanes over 12,500 pounds maximum takeoff weight to incorporate integrated ADS-B In equipment that displays traffic directly on existing cockpit displays.",
+      "why_it_matters": "Enactment of the ROTOR Act triggers a major, mandatory multi-year avionics retrofit cycle across commercial, business, and military fleets while opening widespread opportunities for avionics manufacturers and display integrators.",
+      "category": "industry",
+      "companies": [
+        "FAA",
+        "NTSB",
+        "U.S. Army"
+      ],
+      "topics": [
+        "avionics",
+        "ADS-B",
+        "air safety",
+        "cockpit systems",
+        "legislation"
+      ],
+      "sources": [
+        {
+          "publisher": "Aviation Nepal",
+          "url": "https://aviationnepal.com/rotor-act-signed-into-law/",
+          "access": "free",
+          "published_at": "2027-01-01T08:39:43+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "FlightGlobal",
+          "url": "https://www.flightglobal.com/airlines/2026/12/ads-b-in-requirement-signed-into-us-law-nearly-two-years-after-deadly-potomac-river-crash/",
+          "access": "free",
+          "published_at": "2026-12-31T16:12:06+00:00",
           "kind": "reporting"
         }
       ],
       "score": 86
     },
     {
-      "headline": "Raytheon Wins $548.5M Navy Contract for 12 Growler Next Generation Jammer Shipsets",
-      "summary": "The U.S. Navy has awarded Raytheon a $548.5 million full-rate production Lot 6 contract for 12 Next Generation Jammer Mid-Band Extended shipsets, covering 10 for the service and two for the Royal Australian Air Force. Work on the electronic attack pods will take place primarily in Forest, Mississippi, and McKinney, Texas, with completion expected in July 2031.",
-      "why_it_matters": "Reduction analysis: The award cements Raytheon's long-term production stream on the EA-18G electronic warfare upgrade while underscoring sustained allied co-procurement demand from Australia.",
+      "headline": "U.S. Airlines and Industry Coalition Challenge Proposed 10% Tariff on Brazilian Aircraft",
+      "summary": "A coalition of 23 U.S. airlines and aviation industry organizations submitted formal comments opposing a proposed 10% tariff on Brazilian-built aircraft, warning it would increase fleet acquisition costs and disrupt deliveries. The joint filing emphasizes that U.S. carriers account for 155 of the 163 Embraer E175 regional jets currently on firm order with no alternative domestic supplier available.",
+      "why_it_matters": "Imposing tariffs on Brazilian commercial jets directly threatens U.S. regional airline operating economics and creates substantial fleet planning friction for major carriers reliant on Embraer supply lines.",
       "category": "industry",
       "companies": [
-        "Raytheon",
-        "RTX"
+        "Airlines for America",
+        "Regional Airline Association",
+        "National Business Aviation Association",
+        "American Airlines",
+        "Delta Air Lines",
+        "Embraer"
       ],
       "topics": [
-        "contracts",
-        "electronic warfare",
-        "naval aviation"
+        "tariffs",
+        "trade policy",
+        "regional jets",
+        "commercial aviation",
+        "aircraft deliveries"
       ],
       "sources": [
         {
-          "publisher": "The Defense Post",
-          "url": "https://thedefensepost.com/2026/12/31/raytheon-navy-growler-jammer/",
+          "publisher": "AVweb",
+          "url": "https://avweb.com/aviation-news/airlines-push-back-brazilian-tariffs/",
           "access": "free",
-          "published_at": "2026-12-31T10:08:03+00:00",
+          "published_at": "2027-01-01T16:52:28+00:00",
+          "kind": "reporting"
+        },
+        {
+          "publisher": "FlightGlobal",
+          "url": "https://www.flightglobal.com/airlines/2026/12/us-airlines-push-back-against-proposed-10-brazilian-aircraft-tariff/",
+          "access": "free",
+          "published_at": "2026-12-31T19:24:53+00:00",
           "kind": "reporting"
         }
       ],
       "score": 85
     },
     {
-      "headline": "DARPA Seeks Concepts for In-Situ Asteroid Mining to Produce Storable Rocket Propellant",
-      "summary": "DARPA has initiated a call for concepts to harvest carbonaceous near-Earth asteroids and manufacture storable rocket propellant at orbital depots. Proposed extraction architectures must demonstrate a credible path toward producing fuel at the point of need for less than $10,000 per kilogram.",
-      "why_it_matters": "Demonstrating cost-effective in-space propellant extraction would fundamentally transform cislunar logistics and long-duration space mission economics by drastically reducing terrestrial launch mass requirements.",
+      "headline": "ITA Airways Files Lawsuit Against RTX Alleging Engine Metal Powder Defects",
+      "summary": "ITA Airways has filed a lawsuit in Hartford Superior Court against RTX and its affiliate International Aero Engines, alleging the manufacturers concealed serious powder metal defects in PW1100 and PW1500 geared turbofan engines. The Italian airline claims the resulting inspection disruptions grounded 39 aircraft, caused more than 6,600 cumulative out-of-service days, and inflicted hundreds of millions of dollars in damages.",
+      "why_it_matters": "This lawsuit escalates legal and financial exposure for RTX beyond established airline compensation packages, intensifying customer scrutiny over geared turbofan fleet reliability and maintenance scheduling.",
       "category": "industry",
       "companies": [
-        "DARPA",
-        "AstroForge"
+        "ITA Airways",
+        "RTX",
+        "Pratt & Whitney",
+        "IAE"
       ],
       "topics": [
-        "space exploration",
-        "propellant",
-        "in-situ resource utilization",
-        "defense research"
+        "commercial aviation",
+        "aircraft engines",
+        "litigation",
+        "geared turbofan",
+        "MRO"
       ],
       "sources": [
         {
-          "publisher": "Defense News",
-          "url": "https://www.defensenews.com/space/2026/12/31/darpa-explores-mining-asteroids-for-rocket-propellant/",
-          "access": "unknown",
-          "published_at": "2026-12-31T16:40:53+00:00",
+          "publisher": "Hartford Business Journal",
+          "url": "https://hartfordbusiness.com/article/italian-airline-sues-pratt-whitney-parent-rtx-alleging-engine-defects-cost-hundreds-of-millions/",
+          "access": "free",
+          "published_at": "2026-12-31T21:38:52+00:00",
           "kind": "reporting"
+        }
+      ],
+      "score": 84
+    },
+    {
+      "headline": "President Signs NASA Authorization Act of 2026 Directing Moon Base and Exploration Strategy",
+      "summary": "President Donald Trump signed the bipartisan NASA Authorization Act of 2026 into law on December 30, formalizing legislative priorities and authorizing agency funding levels for fiscal year 2027. The statute endorses establishing initial elements of a lunar surface Moon Base by December 31, 2030, extends policy to utilize the International Space Station through 2032, and supports the Commercial Lunar Payload Services program.",
+      "why_it_matters": "Statutory codification of lunar base timelines and commercial payload procurement offers long-term contractual certainty for commercial lunar lander providers and orbital habitat developers.",
+      "category": "industry",
+      "companies": [
+        "NASA"
+      ],
+      "topics": [
+        "space exploration",
+        "NASA",
+        "lunar base",
+        "space policy",
+        "CLPS"
+      ],
+      "sources": [
+        {
+          "publisher": "NASA",
+          "url": "https://www.nasa.gov/news-release/nasa/",
+          "access": "unknown",
+          "published_at": "2027-01-01T03:02:03+00:00",
+          "kind": "government announcement"
         }
       ],
       "score": 82
     },
     {
-      "headline": "President Signs Supersonic Aviation Modernization Act Setting Two-Year FAA Rule Deadline",
-      "summary": "President Donald Trump has signed the Supersonic Aviation Modernization Act into law, directing the FAA to issue a final rule establishing a noise-based certification standard for civil supersonic flight over land within two years. However, the 1973 ban on civil supersonic operations over the country remains in effect until the agency completes the rule by the December 30, 2028 statutory deadline.",
-      "why_it_matters": "Reduction analysis: The enacted legislation establishes a formal regulatory timeline that civil airframe and propulsion manufacturers must design against to legalize overland supersonic routes.",
+      "headline": "U.S. Navy Nears Handover of Carrier USS John F. Kennedy Following Aircraft Compatibility Testing",
+      "summary": "The U.S. Navy is progressing toward taking delivery of its second Gerald R. Ford-class aircraft carrier, the future USS John F. Kennedy, following Aircraft Compatibility Testing in the Atlantic Ocean. The test campaign assessed the ship's Electromagnetic Aircraft Launch System and Advanced Arresting Gear with fleet aircraft including the F-35C Lightning II, Super Hornet, and Advanced Hawkeye ahead of scheduled delivery in spring 2027.",
+      "why_it_matters": "Successful validation of electromagnetic launch and arresting gear aboard CVN 79 confirms critical operational readiness milestones for deploying fifth-generation naval strike wings and future uncrewed carrier aircraft.",
       "category": "industry",
       "companies": [
-        "FAA",
-        "NASA"
+        "U.S. Navy"
       ],
       "topics": [
-        "commercial aviation",
-        "regulation",
-        "supersonic flight"
+        "aircraft carriers",
+        "naval aviation",
+        "EMALS",
+        "F-35C",
+        "shipbuilding"
       ],
       "sources": [
         {
-          "publisher": "AVweb",
-          "url": "https://avweb.com/aviation-news/trump-signs-supersonic-flight-legislation/",
+          "publisher": "Army Recognition",
+          "url": "https://www.armyrecognition.com/news/navy-news/2026/u-s-navy-nears-2nd-ford-class-carrier-uss-john-f-kennedy-after-aircraft-compatibility-testing",
           "access": "free",
-          "published_at": "2026-12-31T15:13:46+00:00",
-          "kind": "reporting"
-        },
-        {
-          "publisher": "Legis1",
-          "url": "https://legis1.com/news/supersonic-flight-ban-law-signed-but-the-1973",
-          "access": "free",
-          "published_at": "2026-12-31T16:10:32+00:00",
-          "kind": "reporting"
-        },
-        {
-          "publisher": "AeroTime",
-          "url": "https://www.aerotime.aero/articles/trump-passes-supersonic-flight-law",
-          "access": "free",
-          "published_at": "2026-12-31T11:27:52+00:00",
-          "kind": "reporting"
-        }
-      ],
-      "score": 80
-    },
-    {
-      "headline": "Skyband M100 Iridium PNT Unit Receives FAA Approval for Embraer Praetor and Legacy Jets",
-      "summary": "Skyband Systems has secured an initial FAA supplemental type certificate for its receive-only M100 unit on Embraer Legacy 450/500 and Praetor 500/600 business jets. The device leverages the Iridium low Earth orbit constellation to cross-check aircraft positioning and alert crews to GPS interference, though it remains limited to situational awareness rather than en-route navigation.",
-      "why_it_matters": "As global GPS jamming and spoofing incidents escalate across business aviation routes, certified non-GNSS positioning hardware offers an immediate cross-check layer using existing onboard satellite antennas.",
-      "category": "industry",
-      "companies": [
-        "Skyband Systems",
-        "Iridium",
-        "Embraer"
-      ],
-      "topics": [
-        "avionics",
-        "business aviation",
-        "FAA certification",
-        "electronic warfare",
-        "navigation"
-      ],
-      "sources": [
-        {
-          "publisher": "Avi-Go",
-          "url": "https://avi-go.com/news/articles/5c7cfed253344a1a5185a5d0fedaa5de",
-          "access": "free",
-          "published_at": "2026-12-31T04:54:45+00:00",
+          "published_at": "2027-01-01T17:14:32+00:00",
           "kind": "reporting"
         }
       ],
       "score": 79
     },
     {
-      "headline": "Turkish Airlines Restructures Fleet Plan with 25 A350-1000s and 10 Additional A350F Freighters",
-      "summary": "Turkish Airlines has publicly disclosed a board decision to convert 25 Airbus A350-900 orders into larger A350-1000s, bringing its commitment for the flagship passenger variant to 40 jets. The airline also exercised purchase options to add 10 A350F dedicated freighters, expanding its firm order backlog for the cargo model from five to 15.",
-      "why_it_matters": "Reduction analysis: The order adjustment shows long-haul network carriers prioritizing maximum twin-aisle gauge and dedicated freight capacity over medium-widebody airframes in response to delivery constraints.",
+      "headline": "U.S. Declassifies Intelligence on Cuban Drone Capabilities and Foreign Technology Ties",
+      "summary": "Top U.S. intelligence officials notified congressional leaders that Cuba has been rapidly developing unmanned aerial and underwater vehicle programs with support from China, Russia, and Iran. The declassified assessment noted that Cuban officials began urgently seeking foreign drones in early 2026 and have tested unmanned systems capable of modification for one-way attack missions.",
+      "why_it_matters": "Declassified warnings over adversarial drone proliferation in the Caribbean reinforce regional air and coastal defense demands and justify expanding counter-UAS sensor and interceptor deployments.",
       "category": "industry",
       "companies": [
-        "Airbus",
-        "Turkish Airlines"
+        "CIA",
+        "Defense Intelligence Agency",
+        "National Security Agency"
       ],
       "topics": [
-        "commercial aviation",
-        "aircraft orders",
-        "widebody aircraft"
+        "unmanned systems",
+        "intelligence",
+        "Cuba",
+        "drones",
+        "homeland defense"
       ],
       "sources": [
         {
-          "publisher": "Dj's Aviation",
-          "url": "https://djsaviation.net/turkish-airlines-buys-a350-1000s-a350fs/",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/intelligence-officials-declassify-cuba-drone-program-details-congress/",
           "access": "free",
-          "published_at": "2026-12-31T06:24:42+00:00",
+          "published_at": "2027-01-01T16:03:59+00:00",
           "kind": "reporting"
         },
         {
-          "publisher": "AeroTime",
-          "url": "https://www.aerotime.aero/articles/turkish-airlines-reshapes-airbus-order-switches-25-a350-900s-to-a350-1000s",
+          "publisher": "CubaHeadlines",
+          "url": "https://www.cubaheadlines.com/articles/349862",
           "access": "free",
-          "published_at": "2026-12-31T13:22:48+00:00",
-          "kind": "reporting"
-        },
-        {
-          "publisher": "Air Data News",
-          "url": "https://www.airdatanews.com/turkish-airlines-triples-a350-f-order-and-increases-a350-1000-commitment-to-40-jets/",
-          "access": "free",
-          "published_at": "2026-12-31T08:20:58+00:00",
+          "published_at": "2027-01-01T14:00:49+00:00",
           "kind": "reporting"
         }
       ],
-      "score": 78
+      "score": 77
     },
     {
-      "headline": "KAI Delivers Eighth KF-21 Fighter to Meet First-Year Production Target for South Korea",
-      "summary": "Korea Aerospace Industries delivered its eighth production KF-21 Boramae fighter jet to the Republic of Korea Air Force, fulfilling its planned 2026 delivery volume within 99 days of its initial handover. Concurrently, KAI formalized a revised contract setting system development costs at roughly $5.0 billion, reflecting a 15.7 percent reduction below the original figure.",
-      "why_it_matters": "Reduction analysis: Achieving on-schedule delivery while cutting development expenditures strengthens KAI's competitive positioning against Western primes for upcoming international 4.5-generation fighter export campaigns.",
+      "headline": "Congressional Legislation Proposes Hourly Caps and Slot Cuts at Reagan National",
+      "summary": "Representative Donald S. Beyer Jr. introduced H.R. 11624, the DCA Air Safety Act, to address congestion and safety by altering flight management at Ronald Reagan Washington National Airport. The proposed measure mandates that the FAA cut the airport arrival rate to no more than 28 aircraft per hour and permanently phase out 30 existing slot exemptions between 2028 and 2032.",
+      "why_it_matters": "Enforced slot reductions and flight caps at capacity-constrained hub airports pose direct schedule disruptions and revenue impacts for major commercial carriers like American and United.",
       "category": "industry",
       "companies": [
-        "Korea Aerospace Industries",
-        "Republic of Korea Air Force"
+        "American Airlines",
+        "United Airlines",
+        "Delta Air Lines",
+        "Southwest Airlines"
       ],
       "topics": [
-        "military aviation",
-        "procurement",
-        "fighter jets"
-      ],
-      "sources": [
-        {
-          "publisher": "The Defense Post",
-          "url": "https://thedefensepost.com/2026/12/31/south-korea-kf-21-delivery/",
-          "access": "free",
-          "published_at": "2026-12-31T15:05:59+00:00",
-          "kind": "reporting"
-        },
-        {
-          "publisher": "BigGo Finance",
-          "url": "https://finance.biggo.com/news/cfdde2e5-915c-4a84-8645-8d757f86276e",
-          "access": "free",
-          "published_at": "2026-12-31T06:55:00+00:00",
-          "kind": "reporting"
-        }
-      ],
-      "score": 75
-    },
-    {
-      "headline": "Aviation Medication Transparency Act Mandates Public FAA Drug Registry by December 2027",
-      "summary": "The President has signed the Aviation Medication Transparency Act of 2026, requiring the Federal Aviation Administration to publish a public list of certified medications for pilots and air traffic controllers by December 30, 2027. The law directs the agency to catalog approved, conditional, and disallowed treatments on its MedXPress platform to streamline medical certifications while shielding the FAA from reliance liability.",
-      "why_it_matters": "Establishing transparent medical clearance standards directly addresses persistent regulatory certification backlogs that delay commercial pilot and controller pipelines.",
-      "category": "industry",
-      "companies": [
-        "FAA",
-        "AOPA",
-        "ALPA"
-      ],
-      "topics": [
-        "civil aviation",
-        "FAA regulation",
-        "aerospace workforce",
-        "pilot training"
-      ],
-      "sources": [
-        {
-          "publisher": "Legis1",
-          "url": "https://legis1.com/news/pilot-medication-list-faa-given-one-year-to",
-          "access": "free",
-          "published_at": "2026-12-31T16:50:32+00:00",
-          "kind": "reporting"
-        }
-      ],
-      "score": 75
-    },
-    {
-      "headline": "JetZero Applies for FAA Type Certification for Z4 Blended-Wing Commercial Airliner",
-      "summary": "JetZero has submitted its formal type certification application to the Federal Aviation Administration for its planned 250-seat Z4 blended-wing airliner. The submission locks in baseline safety standards for a multi-year engineering review as the manufacturer targets a 50 percent cut in fuel burn and entry into service by 2030.",
-      "why_it_matters": "Reduction analysis: The regulatory filing shifts blended-wing transport configurations from conceptual wind-tunnel studies into active FAA compliance scrutiny, presenting a disruptive platform challenge to traditional tube-and-wing OEMs.",
-      "category": "industry",
-      "companies": [
-        "JetZero",
+        "aviation policy",
+        "air traffic control",
+        "airport capacity",
         "FAA"
       ],
-      "topics": [
-        "commercial aviation",
-        "certification",
-        "sustainable aviation"
-      ],
       "sources": [
         {
-          "publisher": "Avi-Go",
-          "url": "https://avi-go.com/news/articles/bb2ee60a571ba25dbe12ef7cc81d9c50",
+          "publisher": "Quiver Quantitative",
+          "url": "https://www.quiverquant.com/news/Representative+Donald+S.+Beyer%2C+Jr.+introduces+H.R.+11624%3A+DCA+Air+Safety+Act",
           "access": "free",
-          "published_at": "2026-12-31T06:15:11+00:00",
+          "published_at": "2027-01-01T15:45:00+00:00",
           "kind": "reporting"
         }
       ],
-      "score": 74
-    },
-    {
-      "headline": "AFWERX Awards Overwatch Imaging $1.9M to Integrate Autonomous Sensor Software on Special Ops Aircraft",
-      "summary": "The U.S. Air Force innovation unit AFWERX has awarded Overwatch Imaging a $1.9 million SBIR Direct-to-Phase II contract to deploy its Automated Sensor Operator software onto fixed-wing Special Operations Forces aircraft. The platform-agnostic software suite automates electro-optical and infrared search, detection, tracking, and target recognition to reduce airborne crew workloads.",
-      "why_it_matters": "The program reflects growing Air Force investments into edge AI autonomy that can convert legacy aerial optical sensors into self-operating tracking systems without major hardware redesigns.",
-      "category": "industry",
-      "companies": [
-        "Overwatch Imaging",
-        "AFWERX",
-        "U.S. Air Force"
-      ],
-      "topics": [
-        "artificial intelligence",
-        "electro-optical sensors",
-        "special operations",
-        "contracts"
-      ],
-      "sources": [
-        {
-          "publisher": "Unmanned Systems Technology",
-          "url": "https://www.unmannedsystemstechnology.com/2026/12/overwatch-imaging-awarded-1-9-million-contract-to-integrate-autonomous-sensor-software-on-special-operations-aircraft/",
-          "access": "free",
-          "published_at": "2026-12-31T05:47:44+00:00",
-          "kind": "reporting"
-        }
-      ],
-      "score": 74
-    },
-    {
-      "headline": "Textron Aviation Receives EASA Validation for Cessna Citation Ascend Business Jet",
-      "summary": "Textron Aviation has achieved European Union Aviation Safety Agency validation for the Cessna Citation Ascend, clearing the midsize business jet for customer deliveries across Europe. The latest evolution of the Citation 560XL platform incorporates Garmin G5000 avionics with autothrottles and Pratt & Whitney Canada PW545D engines.",
-      "why_it_matters": "Reduction analysis: Securing European certification unlocks access to a key corporate and charter market for Textron's updated midsize airframe while driving engine deliveries for Pratt & Whitney Canada.",
-      "category": "industry",
-      "companies": [
-        "Textron",
-        "Textron Aviation",
-        "EASA",
-        "Garmin",
-        "Pratt & Whitney"
-      ],
-      "topics": [
-        "business aviation",
-        "certification",
-        "propulsion"
-      ],
-      "sources": [
-        {
-          "publisher": "Aerospace Manufacturing and Design",
-          "url": "https://www.aerospacemanufacturinganddesign.com/news/cessna-citation-ascend-achieves-easa-validation/",
-          "access": "free",
-          "published_at": "2026-12-31T07:00:00+00:00",
-          "kind": "reporting"
-        }
-      ],
-      "score": 70
+      "score": 75
     }
   ],
-  "coverage_start": "2026-12-30T16:30:23.706740+00:00",
-  "coverage_end": "2026-12-31T17:54:11.697529+00:00",
-  "today_in_a_sentence": "Major defense and aerospace developments span critical front-line technology and long-term regulatory frameworks. While Russian electronic warfare severed Ukrainian Starshield links, the U.S. Navy awarded Raytheon $548.5 million for Next Generation Jammer shipsets. Concurrently, new legislation directs the FAA to set noise-based standards for overland civil supersonic flight and mandate a certified medication registry for aviation personnel."
+  "coverage_start": "2026-12-31T11:54:11.697529+00:00",
+  "coverage_end": "2027-01-01T18:12:39.469365+00:00",
+  "today_in_a_sentence": "Major federal defense awards saw Anduril and Palantir secure contracts totaling over $2.7 billion for the U.S. Army's Next Generation Command and Control program. Meanwhile, newly signed federal legislation mandates ADS-B In cockpit systems by 2031 and directs NASA to establish initial Moon base elements by 2030. In commercial aviation, ITA Airways sued RTX over engine powder metal defects, and airlines challenged proposed tariffs on Brazilian aircraft."
 }
